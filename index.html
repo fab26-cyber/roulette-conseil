@@ -132,7 +132,7 @@ html{overflow-anchor:none}
 <select id="cj" autocomplete="off"><option value="fixe" selected>Fixe (ma chance choisie)</option><option value="bascule">Bascule miroir (fiche du 10/11) : après 2 pertes d'affilée, je mise ce qui sort</option><option value="coup">Miroir coup par coup : je mise ce qui vient de sortir</option></select></label>
 <div class="mini" id="noteRadarCh" style="display:none;margin:2px 0 6px;font-weight:700;color:#ffd54f">Chance choisie automatiquement par le radar</div>
 <label id="lMeth" class="lab">Méthode (toute la session)
-<select id="meth" autocomplete="off"><option value="2.1">Méthode v2.1 (paliers 10 / 15 / 30 €)</option><option value="2.2">Méthode v2.2 (ouverture 10 €, paliers 7 / 15 / 30 €)</option><option value="3">Méthode v3 complète (Paroli 2 coups, max 60 €)</option><option value="B">Version B (attente / montée, max 60 €)</option><option value="R">Ultimate Roulette (fiche V3 : repli 10 / 7 / 5 / 3 / 2 €, verrou, Paroli jusqu'à 5 paliers)</option><option value="U">Ultimate+ (stop zone B) : comme Ultimate Roulette, mais la session s'arrête au 20e coup joué en zone B</option><option value="A">Méthode bot 1 h : STOP à l'objectif, sinon 70 coups ; mise = ce qui manque (max 20 % de la cave) jusqu'au plancher −50 % de la cave, puis 1 €</option><option value="D">Radar séries : fiche V4, radar sur 3 paires, doublet, tampon D'Alembert 2 → 8 €, Paroli de série (chances simples)</option><option value="X">Ultimate × Radar : le radar choisit quand miser et sur quelle chance, Ultimate+ fixe la mise (crans, Paroli en escalier, stop zone B) (chances simples)</option><option value="C">La Couronne progressive (guide du 22/11) : pleins, chevaux et carrés autour d'un pivot, cycle 1 / 5 / 9 / 13 / 18 €, stop-win +60 €, stop-loss 2 cycles sans touche</option><option value="V">La Vague 3 (fiche 1 h du 03/12) : base 10 → 20 → 40 €, tampon sur perte ou 0, stop-win +150 €, stop-loss −300 €, 70 coups (chances simples)</option><option value="W">La Vague 3 à 1 € (étude du 03/12) : 1 → 2 → 4 €, tampon sur perte ou 0, pas de stop-win, stop-loss −45 €, 70 coups (chances simples)</option><option value="O">Oscar's Grind (fiche du 03/12, section 3) : cycles de +5 € nets, départ 5 €, même mise après perte ou 0, +5 € après gain en déficit (plafond 80 €), juste-gain, stop-win +150 €, stop-loss −300 €, 70 coups (chances simples)</option></select></label>
+<select id="meth" autocomplete="off"><option value="2.1">Méthode v2.1 (paliers 10 / 15 / 30 €)</option><option value="2.2">Méthode v2.2 (ouverture 10 €, paliers 7 / 15 / 30 €)</option><option value="3">Méthode v3 complète (Paroli 2 coups, max 60 €)</option><option value="B">Version B (attente / montée, max 60 €)</option><option value="R">Ultimate Roulette (fiche V3 : repli 10 / 7 / 5 / 3 / 2 €, verrou, Paroli jusqu'à 5 paliers)</option><option value="U">Ultimate+ (stop zone B) : comme Ultimate Roulette, mais la session s'arrête au 20e coup joué en zone B</option><option value="A">Méthode bot 1 h : STOP à l'objectif, sinon 70 coups ; mise = ce qui manque (max 20 % de la cave) jusqu'au plancher −50 % de la cave, puis 1 €</option><option value="D">Radar séries : fiche V4, radar sur 3 paires, doublet, tampon D'Alembert 2 → 8 €, Paroli de série (chances simples)</option><option value="X">Ultimate × Radar : le radar choisit quand miser et sur quelle chance, Ultimate+ fixe la mise (crans, Paroli en escalier, stop zone B) (chances simples)</option><option value="C">La Couronne progressive (guide du 22/11) : pleins, chevaux et carrés autour d'un pivot, cycle 1 / 5 / 9 / 13 / 18 €, stop-win +60 €, stop-loss 2 cycles sans touche</option><option value="V">La Vague 3 (fiche 1 h du 03/12) : base 10 → 20 → 40 €, tampon sur perte ou 0, stop-win +150 €, stop-loss −300 €, 70 coups (chances simples)</option><option value="W">La Vague 3 à 1 € (étude du 03/12) : 1 → 2 → 4 €, tampon sur perte ou 0, pas de stop-win, stop-loss −45 €, 70 coups (chances simples)</option><option value="O">Oscar's Grind (fiche du 03/12, section 3) : cycles de +5 € nets, départ 5 €, même mise après perte ou 0, +5 € après gain en déficit (plafond 80 €), juste-gain, stop-win +150 €, stop-loss −300 €, 70 coups (chances simples)</option><option value="T">Tampon Double Palier (fiche du 10/12) : 1 € fixe, Paroli 1 → 2 → 4 ; 2 € fixe dès la 6e perte, Paroli 2 → 4 → 8 ; gel sur perte ou 0, retour au palier 1 après une vague, stop-win +15 €, stop-loss −30 €, 70 coups, option Respiration (chances simples)</option></select></label>
 <div class="mini" id="noteMeth" style="margin-top:4px">v2.1 par défaut. v2.2 (fiche du 18/11) : Palier 1 amorti à 7 €, verrou positif, Paroli sécurisé 20 → 30 → 50 € en Palier 2. v3 complète : toutes les idées de la v2.2 (paliers, +5, réserve, verrou, filet, reset) avec un Paroli à 2 coups tout le long et jamais plus de 60 € (à +50 € / 300 €). Version B : Paroli 2 coups doublé, mise d&#39;attente 5 € après 3 pertes d&#39;affilée, +10 € après 2 gains d&#39;affilée, jamais plus de 60 €. v2.2, v3 complète et B : chances simples seulement. Ultimate Roulette (Paroli à repli progressif, fiche V3 du 18/11) : 10 € à l&#39;ouverture, repli 7 / 5 / 3 / 2 € après des pertes d&#39;affilée (5 / 3 / 2 € quand le bilan est sous −25 €), après une perte jamais plus que la mise perdue (verrou, 2 € minimum), Paroli en escalier avec réserve (jusqu&#39;à 2 → 4 → 6 → 10 → 18 € sous −25 €), reprise 5 € et reset ; disponible aussi pour tiers, douzaine, carrés et pleins (transposition déclarée) ; mise de départ jamais sous 5 mises minimales (ni 8), relevée si besoin et signalée, pour que les crans restent distincts. Ultimate+ (stop zone B, 19/11) : Ultimate Roulette à l&#39;identique, plus un arrêt au 20e coup terminé en zone B dans la session (compte cumulé) ; disponible aussi pour les autres mises. Méthode bot 1 h (19/11) : 70 coups au plus et STOP dès l&#39;objectif atteint ; sous l&#39;objectif, mise = ce qui manque (au plus 20 % de la cave, jamais sous −50 % de la cave), plancher atteint : 1 € ; chances simples seulement. L&#39;avantage reste au casino avec toutes : 1,35 % de chaque mise sur chances simples avec La Partage, 2,70 % sur les autres mises.</div>
 <div class="mini" id="noteA" style="margin-top:6px"></div>
 <div class="mini" id="noteD" style="margin-top:6px"></div>
@@ -183,6 +183,7 @@ html{overflow-anchor:none}
 <div id="regleC" style="font-size:12.5px"></div>
 <div id="regleCval" style="font-size:12.5px"></div>
 <div id="regleV" style="font-size:12.5px"></div>
+<div id="regleT" style="font-size:12.5px"></div>
 <div id="regleRC" style="font-size:12.5px"></div>
 <div id="regleRO" style="font-size:12.5px"></div>
 <div id="regleEch" style="font-size:12.5px"></div>
@@ -207,7 +208,7 @@ const ROUGES = [1, 3, 5, 7, 9, 12, 14, 16, 18, 19, 21, 23, 25, 27, 30, 32, 34, 3
 const OBJ_DEF = 10, CAVE_DEF = 300;
 let METH = "2.1";
 var JS = 1;   // v20 : valeur du jeton en € pour les chances simples (le moteur compte en jetons) ; 1 = jeton de 1 €, comportement v19
-const methDe = (v) => v === "2.2" || v === "3" || v === "B" || v === "R" || v === "A" || v === "U" || v === "D" || v === "X" || v === "C" || v === "V" || v === "W" || v === "O" ? v : "2.1";   // v22 : "D" = Radar séries ; v25 : "X" = Ultimate × Radar ; v27 : "C" = La Couronne progressive
+const methDe = (v) => v === "2.2" || v === "3" || v === "B" || v === "R" || v === "A" || v === "U" || v === "D" || v === "X" || v === "C" || v === "V" || v === "W" || v === "O" || v === "T" ? v : "2.1";   // v22 : "D" = Radar séries ; v25 : "X" = Ultimate × Radar ; v27 : "C" = La Couronne progressive
 const fe = (v) => String(v).replace(".", ",").replace("-", "−");
 const fs2 = (v) => fe(Math.round(v * 100) / 100);
 const estRouge = (x) => ROUGES.indexOf(x) >= 0;
@@ -256,7 +257,7 @@ function nouvelle(chance, obj = OBJ_DEF, cave = CAVE_DEF, dep = "normal") {
     return nouvelleD(chance, obj, cave);   // v22 : Radar séries
   if (METH === "X")
     return nouvelleX(chance, obj, cave);   // v25 : Ultimate × Radar
-  if (METH === "V" || METH === "W" || METH === "O")
+  if (METH === "V" || METH === "W" || METH === "O" || METH === "T")
     return nouvelleV(chance, obj, cave, METH);   // v31 : La Vague 3
   if (METH === "C")
     return nouvelleC(chance, obj, cave);   // v27 : La Couronne progressive
@@ -299,7 +300,7 @@ function conseil(s0) {
     return conseilD(s0);   // v22 : Radar séries
   if (s0.v === "X")
     return conseilX(s0);   // v25 : Ultimate × Radar
-  if (s0.v === "V" || s0.v === "W" || s0.v === "O")
+  if (s0.v === "V" || s0.v === "W" || s0.v === "O" || s0.v === "T")
     return conseilV(s0);   // v31 : La Vague 3
   if (s0.v === "C")
     return conseilC(s0);   // v27 : La Couronne progressive
@@ -346,7 +347,7 @@ function jouer(s0, x) {
     return jouerD(s0, x);   // v22 : Radar séries
   if (s0.v === "X")
     return jouerX(s0, x);   // v25 : Ultimate × Radar
-  if (s0.v === "V" || s0.v === "W" || s0.v === "O")
+  if (s0.v === "V" || s0.v === "W" || s0.v === "O" || s0.v === "T")
     return jouerV(s0, x);   // v31 : La Vague 3
   if (s0.v === "C")
     return jouerC(s0, x);   // v27 : La Couronne progressive
@@ -838,7 +839,7 @@ function jouer22(s0, x) {
   const ligne = { n: s.coups, num: x, mise: b, chance: ch, res, gain: g, bilan: s.bilan, reste: s.cave + s.bilan, etatAvant: c.etat, action, regles: regles.concat(["Couleur : fiche v2.2 §1 (p.1) — " + s.chanceFixe + " fixe toute la session, une seule chance simple"]), suivante: s.fin ? s.fin : conseil22(s).mise };
   return { etat: s, ligne };
 }
-const nomMeth = (v) => methDe(v) === "V" ? nomV : methDe(v) === "W" ? nomW : methDe(v) === "O" ? nomO : methDe(v) === "C" ? nomC : methDe(v) === "X" ? nomX : methDe(v) === "D" ? nomD : methDe(v) === "U" ? nomU : methDe(v) === "A" ? nomA : methDe(v) === "2.2" ? "Méthode v2.2" : estV3(v) ? nomV3(v) : estR(v) ? nomR : "Méthode v2.1";
+const nomMeth = (v) => methDe(v) === "V" ? nomV : methDe(v) === "W" ? nomW : methDe(v) === "O" ? nomO : methDe(v) === "T" ? nomT : methDe(v) === "C" ? nomC : methDe(v) === "X" ? nomX : methDe(v) === "D" ? nomD : methDe(v) === "U" ? nomU : methDe(v) === "A" ? nomA : methDe(v) === "2.2" ? "Méthode v2.2" : estV3(v) ? nomV3(v) : estR(v) ? nomR : "Méthode v2.1";
 function palierTxt22(s) {
   const q = prm22(s), p = palier22(s.bilan, s.cave);
   return nomP22(p) + (s.plus5 && p > 0 && !s.paroliMise && !s.etape ? " +" + q.D : "");
@@ -1436,7 +1437,7 @@ const OPPOSE_CH = { Rouge: "Noir", Noir: "Rouge", Pair: "Impair", Impair: "Pair"
 const familleCh = (ch) => ch === "Rouge" || ch === "Noir" ? 0 : ch === "Pair" || ch === "Impair" ? 1 : 2;
 const chanceDuNum = (f, x) => f === 0 ? (estRouge(x) ? "Rouge" : "Noir") : f === 1 ? (x % 2 === 0 ? "Pair" : "Impair") : x <= 18 ? "Manque" : "Passe";
 function avecCJ(s, cj) {
-  if (s.v === "D" || s.v === "X" || s.v === "C" || s.v === "V" || s.v === "W" || s.v === "O") {   // v27 : C aussi ; v22 : Radar séries (v25 : et Ultimate × Radar) — le radar choisit la chance ; la « Chance jouée » choisie est seulement GARDÉE (cjG) pour la remettre quand on revient à une autre version
+  if (s.v === "D" || s.v === "X" || s.v === "C" || s.v === "V" || s.v === "W" || s.v === "O" || s.v === "T") {   // v27 : C aussi ; v22 : Radar séries (v25 : et Ultimate × Radar) — le radar choisit la chance ; la « Chance jouée » choisie est seulement GARDÉE (cjG) pour la remettre quand on revient à une autre version
     if (cjDe(cj) !== "fixe")
       s.cjG = cjDe(cj);
     return s;
@@ -2861,7 +2862,7 @@ function departsDe(o, c, j, meth = METH) {
     return departsD(o, c);   // v22 : Radar séries
   if (!j && meth === "X")
     return departsX(o, c);   // v25 : Ultimate × Radar
-  if (!j && (meth === "V" || meth === "W" || meth === "O"))
+  if (!j && (meth === "V" || meth === "W" || meth === "O" || meth === "T"))
     return departsV(o, c, meth);   // v31
   if (!j && meth === "C")
     return departsC(o, c);   // v27 : La Couronne progressive
@@ -2949,7 +2950,7 @@ function statDepart(o, c, j, dep) {
     const m = MC_D[cleMcD(o, c)];
     return m ? { P: m.P, E: m.E } : { P: NaN, E: NaN };
   }
-  if (!j && (METH === "V" || METH === "W" || METH === "O")) {   // v31 : La Vague 3 (calcul exact)
+  if (!j && (METH === "V" || METH === "W" || METH === "O" || METH === "T")) {   // v31 : La Vague 3 (calcul exact)
     const m = mcVDe(c, METH);
     return { P: m.gagnantes, E: m.E };
   }
@@ -2973,7 +2974,7 @@ function statDepartPret(o, c, j, dep) {
     return mcDPret(o, c);   // v22
   if (!j && METH === "X")
     return mcXPret(o, c, XP_COURANT);   // v25
-  if (!j && (METH === "C" || METH === "V" || METH === "W" || METH === "O"))
+  if (!j && (METH === "C" || METH === "V" || METH === "W" || METH === "O" || METH === "T"))
     return true;   // v27 : chiffres pré-calculés
   return j ? !!CACHE_M[cleDpM(o, c, jeuDep(j, dep))] : !!CACHE[cleDp(o, c, dep)];
 }
@@ -4152,7 +4153,7 @@ const MC70_X = {"5/300":{"normal":{"P":0.852404,"Pcave":0,"Pzb":0.136361,"P70neg
 //   Ultimate+ : le stop zone B compte aussi les coups Radar terminés en zone B. Méthode bot 1 h : les coups Radar comptent dans les 70 coups.
 //   Toujours : jamais plus que ce qui manque pour l'objectif ni que le reste de la cave ; STOP à l'objectif ; cave vide : fin.
 const nomRO = "option Radar";
-const roPossible = (s) => !!s && !s.jeu && s.v !== "D" && s.v !== "X" && s.v !== "C" && s.v !== "V" && s.v !== "W" && s.v !== "O";   // v31 : pas pour La Vague 3   // v27 : pas pour la Couronne (pas des chances simples)
+const roPossible = (s) => !!s && !s.jeu && s.v !== "D" && s.v !== "X" && s.v !== "C" && s.v !== "V" && s.v !== "W" && s.v !== "O" && s.v !== "T";   // v31 : pas pour La Vague 3   // v27 : pas pour la Couronne (pas des chances simples)
 function avecRO(s, ro) {   // option Radar sur une session neuve (1 = cochée)
   if (ro === 1 && roPossible(s))
     s.ro = { B: D_B0 * pasD(s.obj), pal: 0, ch: "", m: 0, rd: [], nR: 0 };
@@ -4621,7 +4622,7 @@ const MC_RC_PRE = {"70":{"n":1000000,"max":70,"Pobj":0.090799,"PpivC":0.092891,"
 // paliers 1 → 2 → 4 jetons, tampon (perte ou 0 → retour à 1), PAS de stop-win (le champ objectif est ignoré), stop-loss −45, 70 coups. Le jeton choisi multiplie tout (jeton 1 € : 1 → 2 → 4 €).
 const nomV = "La Vague 3", nomW = "La Vague 3 à 1 jeton", V_COUPS = 70;
 const VG = { V: { nom: nomV, m: [10, 20, 40], sw: 150, sl: 300, c1: "10", wv: 70 }, W: { nom: nomW, m: [1, 2, 4], sw: null, sl: 45, c1: "1", wv: 7 } };
-const estVG = (v) => v === "V" || v === "W" || v === "O";
+const estVG = (v) => v === "V" || v === "W" || v === "O" || v === "T";   // v32 : T
 const vg = (s) => VG[s.v];
 const V_SW = 150, V_SL = 300, V_MISES = VG.V.m;
 function injouableV(obj, cave, key = "V") {
@@ -4632,6 +4633,7 @@ function injouableV(obj, cave, key = "V") {
 }
 function nouvelleV(chance, obj, cave, key = "V") {
   if (key === "O") return nouvelleO(chance, obj, cave);
+  if (key === "T") return nouvelleT(chance, obj, cave);   // v32
   const s = brut(chance, obj, cave, 1);
   s.v = key; s.vp = 0; s.nv = 0; s.vw = 0;   // vp : palier (0 = 10, 1 = 20, 2 = 40) ; nv : vagues complètes ; vw : gain de la vague en cours (mis en jeu)
   if (injouableV(obj, cave, key)) s.fin = "CAVE_VIDE";
@@ -4661,6 +4663,7 @@ function pasV(s, x) {   // un coup, sans texte
 }
 function conseilV(s0) {
   if (s0.v === "O") return conseilO(s0);
+  if (s0.v === "T") return conseilT(s0);   // v32
   const s = norm(s0);
   if (s.fin) return { mise: 0, chance: s.chance, etat: s.fin, note: "" };
   const b = miseV(s), nom = ["Coup 1", "Coup 2", "Coup 3"][s.vp];
@@ -4669,6 +4672,7 @@ function conseilV(s0) {
 }
 function jouerV(s0, x) {
   if (s0.v === "O") return jouerO(s0, x);
+  if (s0.v === "T") return jouerT(s0, x);   // v32
   const s = norm(s0);
   if (s.fin) return { etat: s, ligne: null };
   const c = conseilV(s), r = pasV(s, x), n = r.etat, b = r.b, regles = [], P = vg(s), M = P.m, src = P.nom + (s.v === "W" ? " (étude 1 h)" : " (fiche 1 h)");
@@ -4693,7 +4697,7 @@ function jouerV(s0, x) {
 function departsV(o, c, key = "V") {
   return DEPARTS.map((d) => ({ id: d.id, nom: d.nom, u: 1, S1: VG[key].m[0], S2: VG[key].m[1] || 0, S3: VG[key].m[2] || 0, D: 0, dispo: d.id === "normal", raison: d.id === "normal" ? "" : "Pas de départ réduit dans " + VG[key].nom + " : la base est fixée (" + VG[key].m.join(" → ") + " €).", note: "" }));
 }
-const misesVTxt = (key = "V") => key === "O" ? "base 5 € par cycle (objectif +5 € nets), même mise après une perte ou un zéro, +5 € après un gain en déficit (plafond 80 €), juste-gain ; stop-win +150 € · stop-loss −300 € · 70 coups" : key === "W" ? "base 1 € : 1 → 2 → 4 € (tampon sur perte ou zéro) ; pas de stop-win · stop-loss −45 € · 70 coups" : "base 10 € : 10 → 20 → 40 € (tampon sur perte ou zéro, retour à 10 € après la vague) ; stop-win +" + V_SW + " € · stop-loss −" + V_SL + " € · 70 coups";
+const misesVTxt = (key = "V") => key === "T" ? "base 1 € : palier 1 : 1 → 2 → 4 €, palier 2 (dès la 6e perte d'affilée) : 2 → 4 → 8 € ; stop-win +15 € · stop-loss −30 € · capital conseillé 100 € · 70 coups" : key === "O" ? "base 5 € par cycle (objectif +5 € nets), même mise après une perte ou un zéro, +5 € après un gain en déficit (plafond 80 €), juste-gain ; stop-win +150 € · stop-loss −300 € · 70 coups" : key === "W" ? "base 1 € : 1 → 2 → 4 € (tampon sur perte ou zéro) ; pas de stop-win · stop-loss −45 € · 70 coups" : "base 10 € : 10 → 20 → 40 € (tampon sur perte ou zéro, retour à 10 € après la vague) ; stop-win +" + V_SW + " € · stop-loss −" + V_SL + " € · 70 coups";
 // Calcul EXACT (propagation des probabilités avec le moteur de la session, sans simulation) : Rouge gagne 18/37, Noir perd 18/37, zéro 1/37 (La Partage), sessions de 70 coups au plus
 function exactV(cave, key = "V") {
   const o = { P: 0, Psl: 0, Pheure: 0, Pcave: 0, E: 0, gagnantes: 0, mis: 0, coups: 0 };
@@ -4717,7 +4721,7 @@ function exactV(cave, key = "V") {
   return o;
 }
 const MC_V = {};
-function mcVDe(cave, key = "V") { const k = key + cave; return MC_V[k] || (MC_V[k] = key === "O" ? simulerO(cave, 20000) : exactV(cave, key)); }
+function mcVDe(cave, key = "V") { const k = key + cave; return MC_V[k] || (MC_V[k] = key === "T" ? exactT(cave) : key === "O" ? simulerO(cave, 20000) : exactV(cave, key)); }
 // ===== FIN LA VAGUE 3 (moteur) =====
 // ===== v31 (ajout 19:22) : OSCAR'S GRIND, clé interne "O" (fiche du 03/12, section 3 et exemple page 2) =====
 // Chances simples, La Partage (zéro : demi-mise perdue), une seule chance fixe pour l'heure. Le moteur compte en jetons (1 jeton = 1 € de la fiche) ; le jeton choisi multiplie tout.
@@ -4804,6 +4808,97 @@ function simulerO(cave, N, graine) {   // même règles que pasO, boucle à nomb
   return st;
 }
 // ===== FIN OSCAR'S GRIND (moteur) =====
+// ===== v32 : TAMPON DOUBLE PALIER + PAROLI 3 COUPS, clé interne "T" (fiche du 10/12/2026) =====
+// Chances simples, La Partage. Unités = jetons (1 jeton = 1 € de la fiche ; jeton 5 € = base 5 €, jeton 10 € = base 10 €).
+// Palier 1 : 1 fixe, Paroli 1 → 2 → 4. Palier 2 dès la 6e perte (ou 0) consécutive : 2 fixe, Paroli 2 → 4 → 8, jusqu'à une vague bouclée.
+// Perte ou 0 : jamais de hausse, retour à la mise tampon du palier. Vague bouclée : +7 (P1) / +14 (P2), retour au palier 1, compteur à 0.
+// Stop-win +15, stop-loss −30, 70 coups misés. Respiration : x = 100 + n = lancer sans mise (n sorti), bilan et coups inchangés.
+const nomT = "Tampon Double Palier", T_M = { 1: [1, 2, 4], 2: [2, 4, 8] };
+VG.T = { nom: nomT, m: [1, 2, 4], sw: 15, sl: 30, c1: "1", wv: 7 };
+function nouvelleT(chance, obj, cave) {
+  const s = brut(chance, obj, cave, 1);
+  s.v = "T"; s.vp = 0; s.nv = 0; s.vw = 0; s.pal = 1; s.cl = 0; s.rsp = 0; s.nsm = 0;
+  if (injouableV(obj, cave, "T")) s.fin = "CAVE_VIDE";
+  return s;
+}
+const miseT = (s) => T_M[s.pal][s.vp];
+const respT = (s) => !s.fin && s.pal === 2 && s.vp === 0 && s.cl >= 7 && s.rsp < 2;
+function pasT(s, x) {
+  const n = { ...s }, ev = [];
+  if (x >= 100) { n.rsp = s.rsp + 1; n.nsm = s.nsm + 1; return { etat: n, b: 0, g: 0, res: "sans mise", ev: ["respiration"] }; }
+  const b = miseT(s); let res, g;
+  if (x === 0) { res = "zéro"; g = -b / 2; } else if (gagne(s.chance, x)) { res = "gagné"; g = b; } else { res = "perdu"; g = -b; }
+  n.bilan = s.bilan + g; n.coups = s.coups + 1; n.rsp = 0;
+  n.serie = g > 0 ? (s.serie > 0 ? s.serie + 1 : 1) : (s.serie < 0 ? s.serie - 1 : -1);
+  if (res === "gagné") {
+    n.cl = 0;
+    if (s.vp === 2) { n.vp = 0; n.vw = 0; n.nv = s.nv + 1; ev.push("vagueComplete"); if (s.pal === 2) ev.push("retourP1"); n.pal = 1; }
+    else { n.vp = s.vp + 1; n.vw = s.vw + g; ev.push(s.vp === 0 ? "montee2" : "montee3"); }
+  } else {
+    n.vp = 0; n.vw = 0; n.cl = s.cl + 1; ev.push(s.vp === 0 ? (res === "zéro" ? "zero1" : "perte1") : "casse");
+    if (s.pal === 1 && n.cl >= 6) { n.pal = 2; ev.push("passageP2"); }
+  }
+  if (n.bilan >= s.obj) n.fin = "OBJECTIF";
+  else if (n.bilan <= -VG.T.sl) n.fin = "STOP_LOSS";
+  else if (n.coups >= V_COUPS) n.fin = "HEURE";
+  else if (s.cave < VG.T.sl && miseT(n) > s.cave + n.bilan) n.fin = "CAVE_VIDE";
+  return { etat: n, b, g, res, ev };
+}
+function conseilT(s0) {
+  const s = norm(s0);
+  if (s.fin) return { mise: 0, chance: s.chance, etat: s.fin, note: "" };
+  const etat = "Palier " + s.pal + " (tampon " + T_M[s.pal][0] + " €) · Vague " + (s.nv + 1) + " · Coup " + (s.vp + 1) + "/3" + (s.vp ? " (gain de la vague en jeu : +" + fEur(s.vw) + " €)" : "") + " · pertes d'affilée : " + s.cl + " · coup misé " + (s.coups + 1) + "/" + V_COUPS;
+  return { mise: miseT(s), chance: s.chance, etat, note: "" };
+}
+function jouerT(s0, x) {
+  const s = norm(s0);
+  if (s.fin) return { etat: s, ligne: null };
+  const c = conseilT(s), r = pasT(s, x), n = r.etat, b = r.b, regles = [], src = nomT + " (fiche)", M = T_M[s.pal];
+  if (r.res === "sans mise") {
+    regles.push("Respiration : lancer sans mise (n° " + (x - 100) + "), bilan et compteur de coups inchangés ; mise tampon suivante " + miseT(n) + " €");
+    return { etat: n, ligne: { n: s.coups, num: x, sorti: x - 100, sm: 1, mise: 0, chance: s.chance, res: "sans mise", gain: 0, bilan: n.bilan, reste: s.cave + n.bilan, etatAvant: c.etat, action: "mise suivante " + miseT(n) + " €", regles, suivante: miseT(n) } };
+  }
+  regles.push("Palier " + s.pal + ", coup " + (s.vp + 1) + " de la vague : " + b + " € sur " + s.chance + " → " + (r.res === "zéro" ? "zéro : La Partage rend " + fEur(b / 2) + " €" : r.res) + " (" + (r.g >= 0 ? "+" : "") + fEur(r.g) + " €)");
+  for (const e of r.ev) {
+    if (e === "montee2") regles.push(src + " : gain, mise et gain restent sur le tapis → coup 2 à " + M[1] + " €");
+    else if (e === "montee3") regles.push(src + " : gain, tout reste sur le tapis → coup 3 à " + M[2] + " €");
+    else if (e === "vagueComplete") regles.push(src + " : vague bouclée → encaisse +" + (s.pal === 2 ? 14 : 7) + " € nets");
+    else if (e === "retourP1") regles.push(src + " : vague réussie au palier 2 → retour immédiat au palier 1 (1 €), compteur de pertes à 0");
+    else if (e === "perte1" || e === "zero1") regles.push(src + " : " + (e === "zero1" ? "zéro" : "perte") + " → tampon, jamais de hausse ; pertes d'affilée : " + n.cl);
+    else if (e === "casse") regles.push(src + " : la vague casse au coup " + (s.vp + 1) + " → retour au début de la vague du palier " + s.pal + " (" + M[0] + " €)");
+    else if (e === "passageP2") regles.push(src + " : 6e perte d'affilée → passage au palier 2 (2 € fixe, Paroli 2 → 4 → 8 €)");
+  }
+  let action;
+  if (n.fin === "OBJECTIF") action = "STOP : stop-win +" + s.obj + " € atteint, encaisse et quitte la borne";
+  else if (n.fin === "STOP_LOSS") action = "STOP : stop-loss −" + VG.T.sl + " € atteint, arrête la session";
+  else if (n.fin === "HEURE") action = "Fin de l'heure : 70 coups misés, arrête la session";
+  else if (n.fin === "CAVE_VIDE") action = "Cave insuffisante pour la mise suivante : fin de session";
+  else action = "mise suivante " + miseT(n) + " € (palier " + n.pal + ", coup " + (n.vp + 1) + " de la vague)";
+  const ligne = { n: n.coups, num: x, mise: b, chance: s.chance, res: r.res, gain: r.g, bilan: n.bilan, reste: s.cave + n.bilan, etatAvant: c.etat, action, regles, suivante: n.fin ? n.fin : miseT(n) };
+  return { etat: n, ligne };
+}
+function exactT(cave) {   // calcul exact (propagation des probabilités, moteur pasT), sans Respiration (qui ne change rien : lancers indépendants)
+  const o = { P: 0, Psl: 0, Pheure: 0, Pcave: 0, E: 0, gagnantes: 0, mis: 0, coups: 0 };
+  let cur = new Map(), s0 = nouvelleT("Rouge", 15, cave);
+  const fin = (s, p) => { o[s.fin === "OBJECTIF" ? "P" : s.fin === "STOP_LOSS" ? "Psl" : s.fin === "HEURE" ? "Pheure" : "Pcave"] += p; o.E += p * s.bilan; if (s.bilan > 0) o.gagnantes += p; o.coups += p * s.coups; };
+  if (s0.fin) { fin(s0, 1); return o; }
+  cur.set("0", { s: s0, p: 1 });
+  while (cur.size) {
+    const nx = new Map();
+    for (const { s, p } of cur.values()) {
+      o.mis += p * miseT(s);
+      for (const [x, q] of [[1, 18 / 37], [2, 18 / 37], [0, 1 / 37]]) {
+        const n = pasT(s, x).etat;
+        if (n.fin) { fin(n, p * q); continue; }
+        const k = n.pal + "|" + n.vp + "|" + (n.pal === 2 ? 0 : n.cl) + "|" + n.bilan + "|" + n.coups, e = nx.get(k);
+        if (e) e.p += p * q; else nx.set(k, { s: n, p: p * q });
+      }
+    }
+    cur = nx;
+  }
+  return o;
+}
+// ===== FIN TAMPON DOUBLE PALIER (moteur) =====
 
 // ===== INTERFACE (fichier HTML autonome) =====
 var CLE_S = 'roulette_v3_session';   // ancienne sauvegarde (v17 et avant) : reprise une fois puis remplacée
@@ -4848,7 +4943,7 @@ function reprendre(d) {
   if (!M && chances.indexOf(s0.chanceFixe) < 0) return false;
   if (s0.cj !== undefined && (M || cjDe(s0.cj) !== s0.cj)) return false;   // v19 : chance jouée (chances simples seulement)
   if (s0.jt !== undefined && (M || s0.jt === 100 || JET_S.indexOf(s0.jt) < 0)) return false;   // v20 : jeton (chances simples ; absent = 1 €)
-  if (!d.nums.every(function (x) { return typeof x === 'number' && x % 1 === 0 && x >= 0 && x <= 36; })) return false;
+  if (!d.nums.every(function (x) { return typeof x === 'number' && x % 1 === 0 && ((x >= 0 && x <= 36) || (!s0.jeu && s0.v === 'T' && x >= 100 && x <= 136)); })) return false;   // v32 : Respiration (lancer sans mise = 100 + n°)
   METH = methDe(d.meth); if (!M) METH = methDe(s0.v);
   if (s0.rp !== undefined && (M || s0.v !== 'D' || s0.rp !== 1)) return false;   // v24 : Radar prudent
   if (s0.xp !== undefined && (M || s0.v !== 'X' || s0.xp !== 1)) return false;   // v25 : Ultimate × Radar prudent
@@ -4991,7 +5086,7 @@ function appliquer(g, b) {
 }
 var FICHE_EN_COURS = '';
 function rendreFiche() {
-  var p = paramsFiche(); if (p.jeu) return rendreFicheM(p); if (METH === 'V' || METH === 'W' || METH === 'O') return dessinerFicheV(p); if (METH === 'C') return dessinerFicheC(p); if (METH === 'D') return dessinerFicheD(p); if (METH === 'X') return dessinerFicheX(p);   // v25   // v22
+  var p = paramsFiche(); if (p.jeu) return rendreFicheM(p); if (METH === 'V' || METH === 'W' || METH === 'O' || METH === 'T') return dessinerFicheV(p); if (METH === 'C') return dessinerFicheC(p); if (METH === 'D') return dessinerFicheD(p); if (METH === 'X') return dessinerFicheX(p);   // v25   // v22
   var k = cleDp(p.obj, p.cave, p.dep);
   if (FICHES[k]) return dessinerFiche(FICHES[k]);
   if (FICHE_EN_COURS === k) return; FICHE_EN_COURS = k; calcOn();
@@ -5666,6 +5761,7 @@ function statsVHtml(st, s) {
     '<div class="mini" style="margin-top:6px">' + (s.key === 'O' ? 'Simulation de 20 000 sessions avec le moteur de l\'appli (graine fixe, marge environ ±0,6 € sur le résultat moyen) : Rouge/Noir 18/37, zéro 1/37 (La Partage).' : 'Calcul exact (propagation des probabilités avec le moteur de l\'appli, sans simulation) : Rouge/Noir 18/37, zéro 1/37 (La Partage).') + ' <b>Chaque coup est indépendant : les numéros sortis ne changent pas ces chiffres.</b></div>';
 }
 function rendreAvecV(s) {
+  if (s.v === 'T') return rendreAvecT(s);   // v32
   var O = s.v === 'O', E = O ? eurO : eur, F = O ? fO : String;
   var c = conseil(s), el = $('conseil'), d = lignes[lignes.length - 1], P = vg(s), nm = P.nom, st = mcVDe(s.cave, s.v), sk = { obj: s.obj, cave: s.cave, key: s.v }, hasSW = P.sw !== null;
   el.className = 'carte conseil' + (s.fin === 'OBJECTIF' ? ' stop' : (s.fin ? ' out' : ''));
@@ -5718,6 +5814,7 @@ function rendreAvecV(s) {
 }
 function dessinerFicheV(p) {
   if (METH === 'O') return dessinerFicheO(p);
+  if (METH === 'T') return dessinerFicheT(p);   // v32
   var key = METH === 'W' ? 'W' : 'V', P = VG[key], tr = function (a, b) { return '<tr><td>' + a + '</td><td>' + b + '</td></tr>'; }, st = mcVDe(p.cave, key), m = P.m;
   var h = '<h2>Fiche conseil</h2><div><b>' + (P.sw === null ? 'sans stop-win' : '+' + p.obj + ' €') + ' sur ' + p.cave + ' € · ' + P.nom + '</b></div><h3>Tes mises (base ' + m[0] + ' €, recalculées par l\'appli)</h3><table class="nivtab">' +
     tr('Coup 1', m[0] + ' € · gagné +' + m[0] + ' € → coup 2 · perdu −' + m[0] + ' € (0 : −' + fEur(m[0] / 2) + ' €) → reste à ' + m[0] + ' €') + tr('Coup 2', m[1] + ' € · gagné +' + (m[0] + m[1]) + ' € cumulés → coup 3 · perdu : retour à ' + m[0] + ' €, perte nette −' + m[0] + ' €') + tr('Coup 3', m[2] + ' € · gagné +' + P.wv + ' € nets, retour à ' + m[0] + ' € · perdu : retour à ' + m[0] + ' €, perte nette −' + m[0] + ' €') +
@@ -5732,7 +5829,8 @@ function erreurV(o, c, k, key) {   // réglages (en jetons) : V : objectif +150,
   else if (c <= (P.sw === null ? P.sl : P.sw)) e.cave = P.nom + ' : la cave doit dépasser ' + (P.sw === null ? 'le stop-loss (−' + fJ(P.sl, k) : 'le stop-win (+' + fJ(P.sw, k)) + ' €).';
   return e;
 }
-function remplirV(key) {   // choix de La Vague 3 : V → stop-win de la fiche (+150) et cave 300 ; W → cave 300 (objectif non utilisé)
+function remplirV(key) {   // v32 : T → remplirT
+  if (key === 'T') return remplirT();   // choix de La Vague 3 : V → stop-win de la fiche (+150) et cave 300 ; W → cave 300 (objectif non utilisé)
   var P = VG[key || 'V'], jt = jetonBrouillon(), k = jt / 100, o = jt === 100 ? entier($('pObj').value) : jetonsDe($('pObj').value, jt), c = jt === 100 ? entier($('pCave').value) : jetonsDe($('pCave').value, jt);
   if (P.sw !== null && o !== P.sw) $('pObj').value = fJ(P.sw, k);
   if (!(c > (P.sw === null ? P.sl : P.sw))) $('pCave').value = fJ(300, k);
@@ -5742,6 +5840,7 @@ function majVague(lock) {   // note sous le menu Méthode (visible seulement ave
   var key = methDe($('meth').value), V = estVG(key) && $('genre').value === 'simple';
   if (!V) { if (n.style.display !== 'none') n.style.display = 'none'; return; }
   if (n.style.display !== '') n.style.display = '';
+  if (key === 'T') { metTexte(n, noteTTxt()); return; }   // v32
   var P = VG[key], tx = ''; try { var k = jetonBrouillon() / 100, c = Math.round(entier($('pCave').value) / k); tx = (c > (P.sw === null ? P.sl : P.sw) && c <= 2000 ? noteVSim(c, key) : ''); } catch (e) { tx = ''; }
   metTexte(n, P.nom + (key === 'W' ? ' (étude du 03/12) : base 1 → 2 → 4 €, tampon sur perte ou zéro, PAS de stop-win (le champ objectif n\'est pas utilisé), stop-loss −45 €, 70 coups' : ' (fiche du 03/12, méthode 1) : base 10 → 20 → 40 €, tampon sur perte ou zéro, stop-win +150 €, stop-loss −300 €, 70 coups') + ' ; une seule chance simple (choisie ci-dessus, fixe toute l\'heure). Les montants s\'entendent au jeton de 1 € : le jeton choisi multiplie tout. ' + tx);
 }
@@ -5761,6 +5860,67 @@ function dessinerFicheO(p) {
 function regleOHtml() {
   return '<p><b>' + nomO + '</b> (13e entrée, fiche du 03/12, section 3 « Oscar\'s Grind »). Chances simples, La Partage, une seule chance pour l\'heure. Départ de chaque cycle 5 € pour +5 € nets. Perte ou zéro : on rejoue exactement la même mise (tampon). Gain avec le cycle négatif ou nul : +5 € (plafond 80 €). Juste-gain : la mise suivante est plafonnée au montant exact qui manque pour +5 € (2,50 € dans l\'exemple de la fiche, qui écrit « ou 5 € » : l\'appli joue le montant exact). Cycle à +5 € : retour à 5 €. Arrêts de séance de la checklist de la fiche, appliqués aussi à Oscar : stop-win +150 €, stop-loss −300 €, 70 coups. Au jeton de 1 € ; le jeton choisi multiplie tout (2,50 € n\'est alors pas un multiple du jeton).</p>';
 }
+// ===== v32 : INTERFACE « Tampon Double Palier » (clé "T" seulement) =====
+var RESP_T = 0;
+var RAPPEL_T = 'L\'avantage reste au casino : 1,35 % de chaque mise sur les chances simples avec La Partage (−1,35 % en La Partage). Aucune progression ne change l\'espérance : en moyenne environ −1,35 € par heure en base 1 €, et sur 100 heures enchaînées le capital de 100 € est le plus souvent perdu. Les « 0 % de ruine » de la fiche ne valent que pour une seule heure (stop-loss).';
+function baseTTxt(k) { return 'base ' + fJ(1, k) + ' € · palier 1 : ' + fJ(1, k) + ' → ' + fJ(2, k) + ' → ' + fJ(4, k) + ' € · palier 2 : ' + fJ(2, k) + ' → ' + fJ(4, k) + ' → ' + fJ(8, k) + ' € · stop-win +' + fJ(15, k) + ' € · stop-loss −' + fJ(30, k) + ' € · capital conseillé ' + fJ(100, k) + ' €'; }
+var saisirAvantT = saisir;
+saisir = function (x) { var s = etat(); if (RESP_T && !estM(s) && s.v === 'T' && respT(s) && x >= 0 && x <= 36) x = 100 + x; RESP_T = 0; return saisirAvantT(x); };
+function armerRespT() { RESP_T = RESP_T ? 0 : 1; rendre(); }
+function rendreAvecT(s) {
+  var c = conseilT(s), el = $('conseil'), d = lignes[lignes.length - 1], P = VG.T, st = mcVDe(s.cave, 'T'), k = JS;
+  el.className = 'carte conseil' + (s.fin === 'OBJECTIF' ? ' stop' : (s.fin ? ' out' : ''));
+  var rap = '<div class="etat">' + esc(RAPPEL_T) + '</div>', base = '<div class="etat">' + esc(nomT + ' · base 1 € · capital conseillé 100 € · stop-win +15 € · stop-loss −30 € · 60 min ou 70 coups') + '</div>';
+  if (s.fin === 'OBJECTIF') el.innerHTML = '<div class="mise">STOP ✔</div><div class="etat" style="font-size:18px;font-weight:700">Stop-win +' + s.obj + ' € atteint — bilan ' + eur(s.bilan) + ' au coup ' + s.coups + '</div><div class="etat">Encaisse et quitte la borne.</div>' + base + rap;
+  else if (s.fin === 'STOP_LOSS') el.innerHTML = '<div class="mise">STOP</div><div class="etat" style="font-size:18px;font-weight:700">Stop-loss −30 € atteint — bilan ' + eur(s.bilan) + ' au coup ' + s.coups + '</div><div class="etat">Arrête la session, ne recharge pas.</div>' + base + rap;
+  else if (s.fin === 'HEURE') el.innerHTML = '<div class="mise">FIN</div><div class="etat" style="font-size:18px;font-weight:700">Fin de l\'heure : 70 coups misés — bilan ' + eur(s.bilan) + '</div><div class="etat">Clôture la session.</div>' + base + rap;
+  else if (s.fin) el.innerHTML = '<div class="mise">FIN</div><div class="etat" style="font-size:18px;font-weight:700">' + (s.coups ? 'Cave insuffisante — bilan ' + eur(s.bilan) : esc(injouableV(s.obj, s.cave, 'T') || 'Session terminée')) + '</div>' + base + rap;
+  else {
+    var cc = c.chance === 'Rouge' ? 'ch-Rouge' : (c.chance === 'Noir' ? 'ch-Noir' : 'ch-autre'), rs = respT(s);
+    if (!rs) RESP_T = 0;
+    el.innerHTML = '<div class="lab">' + nomT + ' · ' + (s.coups ? 'Coup misé n° ' + (s.coups + 1) + ' / ' + V_COUPS : 'Premier coup') + ' · stop-win +' + s.obj + ' € · stop-loss −30 € · cave ' + s.cave + ' €</div>' +
+      (RESP_T ? '<div class="mise">Respiration : 0 € <span style="font-size:24px">(lancer sans mise)</span></div><div class="etat">Ne mise pas. Touche le numéro sorti : il est noté, le bilan et le compteur de coups ne bougent pas.</div>'
+        : '<div class="mise">Mise : ' + c.mise + ' € <span style="font-size:24px">sur</span> <span class="ch ' + cc + '">' + c.chance + '</span></div>') +
+      '<div class="etat">' + esc(c.etat) + '</div>' + base +
+      (s.vp ? '<div class="alerte a-p3"><b>Vague en cours</b> : laisse la mise et le gain sur le tapis (' + c.mise + ' € en tout).</div>' : '') +
+      (rs ? '<div class="alerte a-p3"><b>Option Respiration</b> : ' + s.cl + ' pertes d\'affilée (plus de 6). Tu peux laisser passer 1 ou 2 lancers sans miser avant de reposer la mise tampon de 2 € (lancers sans mise depuis le dernier coup : ' + s.rsp + ' / 2). <button type="button" id="btnRespT" onclick="armerRespT()">' + (RESP_T ? 'Annuler : je mise ce lancer' : 'Ce lancer sans mise (Respiration)') + '</button></div>' : '') +
+      '<div class="note" style="opacity:.9">' + esc(RAPPEL_T) + '</div>';
+  }
+  var lo = -30, hi = 15, pos = function (v) { return (100 * (v - lo) / (hi - lo)).toFixed(2) + '%'; }, j = '';
+  [[lo, '−' + fJS(30)], [0, '0'], [hi, '+' + fJS(15)]].forEach(function (m) { j += '<div class="tk" style="left:' + pos(m[0]) + '"></div><div class="mk" style="left:' + pos(m[0]) + '">' + m[1] + '</div>'; });
+  var bv = Math.max(lo, Math.min(hi, s.bilan)); j += '<div class="cur" style="left:calc(' + pos(bv) + ' - 2px)"></div><div class="val" style="left:' + pos(bv) + '">' + eur(s.bilan) + '</div>'; $('jauge').innerHTML = j;
+  $('tuiles').innerHTML = '<div><b>' + eur(s.bilan) + '</b><span>Bilan</span></div><div><b>' + eur(s.cave + s.bilan, false) + '</b><span>Tapis (reste en cave)</span></div><div><b>' + (s.fin ? '—' : 'Palier ' + s.pal + ' · ' + (s.vp + 1) + ' / 3') + '</b><span>Palier · coup de la vague</span></div><div><b>' + (s.fin ? '—' : miseT(s) + ' €') + '</b><span>Mise du coup</span></div><div><b>' + s.cl + '</b><span>Pertes d\'affilée</span></div><div><b>' + s.nv + ' · ' + s.nsm + '</b><span>Vagues bouclées · lancers sans mise</span></div>';
+  $('explic').innerHTML = '<h2>Ce que dit la fiche</h2>' + (d ? '<div style="font-size:13.5px">' + (d.sm ? 'Lancer sans mise : n° <b>' + d.sorti + '</b>' : 'Coup ' + d.n + ' : n° <b>' + d.num + '</b> → <b>' + d.res + '</b> (' + eur(d.gain) + ' sur ' + d.mise + ' € ' + esc(d.chance) + ')') + '</div><ul class="regles">' + d.regles.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>' : '<div style="font-size:13px">Pose ' + c.mise + ' € sur ' + esc(c.chance) + ', lance, puis touche le numéro sorti.</div>');
+  $('proba').innerHTML = '<h2>Tes chances (calcul exact)</h2><div class="mini" style="margin:6px 0">Une session neuve (+15 € / −30 € / 70 coups) :</div>' + statsVHtml(st, { obj: s.obj, cave: s.cave, key: 'T' });
+  $('botCorps').innerHTML = '<div class="botpq"><b>' + nomT + ' :</b> le Conseil du bot ne s\'applique pas à cette version — suis la carte « Ta prochaine mise ».</div><div class="botrap">Rappel honnête : ' + esc(RAPPEL_T) + '</div>';
+  $('botNegNote').innerHTML = '';
+  $('nsess').innerHTML = '<h2>Sur plusieurs sessions</h2><div class="mini">Sur 10 sessions neuves : résultat moyen total ' + eur2(10 * st.E) + '. Sur 100 : ' + eur2(100 * st.E) + '.</div>';
+  var nm = 0, ng = 0, nz = 0, np = 0, mise = 0, bas = 0; lignes.forEach(function (l) { if (l.sm) return; nm++; if (l.res === 'gagné') ng++; else if (l.res === 'zéro') nz++; else np++; mise += l.mise; bas = Math.min(bas, l.bilan); });
+  $('stats').innerHTML = '<div><b>' + nm + '</b><span>Coups misés</span></div><div><b>' + ng + ' / ' + nz + ' / ' + np + '</b><span>Gains / zéros / pertes</span></div><div><b>' + eur(mise, false) + '</b><span>Total misé</span></div><div><b>' + eur(bas) + '</b><span>Plus bas atteint</span></div><div><b>' + s.nsm + '</b><span>Lancers sans mise</span></div>';
+  majVerrou(s); $('regleMulti').innerHTML = regleMulti(s); rendreFiche();
+  $('regleEch').innerHTML = regleEchelle(s, prm(s)); $('regleR').innerHTML = regleRHtml(s, null); $('regleA').innerHTML = regleAHtml(s); $('regleDval').innerHTML = ''; $('regleXval').innerHTML = '';
+  $('regleCval').innerHTML = '<p><b>' + nomT + ' — appliquée à cette session.</b> Chance ' + esc(s.chanceFixe) + ' toute l\'heure · base 1 € · palier 1 : 1 → 2 → 4 € · palier 2 : 2 → 4 → 8 € · stop-win +' + s.obj + ' € · stop-loss −30 € · capital conseillé 100 € · 70 coups · cave ' + s.cave + ' €.</p>';
+  var hh = ''; for (var q = lignes.length - 1; q >= 0; q--) { var l = lignes[q];
+    hh += '<div class="l"><div class="t"><span>' + (l.sm ? 'sans mise · n° <b>' + l.sorti + '</b> · 0 €' : '#' + l.n + ' · n° <b>' + l.num + '</b> · ' + l.mise + ' € ' + esc(l.chance)) + '</span><span>' + l.res + ' ' + eur(l.gain) + '</span><span>' + eur(l.bilan) + '</span></div><div class="r2">' + esc(l.etatAvant) + ' → ' + (typeof l.suivante === 'number' ? 'mise suivante ' + l.suivante + ' €' : 'fin') + ' · ' + esc(l.regles.join(' · ')) + '</div></div>'; }
+  $('hist').innerHTML = hh || '<div class="mini">Les coups s\'afficheront ici.</div>';
+  var bs = document.querySelectorAll('.tapis button'); for (var n = 0; n < bs.length; n++) { bs[n].disabled = !!s.fin; bs[n].classList.remove('cib'); }
+  $('annuler').disabled = pile.length < 2; reancrer();
+}
+function dessinerFicheT(p) {
+  var tr = function (a, b) { return '<tr><td>' + a + '</td><td>' + b + '</td></tr>'; }, st = mcVDe(p.cave, 'T');
+  var h = '<h2>Fiche conseil</h2><div><b>+' + p.obj + ' € sur ' + p.cave + ' € · ' + nomT + '</b></div><h3>Tes mises (base 1 €, capital conseillé 100 €)</h3><table class="nivtab">' +
+    tr('Palier 1 (0 à 5 pertes d\'affilée)', '1 € fixe · Paroli 1 → 2 → 4 € (vague +7 €)') + tr('Palier 2 (dès la 6e perte d\'affilée)', '2 € fixe · Paroli 2 → 4 → 8 € (vague +14 €), puis retour au palier 1') + tr('Perte ou 0', 'jamais de hausse : mise tampon du palier (0 : La Partage)') + tr('Stop-win / stop-loss', '+15 € / −30 €') + tr('Fin de l\'heure', '60 min ou 70 coups') + tr('Respiration (option)', 'après plus de 6 pertes d\'affilée : 1 ou 2 lancers sans mise') + '</table>';
+  h += '<h3>Une session (calcul exact)</h3>' + statsVHtml(st, { obj: p.obj, cave: p.cave, key: 'T' }) + '<div class="conseil">' + esc(RAPPEL_T) + '</div>';
+  $('fiche').innerHTML = h; reancrer();
+}
+function remplirT() { var jt = jetonBrouillon(), k = jt / 100; $('pObj').value = fJ(15, k); $('pCave').value = fJ(100, k); }
+function noteTTxt() { var k = jetonBrouillon() / 100, tx = ''; try { var m = mcVDe(100, 'T'); tx = ' Calcul exact (session neuve) : ' + (100 * m.gagnantes).toFixed(1).replace('.', ',') + ' % de sessions gagnantes, ' + (100 * m.Psl).toFixed(1).replace('.', ',') + ' % au stop-loss, résultat moyen ' + (m.E < 0 ? '−' : '+') + Math.abs(m.E * k).toFixed(2).replace('.', ',') + ' € par heure.'; } catch (e) {}
+  return nomT + ' (fiche du 10/12) : ' + baseTTxt(k) + ' ; gel sur perte ou 0, retour au palier 1 après une vague, 60 min ou 70 coups, option Respiration ; une seule chance simple, La Partage. ' + RAPPEL_T + tx; }
+function regleTHtml() {
+  return '<p><b>' + nomT + '</b> (14e entrée, fiche « Le Tampon Double Palier + Paroli 3 Coups » du 10/12). Chance simple fixe, La Partage. Palier 1 : 1 € fixe tant qu\'il y a 0 à 5 pertes d\'affilée, Paroli 1 → 2 → 4 € (+7 €). Palier 2 dès la 6e perte d\'affilée (le 0 compte comme un échec) : 2 € fixe, Paroli 2 → 4 → 8 € (+14 €), jusqu\'à une vague bouclée, puis retour immédiat au palier 1. Perte ou 0 : jamais de doublement. Vague cassée au coup 2 ou 3 : retour au début de la vague du palier en cours. Stop-win +15 €, stop-loss −30 €, 60 min ou 70 coups. Option Respiration : après plus de 6 pertes d\'affilée, 1 ou 2 lancers sans mise (le numéro est noté, ni le bilan ni le compteur de coups ne bougent). Au jeton de 1 € ; jeton 5 € = base 5 € (capital 500 €, +75 / −150 €), jeton 10 € = base 10 € (capital 1 000 €, +150 / −300 €). ' + esc(RAPPEL_T) + '</p>';
+}
+(function () { var a = $('regleT'); if (a) a.innerHTML = regleTHtml(); })();
+// ===== FIN INTERFACE TAMPON DOUBLE PALIER =====
 // ===== INTERFACE — MISES MULTIPLES (tiers du cylindre, douzaine, carré, plein) =====
 function estM(s) { return !!(s && s.jeu); }
 function eurM(v, sign) { return (v < 0 ? '−' : (v > 0 && sign !== false ? '+' : '')) + fEur(Math.abs(v)) + ' €'; }
@@ -6256,7 +6416,7 @@ function majChoixRadar(lock) {
   majVague(lock);   // v31 : La Vague 3
   var Cc = methDe($('meth').value) === 'C' && $('genre').value === 'simple'; if (n) metTexte(n, Cc ? 'Chance et « Chance jouée » : non utilisées par La Couronne (pleins, chevaux et carrés autour du pivot)' : 'Chance choisie automatiquement par le radar'); D = D || Cc;   // v27
   var Vv = estVG(methDe($('meth').value)) && $('genre').value === 'simple';   // v31 : La Vague 3 : la chance se choisit, « Chance jouée » grisée
-  if (Vv && !D) { metDesactive($('mode'), lock); metDesactive($('cj'), true); $('lMode').classList.remove('grise'); $('lCJ').classList.add('grise'); if (n) { metTexte(n, '« Chance jouée » : non utilisée par La Vague 3 (une seule chance simple, fixe toute l\'heure)'); n.style.display = ''; } }
+  if (Vv && !D) { metDesactive($('mode'), lock); metDesactive($('cj'), true); $('lMode').classList.remove('grise'); $('lCJ').classList.add('grise'); if (n) { metTexte(n, '« Chance jouée » : non utilisée par ' + (methDe($('meth').value) === 'T' ? nomT : 'La Vague 3') + ' (une seule chance simple, fixe toute l\'heure)'); n.style.display = ''; } }
   else if (D) { metDesactive($('mode'), true); metDesactive($('cj'), true); $('lMode').classList.add('grise'); $('lCJ').classList.add('grise'); if (n) n.style.display = ''; }
   else if ($('lMode').classList.contains('grise') || (n && n.style.display !== 'none')) { metDesactive($('mode'), lock); metDesactive($('cj'), lock); $('lMode').classList.remove('grise'); $('lCJ').classList.remove('grise'); if (n) n.style.display = 'none'; }
 }
