@@ -133,7 +133,7 @@ html{overflow-anchor:none}
 <div class="mini" id="noteRadarCh" style="display:none;margin:2px 0 6px;font-weight:700;color:#ffd54f">Chance choisie automatiquement par le radar</div>
 <label id="lMeth" class="lab">Méthode (toute la session)
 <select id="meth" autocomplete="off"><option value="2.1">Méthode v2.1 (paliers 10 / 15 / 30 €)</option><option value="2.2">Méthode v2.2 (ouverture 10 €, paliers 7 / 15 / 30 €)</option><option value="3">Méthode v3 complète (Paroli 2 coups, max 60 €)</option><option value="B">Version B (attente / montée, max 60 €)</option><option value="R">Ultimate Roulette (fiche V3 : repli 10 / 7 / 5 / 3 / 2 €, verrou, Paroli jusqu'à 5 paliers)</option><option value="U">Ultimate+ (stop zone B) : comme Ultimate Roulette, mais la session s'arrête au 20e coup joué en zone B</option><option value="A">Méthode bot 1 h : STOP à l'objectif, sinon 70 coups ; mise = ce qui manque (max 20 % de la cave) jusqu'au plancher −50 % de la cave, puis 1 €</option><option value="D">Radar séries : fiche V4, radar sur 3 paires, doublet, tampon D'Alembert 2 → 8 €, Paroli de série (chances simples)</option><option value="X">Ultimate × Radar : le radar choisit quand miser et sur quelle chance, Ultimate+ fixe la mise (crans, Paroli en escalier, stop zone B) (chances simples)</option><option value="C">La Couronne progressive (guide du 22/11) : pleins, chevaux et carrés autour d'un pivot, cycle 1 / 5 / 9 / 13 / 18 €, stop-win +60 €, stop-loss 2 cycles sans touche</option><option value="V">La Vague 3 (fiche 1 h du 03/12) : base 10 → 20 → 40 €, tampon sur perte ou 0, stop-win +150 €, stop-loss −300 €, 70 coups (chances simples)</option><option value="W">La Vague 3 à 1 € (étude du 03/12) : 1 → 2 → 4 €, tampon sur perte ou 0, pas de stop-win, stop-loss −45 €, 70 coups (chances simples)</option><option value="O">Oscar's Grind (fiche du 03/12, section 3) : cycles de +5 € nets, départ 5 €, même mise après perte ou 0, +5 € après gain en déficit (plafond 80 €), juste-gain, stop-win +150 €, stop-loss −300 €, 70 coups (chances simples)</option><option value="T">Tampon Double Palier (fiche du 10/12) : 1 € fixe, Paroli 1 → 2 → 4 ; 2 € fixe dès la 6e perte, Paroli 2 → 4 → 8 ; gel sur perte ou 0, retour au palier 1 après une vague, stop-win +15 €, stop-loss −30 €, 70 coups, option Respiration (chances simples)</option><option value="O10">Oscar +10 (encaisse dès +10 €, optimale 70 coups) : mêmes mises qu'Oscar's Grind, encaissement dès l'objectif choisi (+10 € par défaut, cave 300 €) au lieu de +150 €, stop-loss −300 €, 70 coups (chances simples) — espérance négative</option><option value="TP">Tampon +10 (encaisse dès +10 €, stop −50 €) : départ 5 €, même mise après perte ou 0, +5 € après un gain en déficit (plafond 10 €), jamais plus que ce qui manque, stop −50 €, 70 coups (chances simples) — espérance négative</option><option value="TR">Trio Paroli (2 / 3 / 4 coups + paliers + Cap objectif) : 2 jetons 1–18, 1 sur 1–12, 1 sur Rouge ; Paroli indépendant ×2, paliers &amp; Cap objectif modifiables en direct — espérance négative</option><option value="TDA">Trio d'Alembert (cap 6) : 2 jetons 1–18, 1 sur 1–12, 1 sur Rouge ; d'Alembert pur global (cap 4 / 5 / 6 / 8), Cap objectif modifiable en direct — espérance négative</option></select></label>
-<div class="mini" id="noteMeth" style="margin-top:4px">v2.1 par défaut. v2.2 (fiche du 18/11) : Palier 1 amorti à 7 €, verrou positif, Paroli sécurisé 20 → 30 → 50 € en Palier 2. v3 complète : toutes les idées de la v2.2 (paliers, +5, réserve, verrou, filet, reset) avec un Paroli à 2 coups tout le long et jamais plus de 60 € (à +50 € / 300 €). Version B : Paroli 2 coups doublé, mise d&#39;attente 5 € après 3 pertes d&#39;affilée, +10 € après 2 gains d&#39;affilée, jamais plus de 60 €. v2.2, v3 complète et B : chances simples seulement. Ultimate Roulette (Paroli à repli progressif, fiche V3 du 18/11) : 10 € à l&#39;ouverture, repli 7 / 5 / 3 / 2 € après des pertes d&#39;affilée (5 / 3 / 2 € quand le bilan est sous −25 €), après une perte jamais plus que la mise perdue (verrou, 2 € minimum), Paroli en escalier avec réserve (jusqu&#39;à 2 → 4 → 6 → 10 → 18 € sous −25 €), reprise 5 € et reset ; disponible aussi pour tiers, douzaine, carrés et pleins (transposition déclarée) ; mise de départ jamais sous 5 mises minimales (ni 8), relevée si besoin et signalée, pour que les crans restent distincts. Ultimate+ (stop zone B, 19/11) : Ultimate Roulette à l&#39;identique, plus un arrêt au 20e coup terminé en zone B dans la session (compte cumulé) ; disponible aussi pour les autres mises. Méthode bot 1 h (19/11) : 70 coups au plus et STOP dès l&#39;objectif atteint ; sous l&#39;objectif, mise = ce qui manque (au plus 20 % de la cave, jamais sous −50 % de la cave), plancher atteint : 1 € ; chances simples seulement. L&#39;avantage reste au casino avec toutes : 1,35 % de chaque mise sur chances simples avec La Partage, 2,70 % sur les autres mises. Oscar +10 (v33, 17/12) : les mises d&#39;Oscar&#39;s Grind, mais on encaisse dès l&#39;objectif (+10 € par défaut, cave 300 €) ; analyse des 70 coups : 96 % de réussite, résultat moyen environ −2 € par session (espérance négative, avantage casino 1,35 % sur chances simples). Tampon +10 (v33, 17/12) : départ 5 €, même mise après une perte ou un 0, +5 € après un gain en déficit (plafond 10 €), encaisse dès +10 €, stop −50 € ; simulation : 82,7 % de réussite, résultat moyen −0,94 € par session, environ −52 € quand ça perd (Oscar +10 : 96,3 %, environ −308 € quand ça perd). Trio Paroli (v36, 22/12) : 2 jetons sur 1–18, 1 sur 1–12, 1 sur Rouge (base 4 jetons), Paroli indépendant ×2 (2 / 3 / 4 coups) + paliers de bankroll (Fixe / Greed / Greed fort / Tampon) + Cap objectif (retour base 4 u dès qu'il manque ≤ 4 u), modifiables en direct ; espérance négative (~−1,69 % par euro misé avec La Partage). Trio d'Alembert (cap 6) (v37, 24/12) : même base 2 jetons sur 1–18, 1 sur 1–12, 1 sur Rouge ; d'Alembert pur global, sans Paroli (+1 cran après un coup perdant, −1 après un coup gagnant, plafond cap 4 / 5 / 6 / 8, défaut 6) + Cap objectif modifiable en direct ; espérance négative (l'avantage reste au casino).</div>
+<div class="mini" id="noteMeth" style="margin-top:4px">v2.1 par défaut. v2.2 (fiche du 18/11) : Palier 1 amorti à 7 €, verrou positif, Paroli sécurisé 20 → 30 → 50 € en Palier 2. v3 complète : toutes les idées de la v2.2 (paliers, +5, réserve, verrou, filet, reset) avec un Paroli à 2 coups tout le long et jamais plus de 60 € (à +50 € / 300 €). Version B : Paroli 2 coups doublé, mise d&#39;attente 5 € après 3 pertes d&#39;affilée, +10 € après 2 gains d&#39;affilée, jamais plus de 60 €. v2.2, v3 complète et B : chances simples seulement. Ultimate Roulette (Paroli à repli progressif, fiche V3 du 18/11) : 10 € à l&#39;ouverture, repli 7 / 5 / 3 / 2 € après des pertes d&#39;affilée (5 / 3 / 2 € quand le bilan est sous −25 €), après une perte jamais plus que la mise perdue (verrou, 2 € minimum), Paroli en escalier avec réserve (jusqu&#39;à 2 → 4 → 6 → 10 → 18 € sous −25 €), reprise 5 € et reset ; disponible aussi pour tiers, douzaine, carrés et pleins (transposition déclarée) ; mise de départ jamais sous 5 mises minimales (ni 8), relevée si besoin et signalée, pour que les crans restent distincts. Ultimate+ (stop zone B, 19/11) : Ultimate Roulette à l&#39;identique, plus un arrêt au 20e coup terminé en zone B dans la session (compte cumulé) ; disponible aussi pour les autres mises. Méthode bot 1 h (19/11) : 70 coups au plus et STOP dès l&#39;objectif atteint ; sous l&#39;objectif, mise = ce qui manque (au plus 20 % de la cave, jamais sous −50 % de la cave), plancher atteint : 1 € ; chances simples seulement. L&#39;avantage reste au casino avec toutes : 1,35 % de chaque mise sur chances simples avec La Partage, 2,70 % sur les autres mises. Oscar +10 (v33, 17/12) : les mises d&#39;Oscar&#39;s Grind, mais on encaisse dès l&#39;objectif (+10 € par défaut, cave 300 €) ; analyse des 70 coups : 96 % de réussite, résultat moyen environ −2 € par session (espérance négative, avantage casino 1,35 % sur chances simples). Tampon +10 (v33, 17/12) : départ 5 €, même mise après une perte ou un 0, +5 € après un gain en déficit (plafond 10 €), encaisse dès +10 €, stop −50 € ; simulation : 82,7 % de réussite, résultat moyen −0,94 € par session, environ −52 € quand ça perd (Oscar +10 : 96,3 %, environ −308 € quand ça perd). Trio Paroli v38 (26/12) : 2 jetons sur 1–18, 1 sur 1–12, 1 sur Rouge (base 4 jetons), Paroli indépendant ×2 (2 / 3 / 4 coups) + paliers de bankroll (Fixe / Greed / Greed fort / Tampon) + Cap objectif (retour base 4 u dès qu'il manque ≤ 4 u), modifiables en direct ; espérance négative (~−1,69 % par euro misé avec La Partage). Trio d'Alembert (cap 6) (v37, 24/12) : même base 2 jetons sur 1–18, 1 sur 1–12, 1 sur Rouge ; d'Alembert pur global, sans Paroli (+1 cran après un coup perdant, −1 après un coup gagnant, plafond cap 4 / 5 / 6 / 8, défaut 6) + Cap objectif modifiable en direct ; espérance négative (l'avantage reste au casino).</div>
 <div class="mini" id="noteA" style="margin-top:6px"></div>
 <div class="mini" id="noteD" style="margin-top:6px"></div>
 <div class="mini" id="noteX" style="margin-top:6px"></div>
@@ -148,7 +148,7 @@ html{overflow-anchor:none}
 <div id="lRadarOpt" style="display:none;margin-top:8px"><label for="roOpt" style="display:flex;gap:10px;align-items:center;font-size:15px"><input type="checkbox" id="roOpt" autocomplete="off" style="width:22px;height:22px"> <span><b>Option Radar</b> (désactivée par défaut) : aucun coup d'attente ; sur un doublet au radar (2 derniers numéros identiques sur Rouge/Noir, Pair/Impair ou Manque/Passe), mise Radar séries ; sinon, mise normale de la méthode choisie</span></label><div class="mini" id="noteRO" style="margin-top:4px"></div></div>
 <div id="lTrio" style="display:none;margin-top:8px"><label class="lab" for="trCap">Plafond du Paroli (Trio Paroli)
 <select id="trCap" autocomplete="off"><option value="2">Paroli 2 coups (1× → 2×)</option><option value="3" selected>Paroli 3 coups (1× → 2× → 4×)</option><option value="4">Paroli 4 coups (1× → 2× → 4× → 8×)</option></select></label><label class="lab" for="trPal" style="margin-top:6px">Palier de bankroll (modifiable en direct pendant le jeu)
-<select id="trPal" autocomplete="off"><option value="off">Fixe (off — mise ×1)</option><option value="greed" selected>Greed (×2 sous −50 €)</option><option value="greed2">Greed fort (×2 sous −50 €, ×4 sous −150 €)</option><option value="tampon">Tampon (÷2 sous −100 €)</option></select></label><label class="lab" for="trCapObj" style="margin-top:6px;display:flex;align-items:center;gap:8px;cursor:pointer"><input type="checkbox" id="trCapObj" checked autocomplete="off" style="width:auto;margin:0"><span id="trCapObjLbl">Cap objectif : retour base 4 € dès qu'il manque ≤ 4 €</span></label><div class="mini" id="noteTrio" style="margin-top:4px"></div></div>
+<select id="trPal" autocomplete="off"><option value="off">Fixe (off — mise ×1)</option><option value="greed" selected>Greed (×2 sous −50 €)</option><option value="greed2">Greed fort (×2 sous −50 €, ×4 sous −150 €)</option><option value="tampon">Tampon (÷2 sous −100 €)</option></select></label><label class="lab" for="trCapObj" style="margin-top:6px;display:flex;align-items:center;gap:8px;cursor:pointer"><input type="checkbox" id="trCapObj" checked autocomplete="off" style="width:auto;margin:0"><span id="trCapObjLbl">Cap objectif : retour base 4 € dès qu'il manque ≤ 4 €</span></label><label class="lab" for="trGreedSeuil" style="margin-top:6px">Seuil Greed (Trio Paroli)<select id="trGreedSeuil" autocomplete="off"><option value="30">−30 €</option><option value="50" selected>−50 € (par défaut)</option><option value="80">−80 €</option></select></label><label class="lab" for="trSl" style="margin-top:6px">Stop-loss optionnel (Trio Paroli)<select id="trSl" autocomplete="off"><option value="0" selected>OFF (désactivé)</option><option value="100">−100 €</option><option value="150">−150 €</option><option value="200">−200 €</option></select></label><label class="lab" for="trCapTab" style="margin-top:6px">Cap table — mise totale max par coup (Trio Paroli)<select id="trCapTab" autocomplete="off"><option value="0" selected>OFF (illimité)</option><option value="16">16 € maximum par coup</option><option value="32">32 € maximum par coup</option><option value="64">64 € maximum par coup</option></select></label><div class="mini" id="noteTrio" style="margin-top:4px"></div></div>
 <div id="lTDA" style="display:none;margin-top:8px"><label class="lab" for="tdaCap">Plafond (cap) du d'Alembert (Trio d'Alembert)<select id="tdaCap" autocomplete="off"><option value="4">Cap 4 (pic max 16 jetons)</option><option value="5">Cap 5 (pic max 20 jetons)</option><option value="6" selected>Cap 6 (pic max 24 jetons)</option><option value="8">Cap 8 (pic max 32 jetons)</option></select></label><label class="lab" for="tdaCapObj" style="margin-top:6px;display:flex;align-items:center;gap:8px;cursor:pointer"><input type="checkbox" id="tdaCapObj" checked autocomplete="off" style="width:auto;margin:0"><span id="tdaCapObjLbl">Cap objectif : retour base 4 € dès qu'il manque ≤ 4 €</span></label><div class="mini" id="noteTDA" style="margin-top:4px"></div></div>
 <div id="lPrudentX" style="display:none;margin-top:8px"><label for="xpOpt" style="display:flex;gap:10px;align-items:center;font-size:15px"><input type="checkbox" id="xpOpt" autocomplete="off" style="width:22px;height:22px"> <span><b>Prudent</b> (option, désactivée par défaut) : reprise du Radar prudent — aucune mise au-dessus de 4/5 de l'objectif (20 € à +25 €), et 1 coup d'observation après un Paroli complet</span></label><div class="mini" id="notePrudentX" style="margin-top:4px"></div></div>
 <label id="lCible" class="lab" style="display:none"><span id="tCible">Ta cible</span>
@@ -4738,7 +4738,7 @@ function exactV(cave, key = "V") {
   return o;
 }
 const MC_V = {};
-function mcVDe(cave, key = "V", obj) { if (key === "O10") return mcO10(cave, obj); if (key === "TP") return mcTP(cave, obj); if (key === "TR") return mcTR(cave, obj, trCapBrouillon(), trPalBrouillon(), trCapObjBrouillon());   /* v36 */ if (key === "TDA") return mcTDA(cave, obj, tdaCapBrouillon(), tdaCapObjBrouillon());   /* v37 */ const k = key + cave; return MC_V[k] || (MC_V[k] = key === "T" ? exactT(cave) : key === "O" ? simulerO(cave, 20000) : exactV(cave, key)); }
+function mcVDe(cave, key = "V", obj) { if (key === "O10") return mcO10(cave, obj); if (key === "TP") return mcTP(cave, obj); if (key === "TR") return mcTR(cave, obj, trCapBrouillon(), trPalBrouillon(), trCapObjBrouillon(), 20000, undefined, optsTRBrouillon());   /* v36 */ if (key === "TDA") return mcTDA(cave, obj, tdaCapBrouillon(), tdaCapObjBrouillon());   /* v37 */ const k = key + cave; return MC_V[k] || (MC_V[k] = key === "T" ? exactT(cave) : key === "O" ? simulerO(cave, 20000) : exactV(cave, key)); }
 // ===== FIN LA VAGUE 3 (moteur) =====
 // ===== v31 (ajout 19:22) : OSCAR'S GRIND, clé interne "O" (fiche du 03/12, section 3 et exemple page 2) =====
 // Chances simples, La Partage (zéro : demi-mise perdue), une seule chance fixe pour l'heure. Le moteur compte en jetons (1 jeton = 1 € de la fiche) ; le jeton choisi multiplie tout.
@@ -4938,7 +4938,7 @@ function simulerTP(cave, obj, N, graine) {   // mêmes règles que pasTP, boucle
 }
 function mcTP(cave, obj) { const o = obj === undefined || obj === null || !(obj > 0) ? TP_OBJ : obj, k = "TP/" + cave + "/" + o; return MC_V[k] || (MC_V[k] = simulerTP(cave, o, 20000)); }
 // ===== FIN TAMPON +10 (moteur) =====
-// ===== v36 : TRIO PAROLI (clé "TR") — base 4 u (2 sur 1–18, 1 sur 1–12, 1 sur Rouge), Paroli indépendant ×2 (2 / 3 / 4 coups) + paliers de bankroll (Fixe / Greed / Greed fort / Tampon) + Cap objectif =====
+// ===== v38 (26/12) : TRIO PAROLI (clé "TR") — base 4 u (2 sur 1–18, 1 sur 1–12, 1 sur Rouge), Paroli indépendant ×2 (2 / 3 / 4 coups) + paliers de bankroll (Fixe / Greed / Greed fort / Tampon) + Cap objectif =====
 const nomTR = "Trio Paroli";
 const TR_OBJ = 10, TR_CAVE = 300, TR_CAP_DEF = 3, TR_PAL_DEF = "greed", TR_CAPOBJ_DEF = true;
 const trCapDe = (v) => v === 2 || v === 3 || v === 4 ? v : TR_CAP_DEF;
@@ -4946,10 +4946,25 @@ const trPalDe = (v) => v === "off" || v === "greed" || v === "greed2" || v === "
 const trCapObjDe = (v) => v === false || v === 0 || v === "0" || v === "false" ? false : true;
 const r2TR = (v) => Math.round(v * 100) / 100;
 const fUTR = (v) => { const x = r2TR(v); return Number.isInteger(x) ? String(x) : x.toFixed(2).replace(/0$/, "").replace(".", ","); };
-function palMultTR(bilan, pal) {
+const trSlDe = (v) => { v = Number(v); return v === 100 || v === 150 || v === 200 ? v : 0; };
+const trGreedDe = (v) => { v = Number(v); return v === 30 || v === 50 || v === 80 ? v : 50; };
+const trCapTabDe = (v) => { v = Number(v); return v === 16 || v === 32 || v === 64 ? v : 0; };
+function optsTR(s) { s = s || {}; return { trSl: trSlDe(s.trSl), trGreedSeuil: trGreedDe(s.trGreedSeuil), trCapTab: trCapTabDe(s.trCapTab) }; }
+// Les valeurs par défaut ne sont pas écrites : les sauvegardes v37 restent identiques et reprenables.
+function poserOptsTR(s, o) {
+  if (!s || s.v !== "TR") return s;
+  o = optsTR(o);
+  delete s.trSl; delete s.trGreedSeuil; delete s.trCapTab;
+  if (o.trSl) s.trSl = o.trSl;
+  if (o.trGreedSeuil !== 50) s.trGreedSeuil = o.trGreedSeuil;
+  if (o.trCapTab) s.trCapTab = o.trCapTab;
+  return s;
+}
+function palMultTR(bilan, pal, greedSeuil) {
   pal = trPalDe(pal);
-  if (pal === "greed") return bilan < -50 ? 2 : 1;
-  if (pal === "greed2") return bilan < -150 ? 4 : (bilan < -50 ? 2 : 1);
+  const gs = trGreedDe(greedSeuil);
+  if (pal === "greed") return bilan < -gs ? 2 : 1;
+  if (pal === "greed2") return bilan < -150 ? 4 : (bilan < -gs ? 2 : 1);
   if (pal === "tampon") return bilan < -100 ? 0.5 : 1;
   return 1;
 }
@@ -4957,21 +4972,68 @@ function nomPalTR(pal) {
   pal = trPalDe(pal);
   return pal === "off" ? "Fixe" : pal === "greed" ? "Greed" : pal === "greed2" ? "Greed ×4" : "Tampon";
 }
-function pointeTR(cap, pal) {
-  cap = trCapDe(cap); pal = trPalDe(pal);
+function repliCapTabTR(pm, ct, rest = Infinity) {
+  const base0 = r2TR(4 * pm);
+  if (base0 > 0 && base0 <= ct && base0 <= rest) return { pm, tot: base0, type: "base" };
+  const cands = [2, 1].filter((c) => c < pm);
+  for (const c of cands) {
+    const bc = r2TR(4 * c);
+    if (bc <= ct && bc <= rest) return { pm: c, tot: bc, type: "pal" };
+  }
+  let u = Math.floor(ct / 4);
+  if (4 * u > rest) u = Math.floor(Math.max(0, rest) / 4);
+  return { pm: u, tot: 4 * u, type: "prop" };
+}
+function maxCapTabTR(cap, pm, ct) {
+  let best = 0;
+  for (let a = 0; a < cap; a++) for (let b = 0; b < cap; b++) for (let c = 0; c < cap; c++) {
+    let t = r2TR(((2 << a) + (1 << b) + (1 << c)) * pm);
+    if (t > ct) t = repliCapTabTR(pm, ct).tot;
+    if (t > best) best = t;
+  }
+  return best;
+}
+function pointeTR(cap, pal, capTab = 0, k) {
+  cap = trCapDe(cap); pal = trPalDe(pal); capTab = trCapTabDe(capTab);
   const max1 = 4 * (1 << (cap - 1));
-  if (pal === "greed") return { max1, max2: max1 * 2, maxEff: max1 * 2, texte: max1 + " € (×1) / " + (max1 * 2) + " € (×2)" };
-  if (pal === "greed2") return { max1, max2: max1 * 2, max4: max1 * 4, maxEff: max1 * 4, texte: max1 + " € (×1) / " + (max1 * 2) + " € (×2) / " + (max1 * 4) + " € (×4)" };
-  if (pal === "tampon") return { max1, max05: max1 / 2, maxEff: max1, texte: max1 + " € (×1) / " + (max1 / 2) + " € (÷2)" };
-  return { max1, maxEff: max1, texte: max1 + " € (×1)" };
+  let p;
+  if (pal === "greed") p = { max1, max2: max1 * 2, maxEff: max1 * 2 };
+  else if (pal === "greed2") p = { max1, max2: max1 * 2, max4: max1 * 4, maxEff: max1 * 4 };
+  else if (pal === "tampon") p = { max1, max05: max1 / 2, maxEff: max1 };
+  else p = { max1, maxEff: max1 };
+  if (capTab > 0) {
+    p.max1 = maxCapTabTR(cap, 1, capTab);
+    if (pal === "greed" || pal === "greed2") p.max2 = maxCapTabTR(cap, 2, capTab);
+    if (pal === "greed2") p.max4 = maxCapTabTR(cap, 4, capTab);
+    if (pal === "tampon") p.max05 = maxCapTabTR(cap, 0.5, capTab);
+    p.maxEff = Math.max(p.max1, p.max2 || 0, p.max4 || 0, p.max05 || 0);
+    p.capTab = capTab;
+  }
+  p.texte = textePointeTR(p, k);
+  return p;
+}
+function textePointeTR(p, k, html = false) {
+  const kk = k || (typeof JS !== "undefined" ? JS : 1);
+  const f = (v) => html ? '<span data-trconv="1">' + fJ(v, kk) + ' €</span>' : fJ(v, kk) + ' €';
+  const a = [f(p.max1) + " (×1)"];
+  if (p.max2 !== undefined) a.push(f(p.max2) + " (×2)");
+  if (p.max4 !== undefined) a.push(f(p.max4) + " (×4)");
+  if (p.max05 !== undefined) a.push(f(p.max05) + " (÷2)");
+  return a.join(" / ");
 }
 VG.TR = { nom: nomTR, sw: null, sl: 0, m: [4] };   // compatibilité avec les fonctions communes VG
-function avecTR(s, cap, pal, capObj) { if (s && s.v === "TR") { s.trCap = trCapDe(Number(cap)); s.trPal = trPalDe(pal); s.trCapObj = trCapObjDe(capObj); } return s; }
-function nouvelleTR(chance, obj = TR_OBJ, cave = TR_CAVE, cap = TR_CAP_DEF, pal = TR_PAL_DEF, capObj = TR_CAPOBJ_DEF) {
-  return { v: "TR", trCap: trCapDe(cap), trPal: trPalDe(pal), trCapObj: trCapObjDe(capObj), chanceFixe: chance || "Rouge", chance: "1–18 / 1–12 / Rouge", obj, cave, bilan: 0, coups: 0, pM: 0, pD: 0, pR: 0, fin: cave < 4 ? "CAVE_VIDE" : "" };
+function avecTR(s, cap, pal, capObj, opts) { if (s && s.v === "TR") { s.trCap = trCapDe(Number(cap)); s.trPal = trPalDe(pal); s.trCapObj = trCapObjDe(capObj); if (opts) poserOptsTR(s, opts); } return s; }
+function nouvelleTR(chance, obj = TR_OBJ, cave = TR_CAVE, cap = TR_CAP_DEF, pal = TR_PAL_DEF, capObj = TR_CAPOBJ_DEF, opts) {
+  return poserOptsTR({ v: "TR", trCap: trCapDe(cap), trPal: trPalDe(pal), trCapObj: trCapObjDe(capObj), chanceFixe: chance || "Rouge", chance: "1–18 / 1–12 / Rouge", obj, cave, bilan: 0, coups: 0, pM: 0, pD: 0, pR: 0, fin: cave < 4 ? "CAVE_VIDE" : "" }, opts);
 }
 function misesTR(s) {
-  const pal = trPalDe(s.trPal), capObj = trCapObjDe(s.trCapObj), pm0 = palMultTR(s.bilan, pal), rest = r2TR(s.cave + s.bilan);
+  const B = misesTRInit(s), ct = trCapTabDe(s.trCapTab);
+  if (!(ct > 0) || !B.tot || B.totVoulu <= ct || B.tot <= ct) return B;
+  const R = repliCapTabTR(B.pmVoulu, ct, r2TR(s.cave + s.bilan));
+  return Object.assign({}, B, { m: r2TR(2 * R.pm), d: r2TR(R.pm), r: r2TR(R.pm), tot: R.tot, pM: 0, pD: 0, pR: 0, pm: R.pm, repliBase: true, repliPal: R.type === "pal", capTabActif: true, capTab: ct, capTabType: R.type });
+}
+function misesTRInit(s) {
+  const pal = trPalDe(s.trPal), capObj = trCapObjDe(s.trCapObj), pm0 = palMultTR(s.bilan, pal, s.trGreedSeuil), rest = r2TR(s.cave + s.bilan);
   const pM = s.pM || 0, pD = s.pD || 0, pR = s.pR || 0;
   const m = r2TR((2 << pM) * pm0), d = r2TR((1 << pD) * pm0), r = r2TR((1 << pR) * pm0), tot = r2TR(m + d + r);
   if (capObj && r2TR(s.obj - s.bilan) <= 4 && tot > 4 && rest >= 4) {
@@ -4989,15 +5051,28 @@ function misesTR(s) {
 }
 function conseilTR(s0) {
   const cap = trCapDe(s0.trCap), pal = trPalDe(s0.trPal), capObj = trCapObjDe(s0.trCapObj);
-  if (s0.fin) return { fin: s0.fin, mise: 0, m: 0, d: 0, r: 0, pM: 0, pD: 0, pR: 0, pm: 0, pmVoulu: palMultTR(s0.bilan, pal), cap, pal, capObj, capObjActif: false, totVoulu: 0, chance: "1–18 / 1–12 / Rouge", etat: "", regles: [] };
+  if (s0.fin) return { fin: s0.fin, mise: 0, m: 0, d: 0, r: 0, pM: 0, pD: 0, pR: 0, pm: 0, pmVoulu: palMultTR(s0.bilan, pal, s0.trGreedSeuil), cap, pal, capObj, capObjActif: false, totVoulu: 0, chance: "1–18 / 1–12 / Rouge", etat: "", regles: [] };
   const B = misesTR(s0);
   if (!B.tot) return { fin: "CAVE_VIDE", mise: 0, m: 0, d: 0, r: 0, pM: 0, pD: 0, pR: 0, pm: 0, pmVoulu: B.pmVoulu, cap, pal, capObj, capObjActif: false, totVoulu: B.totVoulu, chance: "1–18 / 1–12 / Rouge", etat: "", regles: [] };
   const etat = "1–18 : " + fUTR(B.m) + " € (palier " + (B.pM + 1) + "/" + cap + ") · 1–12 : " + fUTR(B.d) + " € (palier " + (B.pD + 1) + "/" + cap + ") · Rouge : " + fUTR(B.r) + " € (palier " + (B.pR + 1) + "/" + cap + ")";
   const regles = [];
-  if (B.capObjActif) regles.push("Cap objectif actif : reste ≤ 4 € → retour base 4 € (au lieu de " + fUTR(B.totVoulu) + " €)");
+  if (B.capTabActif) regles.push(texteCapTabTR(B));
+  else if (B.capObjActif) regles.push("Cap objectif actif : reste ≤ 4 € → retour base 4 € (au lieu de " + fUTR(B.totVoulu) + " €)");
   else if (B.repliPal) regles.push("Tapis insuffisant pour le palier ×" + B.pmVoulu + " : repli au palier ×" + B.pm + " (base " + fUTR(B.tot) + " €)");
   else if (B.repliBase) regles.push("Tapis restant insuffisant pour le Paroli : repli à la base " + fUTR(B.tot) + " €");
-  return { fin: "", mise: B.tot, m: B.m, d: B.d, r: B.r, pM: B.pM, pD: B.pD, pR: B.pR, pm: B.pm, pmVoulu: B.pmVoulu, cap, pal, capObj, capObjActif: B.capObjActif, totVoulu: B.totVoulu, repliBase: B.repliBase, repliPal: B.repliPal, chance: "1–18 / 1–12 / Rouge", etat, regles };
+  return { fin: "", mise: B.tot, m: B.m, d: B.d, r: B.r, pM: B.pM, pD: B.pD, pR: B.pR, pm: B.pm, pmVoulu: B.pmVoulu, cap, pal, capObj, capObjActif: B.capObjActif, totVoulu: B.totVoulu, repliBase: B.repliBase, repliPal: B.repliPal, capTabActif: !!B.capTabActif, capTab: B.capTab || 0, capTabType: B.capTabType || "", chance: "1–18 / 1–12 / Rouge", etat, regles };
+}
+function texteCapTabTR(B) {
+  const type = B.capTabType === "base" ? "repli à la base du palier" : B.capTabType === "pal" ? "repli de palier" : "plafonnement proportionnel 2:1:1";
+  return "Cap table " + fUTR(B.capTab) + " € : " + type + " " + fUTR(B.tot !== undefined ? B.tot : B.mise) + " € (au lieu de " + fUTR(B.totVoulu) + " €)";
+}
+function textePalTR(bilan, pal, gs) {
+  pal = trPalDe(pal); gs = trGreedDe(gs);
+  const pm = palMultTR(bilan, pal, gs), lab = pm === 0.5 ? "÷2" : "×" + pm;
+  if (pal === "greed") return "Greed ×2 sous −" + fUTR(gs) + " € → palier " + lab;
+  if (pal === "greed2") return "Greed fort ×2 sous −" + fUTR(gs) + " €, ×4 sous −150 € → palier " + lab;
+  if (pal === "tampon") return "Tampon ÷2 sous −100 € → palier " + lab;
+  return "Fixe → palier ×1";
 }
 function jouerTR(s0, x) {
   if (s0.fin) return { etat: s0, ligne: null };
@@ -5012,51 +5087,77 @@ function jouerTR(s0, x) {
   let nM = winM ? (B.pM + 1 < cap ? B.pM + 1 : 0) : 0;
   let nD = winD ? (B.pD + 1 < cap ? B.pD + 1 : 0) : 0;
   let nR = winR ? (B.pR + 1 < cap ? B.pR + 1 : 0) : 0;
-  const nextS = { v: "TR", trCap: cap, trPal: pal, trCapObj: capObj, chanceFixe: s0.chanceFixe, chance: "1–18 / 1–12 / Rouge", obj: s0.obj, cave: s0.cave, bilan, coups: s0.coups + 1, pM: nM, pD: nD, pR: nR, fin: "" };
-  let fin = "", repliApres = false, repliPalApres = false, capObjApres = false, nextTot = 0, nextPm = palMultTR(bilan, pal);
+  const nextS = poserOptsTR({ v: "TR", trCap: cap, trPal: pal, trCapObj: capObj, chanceFixe: s0.chanceFixe, chance: "1–18 / 1–12 / Rouge", obj: s0.obj, cave: s0.cave, bilan, coups: s0.coups + 1, pM: nM, pD: nD, pR: nR, fin: "" }, s0);
+  const sl = trSlDe(s0.trSl);
+  let fin = "", repliApres = false, repliPalApres = false, capObjApres = false, capTabApres = "", nextTot = 0, nextPm = palMultTR(bilan, pal, s0.trGreedSeuil);
   if (bilan >= s0.obj) { fin = "OBJECTIF"; nextS.fin = fin; }
+  else if (sl > 0 && bilan <= -sl) { fin = "STOP_LOSS"; nextS.fin = fin; }
   else {
     const NB = misesTR(nextS);
     if (!NB.tot) { fin = "CAVE_VIDE"; nextS.fin = fin; }
     else {
       if (NB.repliBase) { nextS.pM = 0; nextS.pD = 0; nextS.pR = 0; nM = 0; nD = 0; nR = 0; repliApres = true; repliPalApres = NB.repliPal; }
       capObjApres = !!NB.capObjActif;
+      if (NB.capTabActif) capTabApres = texteCapTabTR(NB);
       nextTot = NB.tot; nextPm = NB.pm;
     }
   }
   const pmLab = B.pm === 0.5 ? "÷2" : "×" + B.pm;
   const regles = [];
-  if (B.capObjActif) regles.push("Cap objectif actif sur ce coup : reste ≤ 4 € → retour base 4 € (au lieu de " + fUTR(B.totVoulu) + " €)");
+  if (B.capTabActif) regles.push(texteCapTabTR(B) + " avant ce coup");
+  else if (B.capObjActif) regles.push("Cap objectif actif sur ce coup : reste ≤ 4 € → retour base 4 € (au lieu de " + fUTR(B.totVoulu) + " €)");
   else if (B.repliPal) regles.push("Repli de palier (×" + B.pmVoulu + " → ×" + B.pm + ") avant ce coup (tapis insuffisant)");
   else if (B.repliBase) regles.push("Repli à la base " + fUTR(B.tot) + " € avant ce coup (tapis insuffisant)");
   const baseM = fUTR(2 * nextPm), baseD = fUTR(1 * nextPm), baseR = fUTR(1 * nextPm);
   regles.push("1–18 (" + fUTR(B.m) + " €) : " + (winM ? "gagné +" + fUTR(B.m) + " € → " + (B.pM + 1 >= cap ? "Paroli " + cap + "c bouclé, retour base " + baseM + " €" : "×2 (" + fUTR((2 << nM) * nextPm) + " €)") : (x === 0 ? "zéro (La Partage −" + fUTR(B.m / 2) + " €)" : "perdu −" + fUTR(B.m) + " €") + " → retour base " + baseM + " €"));
   regles.push("1–12 (" + fUTR(B.d) + " €) : " + (winD ? "gagné +" + fUTR(2 * B.d) + " € → " + (B.pD + 1 >= cap ? "Paroli " + cap + "c bouclé, retour base " + baseD + " €" : "×2 (" + fUTR((1 << nD) * nextPm) + " €)") : "perdu −" + fUTR(B.d) + " € → retour base " + baseD + " €"));
   regles.push("Rouge (" + fUTR(B.r) + " €) : " + (winR ? "gagné +" + fUTR(B.r) + " € → " + (B.pR + 1 >= cap ? "Paroli " + cap + "c bouclé, retour base " + baseR + " €" : "×2 (" + fUTR((1 << nR) * nextPm) + " €)") : (x === 0 ? "zéro (La Partage −" + fUTR(B.r / 2) + " €)" : "perdu −" + fUTR(B.r) + " €") + " → retour base " + baseR + " €"));
-  if (capObjApres) regles.push("Cap objectif actif pour le coup suivant : reste ≤ 4 € → retour base 4 €");
+  if (capTabApres) regles.push("Coup suivant — " + capTabApres);
+  else if (capObjApres) regles.push("Cap objectif actif pour le coup suivant : reste ≤ 4 € → retour base 4 €");
   else if (repliPalApres) regles.push("Tapis restant insuffisant pour le palier suivant : repli au palier ×" + nextPm + " (base " + fUTR(nextTot) + " €)");
   else if (repliApres) regles.push("Tapis restant insuffisant pour le Paroli suivant : repli à la base " + fUTR(nextTot) + " €");
+  if (!fin && (pal === "greed" || pal === "greed2")) regles.push("Palier du coup suivant : " + textePalTR(bilan, pal, s0.trGreedSeuil));
   if (fin === "OBJECTIF") regles.push("Objectif +" + s0.obj + " € atteint → STOP");
+  else if (fin === "STOP_LOSS") regles.push("Stop-loss −" + fUTR(sl) + " € atteint (bilan −" + fUTR(-bilan) + " €) → STOP");
   else if (fin === "CAVE_VIDE") regles.push("Tapis insuffisant pour poser la base → fin de session");
   const res = x === 0 ? "zéro" : (gain > 0 ? "gagné" : (gain === 0 ? "nul" : "perdu"));
-  const ligne = { n: nextS.coups, num: x, mise: B.tot, m: B.m, d: B.d, r: B.r, pm: B.pm, pal, capObj, capObjActif: B.capObjActif, chance: "1–18:" + fUTR(B.m) + "u · 1–12:" + fUTR(B.d) + "u · R:" + fUTR(B.r) + "u", res, gain, bilan, etatAvant: "Paroli " + cap + "c · " + nomPalTR(pal) + " " + pmLab + (B.capObjActif ? " · Cap obj" : "") + " (" + (B.pM + 1) + "/" + (B.pD + 1) + "/" + (B.pR + 1) + ")", suivante: fin || nextTot, regles };
+  const ligne = { n: nextS.coups, num: x, mise: B.tot, m: B.m, d: B.d, r: B.r, pm: B.pm, pal, capObj, capObjActif: B.capObjActif, chance: "1–18:" + fUTR(B.m) + "u · 1–12:" + fUTR(B.d) + "u · R:" + fUTR(B.r) + "u", res, gain, bilan, etatAvant: "Paroli " + cap + "c · " + nomPalTR(pal) + " " + pmLab + (B.capObjActif ? " · Cap obj" : "") + (B.capTabActif ? " · Cap table" : "") + " (" + (B.pM + 1) + "/" + (B.pD + 1) + "/" + (B.pR + 1) + ")", suivante: fin || nextTot, regles };
+  if (capTabApres) ligne.capTabApres = { texte: capTabApres, tot: nextTot, pm: nextPm, pal };
   return { etat: nextS, ligne };
 }
+function probaCoupTR(s) {
+  if (!s || s.fin) return null;
+  const B = misesTR(s);
+  if (!B.tot) return null;
+  let win = 0, nul = 0, lose = 0, sum = 0, max = -Infinity, min = Infinity;
+  for (let x = 0; x <= 36; x++) {
+    const r = jouerTR(s, x);
+    if (!r.ligne) return null;
+    const net = r.ligne.gain;
+    if (net > 0) win++; else if (net === 0) nul++; else lose++;
+    sum += net;
+    if (net > max) max = net;
+    if (net < min) min = net;
+  }
+  const ev = sum / 37;
+  return { win, nul, lose, max, min, ev, pct: 100 * ev / B.tot, tot: B.tot, m: B.m, d: B.d, r: B.r };
+}
 const MC_TR_CACHE = {};
-function mcTR(cave, obj = TR_OBJ, cap = TR_CAP_DEF, pal = TR_PAL_DEF, capObj = TR_CAPOBJ_DEF, N = 20000, graine) {
+function mcTR(cave, obj = TR_OBJ, cap = TR_CAP_DEF, pal = TR_PAL_DEF, capObj = TR_CAPOBJ_DEF, N = 20000, graine, opts) {
   cap = trCapDe(cap); pal = trPalDe(pal); capObj = trCapObjDe(capObj);
-  const ck = cap + "/" + pal + "/" + (capObj ? 1 : 0) + "/" + obj + "/" + cave + "/" + N;
+  const op = optsTR(opts), sl = op.trSl, gs = op.trGreedSeuil, ct = op.trCapTab;
+  const ck = cap + "/" + pal + "/" + (capObj ? 1 : 0) + "/" + obj + "/" + cave + "/" + N + ((sl || gs !== 50 || ct) ? "/" + sl + "/" + gs + "/" + ct : "");
   if (!graine && MC_TR_CACHE[ck]) return MC_TR_CACHE[ck];
   const palIdx = pal === "off" ? 0 : pal === "greed" ? 1 : pal === "greed2" ? 2 : 3;
   const rnd = aleaV(graine || (20261221 + cap * 97 + palIdx * 31)), RT = new Uint8Array(37); ROUGES.forEach((x) => { RT[x] = 1; });
-  const pt = pointeTR(cap, pal);
+  const pt = pointeTR(cap, pal, ct);
   const st = { n: N, P: 0, Psl: 0, Pheure: 0, Pcave: 0, E: 0, gagnantes: 0, mis: 0, coups: 0, sim: true, bas: 0, Eperd: 0, nperd: 0, cap, pal, capObj, maxMise: 0, pointeTheo: pt.maxEff };
   if (cave < 4) { st.Pcave = 1; if (!graine) MC_TR_CACHE[ck] = st; return st; }
   for (let i = 0; i < N; i++) {
     let b = 0, pM = 0, pD = 0, pR = 0, mis = 0, coups = 0, bas = 0, fin = "";
     while (coups < 5000) {
       const rest = r2TR(cave + b);
-      let pm = palMultTR(b, pal);
+      let pm = palMultTR(b, pal, gs);
       let m = r2TR((2 << pM) * pm), d = r2TR((1 << pD) * pm), r = r2TR((1 << pR) * pm), tot = r2TR(m + d + r);
       if (capObj && r2TR(obj - b) <= 4 && tot > 4 && rest >= 4) {
         pm = 1; m = 2; d = 1; r = 1; tot = 4; pM = 0; pD = 0; pR = 0;
@@ -5073,6 +5174,11 @@ function mcTR(cave, obj = TR_OBJ, cap = TR_CAP_DEF, pal = TR_PAL_DEF, capObj = T
           if (!ok) { fin = "CAVE_VIDE"; break; }
         }
       }
+      if (ct > 0 && tot > ct) {
+        const R = repliCapTabTR(pm, ct, rest);
+        pm = R.pm; m = r2TR(2 * pm); d = r2TR(pm); r = r2TR(pm); tot = R.tot; pM = 0; pD = 0; pR = 0;
+        if (!tot) { fin = "CAVE_VIDE"; break; }
+      }
       if (tot > st.maxMise) st.maxMise = tot;
       const x = Math.floor(rnd() * 37);
       const winM = x >= 1 && x <= 18, winD = x >= 1 && x <= 12, winR = RT[x] === 1;
@@ -5083,20 +5189,21 @@ function mcTR(cave, obj = TR_OBJ, cap = TR_CAP_DEF, pal = TR_PAL_DEF, capObj = T
       mis += tot; coups++;
       if (b < bas) bas = b;
       if (b >= obj) { fin = "OBJECTIF"; break; }
+      if (sl > 0 && b <= -sl) { fin = "STOP_LOSS"; break; }
       pM = winM ? (pM + 1 < cap ? pM + 1 : 0) : 0;
       pD = winD ? (pD + 1 < cap ? pD + 1 : 0) : 0;
       pR = winR ? (pR + 1 < cap ? pR + 1 : 0) : 0;
-      const rest2 = r2TR(cave + b), pm2 = palMultTR(b, pal);
+      const rest2 = r2TR(cave + b), pm2 = palMultTR(b, pal, gs);
       const minNeed = pm2 === 0.5 ? 2 : 4;
       if (rest2 < minNeed) { fin = "CAVE_VIDE"; break; }
       const nextTot = r2TR(((2 << pM) + (1 << pD) + (1 << pR)) * pm2);
-      if (rest2 < nextTot) { pM = 0; pD = 0; pR = 0; }
+      if (rest2 < nextTot || (ct > 0 && nextTot > ct)) { pM = 0; pD = 0; pR = 0; }
     }
-    if (fin === "OBJECTIF") st.P++; else if (fin === "CAVE_VIDE") { st.Pcave++; st.Eperd += b; st.nperd++; }
+    if (fin === "OBJECTIF") st.P++; else if (fin === "CAVE_VIDE") { st.Pcave++; st.Eperd += b; st.nperd++; } else if (fin === "STOP_LOSS") { st.Psl++; st.Eperd += b; st.nperd++; }
     if (b > 0) st.gagnantes++;
     st.E += b; st.mis += mis; st.coups += coups; st.bas += bas;
   }
-  st.P /= N; st.Pcave /= N; st.gagnantes /= N; st.E /= N; st.mis /= N; st.coups /= N; st.bas /= N;
+  st.P /= N; st.Psl /= N; st.Pcave /= N; st.gagnantes /= N; st.E /= N; st.mis /= N; st.coups /= N; st.bas /= N;
   st.Eperd = st.nperd ? st.Eperd / st.nperd : 0;
   if (!graine) MC_TR_CACHE[ck] = st;
   return st;
@@ -5361,10 +5468,11 @@ function reprendre(d) {
   if (s0.trCap !== undefined && (M || s0.v !== 'TR' || (s0.trCap !== 2 && s0.trCap !== 3 && s0.trCap !== 4))) return false;   // v34
   if (s0.trPal !== undefined && (M || s0.v !== 'TR' || (s0.trPal !== 'off' && s0.trPal !== 'greed' && s0.trPal !== 'greed2' && s0.trPal !== 'tampon'))) return false;   // v35
   if (s0.trCapObj !== undefined && (M || s0.v !== 'TR' || typeof s0.trCapObj !== 'boolean')) return false;   // v36
+  for (var oi = 0; oi < TR_OPTS.length; oi++) { var okTR = TR_OPTS[oi]; if (s0[okTR] !== undefined && (M || s0.v !== 'TR' || typeof s0[okTR] !== 'number' || optsTR(s0)[okTR] !== s0[okTR])) return false; }
   if (s0.tdaCap !== undefined && (M || s0.v !== 'TDA' || (s0.tdaCap !== 4 && s0.tdaCap !== 5 && s0.tdaCap !== 6 && s0.tdaCap !== 8))) return false;   // v37
   if (s0.tdaCapObj !== undefined && (M || s0.v !== 'TDA' || typeof s0.tdaCapObj !== 'boolean')) return false;   // v37   // v31 : La Vague 3
   if ((s0.pv !== undefined && (M || s0.v !== 'C')) || (s0.cy !== undefined && (M || s0.v !== 'C' || s0.cy !== 1)) || (s0.cpl !== undefined && (M || s0.v !== 'C' || s0.cpl !== 1 || s0.cy)) || (s0.rc_on !== undefined && (M || s0.v !== 'C' || s0.rc_on !== 1 || s0.cy || s0.cpl))) return false;   // v29 : RadarCouronne   // v28 : prolongée   // v27 : Couronne (pivot de départ, variante cylindre)
-  var p0 = M ? nouvelleM(s0.jeu, s0.obj, s0.cave) : avecTDA(avecTR(avecCC(avecRO(avecXP(avecRPD(avecJT(avecCJ(nouvelle(s0.chanceFixe, s0.obj, s0.cave, depDe(s0.dep)), s0.v === 'D' || s0.v === 'X' || s0.v === 'C' || estVG(s0.v) ? s0.cjG : s0.cj), s0.jt), s0.rp), s0.xp), s0.ro ? 1 : 0), s0.pv, s0.cy, s0.cpl, s0.rc_on), s0.trCap, s0.trPal, s0.trCapObj), s0.tdaCap, s0.tdaCapObj);   // v37 : avecTDA   // v22 : cjG (Radar séries) ; v24 : rp
+  var p0 = M ? nouvelleM(s0.jeu, s0.obj, s0.cave) : avecTDA(avecTR(avecCC(avecRO(avecXP(avecRPD(avecJT(avecCJ(nouvelle(s0.chanceFixe, s0.obj, s0.cave, depDe(s0.dep)), s0.v === 'D' || s0.v === 'X' || s0.v === 'C' || estVG(s0.v) ? s0.cjG : s0.cj), s0.jt), s0.rp), s0.xp), s0.ro ? 1 : 0), s0.pv, s0.cy, s0.cpl, s0.rc_on), s0.trCap, s0.trPal, s0.trCapObj, s0), s0.tdaCap, s0.tdaCapObj);   // v37 : avecTDA   // v22 : cjG (Radar séries) ; v24 : rp
   if (JSON.stringify(p0) !== JSON.stringify(s0)) return false;
   pile = [p0]; lignes = []; TR_PAL_HIST = {}; TR_CAPOBJ_HIST = {}; TDA_CAPOBJ_HIST = {};
   if (!M && s0.v === 'TR' && d.trPalH && typeof d.trPalH === 'object') { Object.keys(d.trPalH).forEach(function (k) { TR_PAL_HIST[k] = trPalDe(d.trPalH[k]); }); }
@@ -5406,7 +5514,7 @@ function dpDe(o, c, dep, fin) {
   setTimeout(function () { var d = dpCache(o, c, depDe(dep)); calcOff(); fin(d); }, 30);
 }
 // « Nouvelle session » : bilan à 0 € avec les réglages appliqués (affichés en haut) ; l'écran ne bouge pas.
-function nouvelleSession() { var s = etat(), jt = jetS(); pile = [estM(s) ? nouvelleM(s.jeu, s.obj, s.cave) : avecTDA(avecTR(avecCC(avecRO(avecXP(avecRPD(avecJT(avecCJ(nouvelle(s.chanceFixe, s.obj, s.cave, depDe(s.dep)), s.v === 'D' || s.v === 'X' || s.v === 'C' || estVG(s.v) ? s.cjG : s.cj), jt), s.v === 'D' && s.rp), s.v === 'X' && s.xp ? 1 : 0), s.ro ? 1 : 0), pile[0].pv, s.v === 'C' && s.cy ? 1 : 0, s.v === 'C' && s.cpl ? 1 : 0, s.v === 'C' && s.rc_on ? 1 : 0), s.trCap, s.trPal, s.trCapObj), s.tdaCap, s.tdaCapObj)]; lignes = []; TR_PAL_HIST = {}; TR_CAPOBJ_HIST = {}; TDA_CAPOBJ_HIST = {}; MSG_SEL = ''; sauver(); rendre(); chargerBrouillon(etat()); majVerrou(); }   // v24 : Radar prudent gardé
+function nouvelleSession() { var s = etat(), jt = jetS(); pile = [estM(s) ? nouvelleM(s.jeu, s.obj, s.cave) : avecTDA(avecTR(avecCC(avecRO(avecXP(avecRPD(avecJT(avecCJ(nouvelle(s.chanceFixe, s.obj, s.cave, depDe(s.dep)), s.v === 'D' || s.v === 'X' || s.v === 'C' || estVG(s.v) ? s.cjG : s.cj), jt), s.v === 'D' && s.rp), s.v === 'X' && s.xp ? 1 : 0), s.ro ? 1 : 0), pile[0].pv, s.v === 'C' && s.cy ? 1 : 0, s.v === 'C' && s.cpl ? 1 : 0, s.v === 'C' && s.rc_on ? 1 : 0), s.trCap, s.trPal, s.trCapObj, s), s.tdaCap, s.tdaCapObj)]; lignes = []; TR_PAL_HIST = {}; TR_CAPOBJ_HIST = {}; TDA_CAPOBJ_HIST = {}; MSG_SEL = ''; sauver(); rendre(); chargerBrouillon(etat()); majVerrou(); }   // v24 : Radar prudent gardé
 function saisir(x) { if (!pas(x)) return; MSG_SEL = ''; sauver(); rendre(); }   // v18 : même coup qu'avant (pas), puis sauvegarde
 function annuler() { if (pile.length > 1) { pile.pop(); lignes.pop(); Object.keys(TR_PAL_HIST).forEach(function (k) { if (Number(k) > lignes.length) delete TR_PAL_HIST[k]; }); Object.keys(TR_CAPOBJ_HIST).forEach(function (k) { if (Number(k) > lignes.length) delete TR_CAPOBJ_HIST[k]; }); Object.keys(TDA_CAPOBJ_HIST).forEach(function (k) { if (Number(k) > lignes.length) delete TDA_CAPOBJ_HIST[k]; }); sauver(); rendre(); if (!lignes.length) chargerBrouillon(etat()); } }
 function rendre() { var s = etat(); CY_COURANT = !estM(s) && s.v === 'C' && s.cy ? 1 : 0; PL_COURANT = !estM(s) && s.v === 'C' && s.cpl ? 1 : 0; if ((estM(s) || s.v !== 'C') && $('regleCval') && $('regleCval').innerHTML) $('regleCval').innerHTML = ''; if (!estM(s) && estVG(s.v)) { RP_COURANT_D = 0; XP_COURANT = 0; return rendreAvecV(s); }   /* v31 : La Vague 3 */ if (!estM(s) && s.v === 'C') return rendreAvecC(s);   /* v27 : La Couronne */ RP_COURANT_D = !estM(s) && s.v === 'D' && s.rp ? 1 : 0; XP_COURANT = !estM(s) && s.v === 'X' && s.xp ? 1 : 0; if ((estM(s) || s.v !== 'X') && $('regleXval') && $('regleXval').innerHTML) $('regleXval').innerHTML = ''; if (estM(s)) return dpDeM(s, function (dp) { rendreAvecM(s, dp); }); if (s.v === 'D') return rendreAvecD(s); if (s.v === 'X') return rendreAvecX(s);   // v25 : Ultimate × Radar   // v22 : Radar séries (Monte-Carlo)
@@ -6385,14 +6493,69 @@ function memoTRCapObj() { try { var v = localStorage.getItem(CLE_TR_CAPOBJ); ret
 function trCapBrouillon() { var el = $('trCap'); return el ? trCapDe(Number(el.value)) : TR_CAP_DEF; }
 function trPalBrouillon() { var el = $('trPal'); return el ? trPalDe(el.value) : TR_PAL_DEF; }
 function trCapObjBrouillon() { var el = $('trCapObj'); return el ? !!el.checked : TR_CAPOBJ_DEF; }
+var TR_OPTS = ['trGreedSeuil', 'trSl', 'trCapTab'];
+function optsTRBrouillon() {
+  var o = {};
+  TR_OPTS.forEach(function (id) { var el = $(id); if (el) o[id] = Number(el.value); else o[id] = memoTROpt(id); });
+  return optsTR(o);
+}
+function memoTROpt(id) {
+  try { var v = localStorage.getItem('roulette_' + id); return v === null ? optsTR({})[id] : optsTR({ [id]: Number(v) })[id]; }
+  catch (e) { return optsTR({})[id]; }
+}
+function memOptsTR() { var o = {}; TR_OPTS.forEach(function (id) { o[id] = memoTROpt(id); }); return optsTR(o); }
+function chargerOptsTR(s) {
+  var o = !estM(s) && s.v === 'TR' ? optsTR(s) : memOptsTR();
+  TR_OPTS.forEach(function (id) { if ($(id)) $(id).value = String(o[id]); });
+}
+function optsTRDiff(s) { return JSON.stringify(optsTRBrouillon()) !== JSON.stringify(optsTR(s)); }
+function initOptsTR() {
+  TR_OPTS.forEach(function (id) {
+    if ($(id)) $(id).onchange = function () {
+      try { localStorage.setItem('roulette_' + id, String(optsTRBrouillon()[id])); } catch (e) {}
+      majEtatReglages(); majDeparts();
+    };
+  });
+}
+function eTR(v, k) { return '<span data-trconv="1">' + fJ(v, k || JS) + ' €</span>'; }
+// Convertit explicitement les montants en jetons d'un fragment HTML propre à Trio Paroli,
+// puis protège ces montants contre une seconde conversion par convDom().
+function htmlTR(html, k) {
+  k = k || JS;
+  var rx = new RegExp(RX_J.source, 'g');
+  var prot = 0;
+  return String(html).replace(/<[^>]*>|[^<]+/g, function (part) {
+    if (part.charAt(0) === '<') {
+      if (/^<span data-trconv=/.test(part)) prot++;
+      else if (prot && part === '</span>') prot--;
+      return part;
+    }
+    if (prot) return part;
+    return part.replace(rx, function (m) { return '<span data-trconv="1">' + convTxt(m, k) + '</span>'; });
+  });
+}
+function marquerTR() {
+  document.querySelectorAll('[data-trconv]').forEach(function (el) {
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), n;
+    while ((n = w.nextNode())) VU_J.set(n, n.data);
+  });
+}
+function libSlTR(v, k) { v = trSlDe(v); return v ? '−' + fJ(v, k || JS) + ' €' : 'OFF'; }
+function libCapTabTR(v, k) { v = trCapTabDe(v); return v ? fJ(v, k || JS) + ' €' : 'OFF'; }
+function majRegleTR(k, o) {
+  var el = $('regleTR'); if (!el) return;
+  var html = regleTRHtml(k, o);
+  var tmp = document.createElement('div'); tmp.innerHTML = html;
+  if (el.innerHTML !== tmp.firstChild.innerHTML) el.innerHTML = tmp.firstChild.innerHTML;
+}
 function majTrPalLabels() {
-  var k = jetonBrouillon() / 100;
+  var k = jetonBrouillon() / 100, op = optsTRBrouillon();
   var el = $('trPal');
   if (el) {
     var labels = {
       off: 'Fixe (off — mise ×1)',
-      greed: 'Greed (×2 sous −' + fJ(50, k) + ' €)',
-      greed2: 'Greed fort (×2 sous −' + fJ(50, k) + ' €, ×4 sous −' + fJ(150, k) + ' €)',
+      greed: 'Greed (×2 sous −' + fJ(op.trGreedSeuil, k) + ' €)',
+      greed2: 'Greed fort (×2 sous −' + fJ(op.trGreedSeuil, k) + ' €, ×4 sous −' + fJ(150, k) + ' €)',
       tampon: 'Tampon (÷2 sous −' + fJ(100, k) + ' €)'
     };
     for (var i = 0; i < el.options.length; i++) {
@@ -6405,6 +6568,17 @@ function majTrPalLabels() {
     var txt = 'Cap objectif : retour base ' + fJ(4, k) + ' € dès qu\'il manque ≤ ' + fJ(4, k) + ' €';
     if (lbl.textContent !== txt) lbl.textContent = txt;
   }
+  TR_OPTS.forEach(function (id) {
+    var sel = $(id); if (!sel) return;
+    for (var j = 0; j < sel.options.length; j++) {
+      var opt = sel.options[j], v = Number(opt.value), t;
+      if (id === 'trGreedSeuil') t = '−' + fJ(v, k) + ' €' + (v === 50 ? ' (par défaut)' : '');
+      else if (id === 'trSl') t = v ? '−' + fJ(v, k) + ' €' : 'OFF (désactivé)';
+      else t = v ? fJ(v, k) + ' € maximum par coup' : 'OFF (illimité)';
+      if (opt.textContent !== t) opt.textContent = t;
+    }
+  });
+  majRegleTR(k, op);
 }
 function majTrio(lock) {
   var l = $('lTrio'), el = $('trCap'), ep = $('trPal'), ec = $('trCapObj'), nt = $('noteTrio'); if (!l || !el) return;
@@ -6413,32 +6587,35 @@ function majTrio(lock) {
   if (l.style.display !== '') l.style.display = '';
   majTrPalLabels();
   metDesactive(el, lock); if (ep) metDesactive(ep, lock); if (ec) metDesactive(ec, lock);
+  TR_OPTS.forEach(function (id) { if ($(id)) metDesactive($(id), lock); });
   if (l.classList.contains('grise') !== !!lock) l.classList.toggle('grise', !!lock);
   if (nt) metTexte(nt, noteTRTxt());
 }
-function descPalTREur(pal, k) {
-  pal = trPalDe(pal);
+function descPalTREur(pal, k, gs) {
+  pal = trPalDe(pal); gs = trGreedDe(gs);
   if (pal === 'off') return 'Fixe (mise ×1 tout le temps)';
-  if (pal === 'greed') return 'Greed (×2 sous −' + fJ(50, k) + ' €)';
-  if (pal === 'greed2') return 'Greed fort (×2 sous −' + fJ(50, k) + ' €, ×4 sous −' + fJ(150, k) + ' €)';
+  if (pal === 'greed') return 'Greed (×2 sous −' + fJ(gs, k) + ' €)';
+  if (pal === 'greed2') return 'Greed fort (×2 sous −' + fJ(gs, k) + ' €, ×4 sous −' + fJ(150, k) + ' €)';
   return 'Tampon (÷2 sous −' + fJ(100, k) + ' €)';
 }
 function badgePalTR(c, s) {
-  var pal = trPalDe(s.trPal), pm = c.pm;
+  var pal = trPalDe(s.trPal), pm = c.pm, gs = trGreedDe(s.trGreedSeuil);
+  var g = '−' + eTR(gs), g4 = '−' + eTR(150), t = '−' + eTR(100);
   if (pal === 'off') return { cls: 'tr-badge', txt: 'Palier normal ×1 (Fixe)' };
+  if (c.capTabActif) return { cls: 'tr-badge act-warn', txt: 'Palier ' + nomPalTR(pal) + ' repli ' + (pm === 0.5 ? '÷2' : '×' + pm) + ' (Cap table ' + eTR(s.trCapTab) + ')' + (pal === 'greed' || pal === 'greed2' ? ' · Greed ×2 sous ' + g : '') };
   if (pal === 'greed') {
-    if (pm >= 2) return { cls: 'tr-badge act-greed', txt: 'Palier Greed ×2 actif (bilan < −50 €)' };
+    if (pm >= 2) return { cls: 'tr-badge act-greed', txt: 'Palier Greed ×2 actif (bilan < ' + g + ')' };
     if (c.repliPal) return { cls: 'tr-badge act-warn', txt: 'Palier Greed repli ×1 (tapis insuffisant pour ×2)' };
-    return { cls: 'tr-badge', txt: 'Palier normal ×1 (Greed ×2 sous −50 €)' };
+    return { cls: 'tr-badge', txt: 'Palier normal ×1 (Greed ×2 sous ' + g + ')' };
   }
   if (pal === 'greed2') {
-    if (pm >= 4) return { cls: 'tr-badge act-greed', txt: 'Palier Greed ×4 actif (bilan < −150 €)' };
-    if (pm >= 2) return { cls: 'tr-badge act-greed', txt: 'Palier Greed ×2 actif (bilan < −50 €)' };
+    if (pm >= 4) return { cls: 'tr-badge act-greed', txt: 'Palier Greed ×4 actif (bilan < ' + g4 + ')' };
+    if (pm >= 2) return { cls: 'tr-badge act-greed', txt: 'Palier Greed ×2 actif (bilan < ' + g + ')' };
     if (c.repliPal) return { cls: 'tr-badge act-warn', txt: 'Palier Greed fort repli ×' + pm + ' (tapis insuffisant)' };
-    return { cls: 'tr-badge', txt: 'Palier normal ×1 (×2 sous −50 €, ×4 sous −150 €)' };
+    return { cls: 'tr-badge', txt: 'Palier normal ×1 (×2 sous ' + g + ', ×4 sous ' + g4 + ')' };
   }
-  if (pm < 1) return { cls: 'tr-badge act-tampon', txt: 'Palier Tampon ÷2 actif (bilan < −100 €)' };
-  return { cls: 'tr-badge', txt: 'Palier normal ×1 (Tampon ÷2 sous −100 €)' };
+  if (pm < 1) return { cls: 'tr-badge act-tampon', txt: 'Palier Tampon ÷2 actif (bilan < ' + t + ')' };
+  return { cls: 'tr-badge', txt: 'Palier normal ×1 (Tampon ÷2 sous ' + t + ')' };
 }
 function changerTRPalLive(newPal) {
   newPal = trPalDe(newPal);
@@ -6471,54 +6648,78 @@ function changerTRCapObjLive(val) {
 }
 function noteTRTxt() {
   var jt = jetonBrouillon(), k = jt / 100, o = jt === 100 ? entier($('pObj').value) : jetonsDe($('pObj').value, jt), c = jt === 100 ? entier($('pCave').value) : jetonsDe($('pCave').value, jt), cap = trCapBrouillon(), pal = trPalBrouillon(), capObj = trCapObjBrouillon(), tx = '';
-  var pt = pointeTR(cap, pal);
+  var op = optsTRBrouillon(), pt = pointeTR(cap, pal, op.trCapTab, k);
   var seq = cap === 2 ? '1× → 2×' : cap === 3 ? '1× → 2× → 4×' : '1× → 2× → 4× → 8×';
   var pointeStr = pal === 'greed' ? fJ(pt.max1, k) + ' € (×1) / ' + fJ(pt.max2, k) + ' € (×2)' :
     pal === 'greed2' ? fJ(pt.max1, k) + ' € (×1) / ' + fJ(pt.max2, k) + ' € (×2) / ' + fJ(pt.max4, k) + ' € (×4)' :
     pal === 'tampon' ? fJ(pt.max1, k) + ' € (×1) / ' + fJ(pt.max05, k) + ' € (÷2)' : fJ(pt.max1, k) + ' € (×1)';
   var capObjStr = capObj ? 'Cap obj ON (retour base ' + fJ(4, k) + ' € dès qu\'il manque ≤ ' + fJ(4, k) + ' €)' : 'Cap obj OFF';
-  try { if (o >= 1 && o <= 200 && c >= 50 && c <= 2000 && o < c) { var m = mcTR(c, o, cap, pal, capObj), f = function (x) { return (100 * x).toFixed(1).replace('.', ','); }, e = function (v) { var q = Math.round(v * k * 100) / 100; return (q < 0 ? '−' : '+') + Math.abs(q).toFixed(2).replace('.', ','); }, evp = m.mis ? (100 * m.E / m.mis).toFixed(2).replace('.', ',').replace('-', '−') : '−1,69';
-    tx = ' Simulation (+' + fJ(o, k) + ' € / ' + fJ(c, k) + ' €, Paroli ' + cap + 'c · ' + nomPalTR(pal) + ' · ' + (capObj ? 'Cap obj ON' : 'Cap obj OFF') + ', 20 000 sessions) : réussite ' + f(m.P) + ' %, cave insuffisante ' + f(m.Pcave) + ' %, ' + m.coups.toFixed(1).replace('.', ',') + ' coups en moyenne, résultat moyen ' + e(m.E) + ' € par session (' + evp + ' % par euro misé)' + (m.nperd ? ', perte moyenne quand ça échoue ' + e(m.Eperd) + ' €' : '') + ', pointe max ' + pointeStr + '.'; } } catch (er) { tx = ''; }
-  return nomTR + ' — Paroli ' + cap + ' coups (' + seq + ') · ' + descPalTREur(pal, k) + ' · ' + capObjStr + ' : base 4 jetons (' + fJ(2, k) + ' € sur 1–18, ' + fJ(1, k) + ' € sur 1–12, ' + fJ(1, k) + ' € sur Rouge). Palier et Cap objectif modifiables en direct pendant la session.' + tx + ' ' + RAPPEL_TR;
+  try { if (o >= 1 && o <= 200 && c >= 50 && c <= 2000 && o < c) { var m = mcTR(c, o, cap, pal, capObj, 20000, undefined, op), f = function (x) { return (100 * x).toFixed(1).replace('.', ','); }, e = function (v) { var q = Math.round(v * k * 100) / 100; return (q < 0 ? '−' : '+') + Math.abs(q).toFixed(2).replace('.', ','); }, evp = m.mis ? (100 * m.E / m.mis).toFixed(2).replace('.', ',').replace('-', '−') : '−1,69';
+    tx = ' Simulation (+' + fJ(o, k) + ' € / ' + fJ(c, k) + ' €, Paroli ' + cap + 'c · ' + nomPalTR(pal) + ' · ' + (capObj ? 'Cap obj ON' : 'Cap obj OFF') + ', 20 000 sessions) : réussite ' + f(m.P) + ' %, cave insuffisante ' + f(m.Pcave) + ' %, ' + (op.trSl ? 'stop-loss ' + f(m.Psl) + ' %, ' : '') + m.coups.toFixed(1).replace('.', ',') + ' coups en moyenne, résultat moyen ' + e(m.E) + ' € par session (' + evp + ' % par euro misé)' + (m.nperd ? ', perte moyenne quand ça échoue ' + e(m.Eperd) + ' €' : '') + ', pointe max ' + pointeStr + '.'; } } catch (er) { tx = ''; }
+  return nomTR + ' v38 (26/12) — Paroli ' + cap + ' coups (' + seq + ') · ' + descPalTREur(pal, k, op.trGreedSeuil) + ' · ' + capObjStr + ' · Stop-loss ' + libSlTR(op.trSl, k) + ' · Cap table ' + libCapTabTR(op.trCapTab, k) + ' : base ' + fJ(4, k) + ' € (' + fJ(2, k) + ' € sur 1–18, ' + fJ(1, k) + ' € sur 1–12, ' + fJ(1, k) + ' € sur Rouge). Palier et Cap objectif modifiables en direct pendant la session.' + tx + ' ' + RAPPEL_TR;
 }
 function remplirTR() { var k = jetonBrouillon() / 100; $('pObj').value = fJ(TR_OBJ, k); $('pCave').value = fJ(TR_CAVE, k); }
 function statsTRHtml(st, s) {
-  var cap = trCapDe(s.trCap), pal = trPalDe(s.trPal), capObj = trCapObjDe(s.trCapObj), pt = pointeTR(cap, pal);
+  var cap = trCapDe(s.trCap), pal = trPalDe(s.trPal), capObj = trCapObjDe(s.trCapObj), op = optsTR(s), pt = pointeTR(cap, pal, op.trCapTab);
   var tr = function (a, b) { return '<tr><td>' + a + '</td><td>' + b + '</td></tr>'; };
   var evp = st.mis ? (100 * st.E / st.mis).toFixed(2).replace('.', ',').replace('-', '−') + ' % (avantage casino ~1,69 % avec La Partage / 2,70 % sans)' : '—';
-  return '<table>' +
-    tr('Mode de palier', nomPalTR(pal) + ' (modifiable en direct)') +
+  return htmlTR('<table>' +
+    tr('Mode de palier', descPalTREur(pal, 1, op.trGreedSeuil) + ' (modifiable en direct)') +
     tr('Cap objectif', capObj ? 'Activé (retour base 4 € dès qu\'il manque ≤ 4 €, modifiable en direct)' : 'Désactivé (modifiable en direct)') +
     tr('Objectif +' + s.obj + ' € atteint (STOP)', pc(st.P)) +
+    tr('Stop-loss', op.trSl ? '−' + fUTR(op.trSl) + ' €' : 'OFF') +
+    (op.trSl ? tr('Stop-loss atteint', pc(st.Psl)) : '') +
+    tr('Cap table', op.trCapTab ? fUTR(op.trCapTab) + ' € maximum par coup' : 'OFF') +
     tr('Cave insuffisante', pc(st.Pcave)) +
     tr('Résultat moyen par session (EV)', eur2(st.E)) +
     (st.nperd ? tr('Perte moyenne en cas d\'échec', eur2(st.Eperd)) : '') +
     tr('Total misé par session (moyenne)', fs2(Math.round(st.mis * 10) / 10) + ' €') +
     tr('Perte moyenne / total misé', evp) +
     tr('Coups par session (moyenne)', fs2(Math.round(st.coups * 10) / 10)) +
-    tr('Mise de pointe théorique', pt.texte + (st.maxMise ? ' (max observé ' + fUTR(st.maxMise) + ' €)' : '')) +
-    '</table><div class="mini" style="margin-top:6px">Simulation de 20 000 sessions avec le moteur Trio Paroli ' + cap + ' coups · ' + nomPalTR(pal) + ' · ' + (capObj ? 'Cap obj ON' : 'Cap obj OFF') + ' (graine fixe) : 37 cases, La Partage sur 1–18 et Rouge, pas sur la douzaine 1–12. <b>Chaque coup est indépendant : l\'avantage reste toujours au casino.</b></div>';
+    tr('Mise de pointe théorique', textePointeTR(pt, JS, true) + (st.maxMise ? ' (max observé ' + fUTR(st.maxMise) + ' €)' : '')) +
+    '</table><div class="mini" style="margin-top:6px">Simulation de 20 000 sessions avec le moteur Trio Paroli ' + cap + ' coups · ' + nomPalTR(pal) + ' · ' + (capObj ? 'Cap obj ON' : 'Cap obj OFF') + ' (graine fixe) : 37 cases, La Partage sur 1–18 et Rouge, pas sur la douzaine 1–12. <b>Chaque coup est indépendant : l\'avantage reste toujours au casino.</b></div>');
 }
 function dessinerFicheTR(p) {
-  var cap = trCapDe(p.trCap || trCapBrouillon()), pal = trPalDe(p.trPal || trPalBrouillon()), capObj = trCapObjDe(p.trCapObj !== undefined ? p.trCapObj : trCapObjBrouillon()), tr = function (a, b) { return '<tr><td>' + a + '</td><td>' + b + '</td></tr>'; }, st = mcTR(p.cave, p.obj, cap, pal, capObj), pt = pointeTR(cap, pal);
+  var cap = trCapDe(p.trCap || trCapBrouillon()), pal = trPalDe(p.trPal || trPalBrouillon()), capObj = trCapObjDe(p.trCapObj !== undefined ? p.trCapObj : trCapObjBrouillon()), tr = function (a, b) { return '<tr><td>' + a + '</td><td>' + b + '</td></tr>'; }, op = optsTR(etat()), st = mcTR(p.cave, p.obj, cap, pal, capObj, 20000, undefined, op), pt = pointeTR(cap, pal, op.trCapTab);
   var mults = cap === 2 ? '1× → 2×' : cap === 3 ? '1× → 2× → 4×' : '1× → 2× → 4× → 8×';
   var h = '<h2>Fiche conseil</h2><div><b>+' + p.obj + ' € sur ' + p.cave + ' € · ' + nomTR + ' (Paroli ' + cap + ' coups · ' + nomPalTR(pal) + ' · ' + (capObj ? 'Cap obj ON' : 'Cap obj OFF') + ')</b></div><h3>Tes 3 mises indépendantes</h3><table class="nivtab">' +
     tr('Manque (1–18)', 'base 2 € · paie 1:1 · La Partage sur 0') +
     tr('1re Douzaine (1–12)', 'base 1 € · paie 2:1 · perdue sur 0') +
     tr('Rouge', 'base 1 € · paie 1:1 · La Partage sur 0') +
     tr('Paroli choisi', 'Paroli ' + cap + ' coups (' + mults + ') indépendant par mise gagnante') +
-    tr('Palier de bankroll', nomPalTR(pal) + ' — Fixe ×1 · Greed ×2 (< −50 €) · Greed fort ×2 (< −50 €) / ×4 (< −150 €) · Tampon ÷2 (< −100 €), modifiable en direct') +
+    tr('Palier de bankroll', nomPalTR(pal) + ' — Fixe ×1 · Greed ×2 (< −' + op.trGreedSeuil + ' €) · Greed fort ×2 (< −' + op.trGreedSeuil + ' €) / ×4 (< −150 €) · Tampon ÷2 (< −100 €), modifiable en direct') +
     tr('Cap objectif', capObj ? 'ON : retour immédiat à la base 4 € dès qu\'il manque ≤ 4 € pour atteindre +' + p.obj + ' € (modifiable en direct)' : 'OFF (modifiable en direct)') +
-    tr('Pointe max théorique', pt.texte) +
+    tr('Pointe max théorique', textePointeTR(pt, JS, true)) +
     tr('Retour à la base', 'après le ' + cap + 'e gain d\'affilée OU dès perte (y compris 0), sans toucher aux 2 autres mises') +
     tr('Objectif (STOP)', 'encaissement dès +' + p.obj + ' €') +
-    tr('Cave / stop-loss', 'repli Paroli puis palier si tapis insuffisant ; arrêt si impossible de poser la base') + '</table>';
-  h += '<h3>Une session (simulation)</h3>' + statsTRHtml(st, { obj: p.obj, cave: p.cave, trCap: cap, trPal: pal, trCapObj: capObj });
+    tr('Cap table', op.trCapTab ? fUTR(op.trCapTab) + ' € maximum par coup : repli à la base du palier, puis palier inférieur, puis plafonnement 2:1:1' : 'OFF (illimité)') +
+    tr('Stop-loss', op.trSl ? 'arrêt dès que le bilan est ≤ −' + fUTR(op.trSl) + ' € (le dernier coup peut dépasser ce seuil)' : 'OFF') +
+    tr('Cave', 'repli Paroli puis palier si tapis insuffisant ; arrêt si impossible de poser la base') + '</table>';
+  h = htmlTR(h);
+  h += '<h3>Une session (simulation)</h3>' + statsTRHtml(st, Object.assign({ obj: p.obj, cave: p.cave, trCap: cap, trPal: pal, trCapObj: capObj }, op));
   h += '<div class="conseil">' + esc(RAPPEL_TR) + '</div>';
-  $('fiche').innerHTML = h; reancrer();
+  $('fiche').innerHTML = h; marquerTR(); reancrer();
 }
-function regleTRHtml() {
-  return '<p><b>' + nomTR + '</b> (17e entrée, v36 du 22/12). Base 4 jetons : 2 sur Manque (1–18, La Partage), 1 sur 1re Douzaine (1–12, pas de La Partage), 1 sur Rouge (La Partage). Progression Paroli ×2 indépendante sur chaque mise gagnante (plafond 2, 3 ou 4 coups). Paliers de bankroll au choix, <b>modifiables en direct pendant la session</b> : Fixe (×1), Greed (×2 sous −50 jetons), Greed fort (×2 sous −50, ×4 sous −150), Tampon (÷2 sous −100). Option <b>Cap objectif</b> (activée par défaut, modifiable en direct) : revient à la base 4 jetons dès qu\'il manque ≤ 4 jetons pour atteindre l\'objectif. Repli propre si le tapis est insuffisant. Arrêt STOP à l\'objectif (+10 € par défaut). Au jeton de 1 € ; le jeton choisi multiplie tout. ' + esc(RAPPEL_TR) + '</p>';
+function regleTRHtml(k, o) {
+  k = k || (typeof JS !== 'undefined' ? JS : 1);
+  o = optsTR(o);
+  var f = function (v) { return eTR(v, k); };
+  return '<p id="regleTR"><b>' + nomTR + '</b> (17e entrée, v38 (26/12)). Base ' + f(4) + ' : ' + f(2) + ' sur Manque (1–18, La Partage), ' + f(1) + ' sur 1re Douzaine (1–12, pas de La Partage), ' + f(1) + ' sur Rouge (La Partage). Progression Paroli ×2 indépendante sur chaque mise gagnante (plafond 2, 3 ou 4 coups). Paliers de bankroll au choix, <b>modifiables en direct pendant la session</b> : Fixe (×1), Greed (×2 sous −' + f(o.trGreedSeuil) + '), Greed fort (×2 sous −' + f(o.trGreedSeuil) + ', ×4 sous −' + f(150) + '), Tampon (÷2 sous −' + f(100) + '). Seuil Greed réglable : −' + f(30) + ', −' + f(50) + ' ou −' + f(80) + '. Option <b>Cap objectif</b> (activée par défaut, modifiable en direct) : revient à la base ' + f(4) + ' dès qu\'il manque ≤ ' + f(4) + ' pour atteindre l\'objectif. Repli propre si le tapis est insuffisant. <b>Stop-loss</b> optionnel : ' + (o.trSl ? '−' + f(o.trSl) : 'OFF') + ' (choix OFF, −' + f(100) + ', −' + f(150) + ', −' + f(200) + '). <b>Cap table</b> : ' + (o.trCapTab ? f(o.trCapTab) : 'OFF') + ' (choix OFF, ' + f(16) + ', ' + f(32) + ', ' + f(64) + ' par coup). Arrêt STOP à l\'objectif (+' + f(10) + ' par défaut). ' + esc(RAPPEL_TR) + '</p>';
+}
+function probaCoupTRHtml(s) {
+  var p = probaCoupTR(s); if (!p) return '';
+  var pr = function (n) { return (100 * n / 37).toFixed(2).replace('.', ',') + ' % (' + n + '/37)'; };
+  var ev = p.ev * JS;
+  var evTxt = (ev < 0 ? '−' : ev > 0 ? '+' : '') + Math.abs(ev).toFixed(4).replace(/0+$/, '').replace(/(\.\d)$/, '$10').replace('.', ',') + ' €';
+  var pct = (p.pct < 0 ? '−' : p.pct > 0 ? '+' : '') + Math.abs(p.pct).toFixed(2).replace('.', ',') + ' %';
+  return '<div id="trProbaCoup" class="etat" style="margin-top:10px;padding:8px;border:1px solid rgba(255,255,255,.25);border-radius:8px;text-align:left;font-size:13px;line-height:1.5">' +
+    '<b>Probabilités &amp; EV du coup</b> — mise ' + eTR(p.tot) + '<br>' +
+    '<span id="trPWin">Gagnant : ' + pr(p.win) + '</span>' +
+    (p.nul ? ' · <span id="trPNul">Nul : ' + pr(p.nul) + '</span>' : '') +
+    ' · <span id="trPLose">Perdant : ' + pr(p.lose) + '</span><br>' +
+    '<span id="trGainMax">Gain max : +' + eTR(p.max) + '</span> · <span id="trPerteMax">Perte max : −' + eTR(-p.min) + '</span><br>' +
+    '<span id="trEV">EV : <span data-trconv="1">' + evTxt + '</span> (' + pct + ' de la mise totale)</span><br>' +
+    '<span class="mini">Calcul exact sur les 37 numéros, avec La Partage sur 0 pour 1–18 et Rouge.</span></div>';
 }
 function barPalLiveHtml(pal, capObj) {
   var opts = [['off', 'Fixe'], ['greed', 'Greed'], ['greed2', 'Greed ×4'], ['tampon', 'Tampon']];
@@ -6527,28 +6728,33 @@ function barPalLiveHtml(pal, capObj) {
       var act = o[0] === pal;
       return '<button type="button" class="tr-pal-btn' + (act ? ' actif' : '') + '" data-pal="' + o[0] + '" aria-pressed="' + (act ? 'true' : 'false') + '" onclick="changerTRPalLive(\'' + o[0] + '\')">' + o[1] + '</button>';
     }).join('') +
-    '<button type="button" id="trCapObjLive" class="tr-pal-btn tr-capobj-btn' + (capObj ? ' actif' : '') + '" data-capobj="' + (capObj ? '1' : '0') + '" aria-pressed="' + (capObj ? 'true' : 'false') + '" onclick="changerTRCapObjLive()">Cap obj : ' + (capObj ? 'ON' : 'OFF') + '</button>' +
+    '<button type="button" id="trCapObjLive" class="tr-pal-btn tr-capobj-btn' + (capObj ? ' actif' : '') + '" data-capobj="' + (capObj ? '1' : '0') + '" aria-pressed="' + (capObj ? 'true' : 'false') + '" onclick="changerTRCapObjLive()">Cap obj : ' + (capObj ? 'ON (≤ ' + eTR(4) + ')' : 'OFF') + '</button>' +
     '</div>';
 }
 function rendreAvecTR(s) {
-  var E = eurO, F = fO, cap = trCapDe(s.trCap), pal = trPalDe(s.trPal), capObj = trCapObjDe(s.trCapObj), c = conseilTR(s), el = $('conseil'), d = lignes[lignes.length - 1], st = mcTR(s.cave, s.obj, cap, pal, capObj), pt = pointeTR(cap, pal), bg = badgePalTR(c, s);
+  var E = eurO, F = fO, op = optsTR(s), cap = trCapDe(s.trCap), pal = trPalDe(s.trPal), capObj = trCapObjDe(s.trCapObj), c = conseilTR(s), el = $('conseil'), d = lignes[lignes.length - 1], st = mcTR(s.cave, s.obj, cap, pal, capObj, 20000, undefined, op), pt = pointeTR(cap, pal, op.trCapTab), bg = badgePalTR(c, s);
   el.className = 'carte conseil' + (s.fin === 'OBJECTIF' ? ' stop' : (s.fin ? ' out' : ''));
   var rap = '<div class="etat">' + esc(RAPPEL_TR) + '</div>';
   if (s.fin === 'OBJECTIF') el.innerHTML = '<div class="mise">STOP ✔</div><div class="etat" style="font-size:18px;font-weight:700">Objectif +' + s.obj + ' € atteint — bilan ' + E(s.bilan) + ' au coup ' + s.coups + '</div><div class="etat">Encaisse et quitte la table (' + nomTR + ' · Paroli ' + cap + ' coups · ' + nomPalTR(pal) + (capObj ? ' · Cap obj' : '') + ').</div>' + rap;
+  else if (s.fin === 'STOP_LOSS') el.innerHTML = '<div class="mise">STOP</div><div id="trStopLoss" class="etat" style="font-size:18px;font-weight:700">Stop-loss −' + F(op.trSl) + ' € atteint — bilan ' + E(s.bilan) + ' au coup ' + s.coups + '</div><div class="etat">Limite de perte atteinte ; fin de session, ne recharge pas (' + nomTR + ').</div>' + rap;
   else if (s.fin) el.innerHTML = '<div class="mise">STOP</div><div class="etat" style="font-size:18px;font-weight:700">Cave insuffisante — bilan ' + E(s.bilan) + ' au coup ' + s.coups + '</div><div class="etat">Impossible de poser la base ; fin de session, ne recharge pas (' + nomTR + ').</div>' + rap;
   else {
     el.innerHTML = '<div class="lab">' + nomTR + ' · Paroli ' + cap + ' coups · ' + nomPalTR(pal) + ' · ' + (capObj ? 'Cap obj ON' : 'Cap obj OFF') + ' · ' + (s.coups ? 'Coup n° ' + (s.coups + 1) : 'Premier coup') + ' · objectif +' + s.obj + ' € · cave ' + s.cave + ' €</div>' +
       '<div class="mise">1–18 : ' + F(c.m) + ' € · 1–12 : ' + F(c.d) + ' € · Rouge : ' + F(c.r) + ' € <span style="font-size:20px">(total ' + F(c.mise) + ' €)</span></div>' +
       '<div class="tr-meta"><span id="trPalBadge" class="' + bg.cls + '">' + bg.txt + '</span> ' +
-      (c.capObjActif ? '<span id="trCapObjBadge" class="tr-badge act-capobj">Cap objectif actif : reste ≤ 4 € → retour base 4 €</span> ' : '') +
-      '<span id="trPointe" class="tr-pointe">Pointe max : ' + pt.texte + '</span></div>' +
+      (c.capObjActif ? '<span id="trCapObjBadge" class="tr-badge act-capobj">Cap objectif actif : reste ≤ ' + eTR(4) + ' → retour base ' + eTR(4) + '</span> ' : '') +
+      '<span id="trPointe" class="tr-pointe">Pointe max : ' + textePointeTR(pt, JS, true) + '</span></div>' +
+      '<div id="trLimites" class="etat" style="font-size:13px">Stop-loss : ' + (op.trSl ? '−' + eTR(op.trSl) : 'OFF') + ' · Cap table : ' + (op.trCapTab ? eTR(op.trCapTab) : 'OFF') + '</div>' +
       '<div class="etat">Paliers Paroli ' + cap + ' coups : 1–18 <b>' + (c.pM + 1) + '/' + cap + '</b> · 1–12 <b>' + (c.pD + 1) + '/' + cap + '</b> · Rouge <b>' + (c.pR + 1) + '/' + cap + '</b></div>' +
       barPalLiveHtml(pal, capObj) +
-      (c.capObjActif ? '<div class="alerte a-p1"><b>Cap objectif actif</b> : il manque ' + F(r2TR(s.obj - s.bilan)) + ' € (≤ 4 €) → retour base 4 € (au lieu de ' + F(c.totVoulu) + ' €).</div>' : (c.repliPal ? '<div class="alerte a-p3"><b>Repli de palier</b> : tapis restant insuffisant pour ×' + c.pmVoulu + ', repli à ×' + c.pm + ' (' + F(c.mise) + ' €).</div>' : (c.repliBase ? '<div class="alerte a-p3"><b>Repli à la base</b> : tapis restant insuffisant pour le Paroli, retour à la base ' + F(c.mise) + ' € (' + F(c.m) + ' € / ' + F(c.d) + ' € / ' + F(c.r) + ' €).</div>' : ''))) +
+      (c.capTabActif ? '<div id="trCapTabAlerte" class="alerte a-p3"><b>Repli Cap table</b> : ' + esc(texteCapTabTR(c)) + ' (' + F(c.m) + ' € / ' + F(c.d) + ' € / ' + F(c.r) + ' €).</div>' : c.capObjActif ? '<div class="alerte a-p1"><b>Cap objectif actif</b> : il manque ' + F(r2TR(s.obj - s.bilan)) + ' € (≤ ' + eTR(4) + ') → retour base ' + eTR(4) + ' (au lieu de ' + F(c.totVoulu) + ' €).</div>' : (c.repliPal ? '<div class="alerte a-p3"><b>Repli de palier</b> : tapis restant insuffisant pour ×' + c.pmVoulu + ', repli à ×' + c.pm + ' (' + F(c.mise) + ' €).</div>' : (c.repliBase ? '<div class="alerte a-p3"><b>Repli à la base</b> : tapis restant insuffisant pour le Paroli, retour à la base ' + F(c.mise) + ' € (' + F(c.m) + ' € / ' + F(c.d) + ' € / ' + F(c.r) + ' €).</div>' : ''))) +
+      (!c.capTabActif && d && d.capTabApres && d.capTabApres.pal === pal && d.capTabApres.tot === c.mise && d.capTabApres.pm === c.pm ? '<div id="trCapTabAlerte" class="alerte a-p3"><b>Repli Cap table</b> : ' + esc(d.capTabApres.texte) + ' (' + F(c.m) + ' € / ' + F(c.d) + ' € / ' + F(c.r) + ' €).</div>' : '') +
+      probaCoupTRHtml(s) +
       '<div class="note" style="opacity:.9">' + esc(RAPPEL_TR) + '</div>';
   }
-  var lo = -s.cave, hi = s.obj, pos = function (v) { return (100 * (v - lo) / (hi - lo)).toFixed(2) + '%'; };
-  var j = ''; [[lo, '−' + fJS(-lo)], [0, '0'], [hi, '+' + fJS(s.obj)]].forEach(function (m) { j += '<div class="tk" style="left:' + pos(m[0]) + '"></div><div class="mk" style="left:' + pos(m[0]) + '">' + m[1] + '</div>'; });
+  el.innerHTML = htmlTR(el.innerHTML);
+  var lo = op.trSl && op.trSl < s.cave ? -op.trSl : -s.cave, hi = s.obj, pos = function (v) { return (100 * (v - lo) / (hi - lo)).toFixed(2) + '%'; };
+  var j = ''; [[lo, (op.trSl && op.trSl < s.cave ? 'Stop-loss ' : '') + '−' + fJ(-lo, JS)], [0, '0'], [hi, '+' + fJ(s.obj, JS)]].forEach(function (m) { j += '<div class="tk" style="left:' + pos(m[0]) + '"></div><div class="mk" style="left:' + pos(m[0]) + '">' + m[1] + '</div>'; });
   var bv = Math.max(lo, Math.min(hi, s.bilan));
   j += '<div class="cur" style="left:calc(' + pos(bv) + ' - 2px)"></div><div class="val" style="left:' + pos(bv) + '">' + E(s.bilan) + '</div>';
   $('jauge').innerHTML = j;
@@ -6556,7 +6762,9 @@ function rendreAvecTR(s) {
   $('tuiles').innerHTML = '<div><b>' + E(s.bilan) + '</b><span>Bilan</span></div><div><b>' + E(s.cave + s.bilan, false) + '</b><span>Tapis (reste en cave)</span></div><div><b>Paroli ' + cap + 'c · ' + nomPalTR(pal) + '</b><span>Réglage actif (' + pmAff + (capObj ? ' · Cap' : '') + ')</span></div>' +
     '<div><b>' + (s.fin ? '—' : F(c.mise) + ' €') + '</b><span>Mise totale du coup</span></div><div><b>' + (s.fin ? '—' : (c.pM + 1) + '/' + (c.pD + 1) + '/' + (c.pR + 1)) + '</b><span>Paliers 1–18 / 1–12 / R</span></div><div><b>' + s.coups + '</b><span>Coups joués</span></div>';
   $('explic').innerHTML = '<h2>Ce que dit Trio Paroli</h2>' + (d ? '<div style="font-size:13.5px">Coup ' + d.n + ' : n° <b>' + d.num + '</b> → <b class="' + (d.res === 'gagné' ? 'g' : (d.res === 'zéro' ? 'zz' : 'p')) + '">' + d.res + '</b> (' + E(d.gain) + ' sur ' + F(d.mise) + ' €)</div><ul class="regles">' + d.regles.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>' : '<div class="mini">Aucun coup saisi. Pose ' + F(c.m) + ' € sur 1–18, ' + F(c.d) + ' € sur 1–12 et ' + F(c.r) + ' € sur Rouge (total ' + F(c.mise) + ' €), puis touche le numéro sorti.</div>');
-  $('proba').innerHTML = '<h2>Simulation Trio Paroli ' + cap + ' coups · ' + nomPalTR(pal) + ' · ' + (capObj ? 'Cap obj ON' : 'Cap obj OFF') + ' (20 000 sessions)</h2>' + statsTRHtml(st, { obj: s.obj, cave: s.cave, trCap: cap, trPal: pal, trCapObj: capObj });
+  if (!s.fin && (pal === 'greed' || pal === 'greed2')) $('explic').innerHTML += '<div id="trPalExplic" class="mini" style="margin-top:6px">Prochain coup — ' + esc(textePalTR(s.bilan, pal, op.trGreedSeuil)) + '</div>';
+  $('explic').innerHTML = htmlTR($('explic').innerHTML);
+  $('proba').innerHTML = '<h2>Simulation Trio Paroli ' + cap + ' coups · ' + nomPalTR(pal) + ' · ' + (capObj ? 'Cap obj ON' : 'Cap obj OFF') + ' (20 000 sessions)</h2>' + statsTRHtml(st, Object.assign({ obj: s.obj, cave: s.cave, trCap: cap, trPal: pal, trCapObj: capObj }, op));
   $('nsess').innerHTML = '<h2>Sur plusieurs sessions</h2><div class="mini">Sur 10 sessions neuves : résultat moyen total ' + eur2(10 * st.E) + '. Sur 50 sessions : ' + eur2(50 * st.E) + '. La session en cours n\'est pas recalculée.</div>';
   var ng = 0, np = 0, nz = 0, mise = 0, max = 0, bas = 0;
   lignes.forEach(function (l) { if (l.res === 'gagné') ng++; else if (l.res === 'zéro') nz++; else np++; mise += l.mise; max = Math.max(max, l.mise); bas = Math.min(bas, l.bilan); });
@@ -6570,12 +6778,14 @@ function rendreAvecTR(s) {
   $('regleA').innerHTML = regleAHtml(s);
   $('regleDval').innerHTML = '';
   $('regleXval').innerHTML = '';
-  $('regleCval').innerHTML = regleVValHtml(s);
+  $('regleCval').innerHTML = htmlTR('<p><b>' + nomTR + ' v38 (26/12) — appliquée à cette session.</b> Base 4 € · objectif +' + F(s.obj) + ' € · stop-loss ' + (op.trSl ? '−' + F(op.trSl) + ' €' : 'OFF') + ' · Cap table ' + (op.trCapTab ? F(op.trCapTab) + ' €' : 'OFF') + ' · ' + esc(descPalTREur(pal, 1, op.trGreedSeuil)) + ' · cave ' + F(s.cave) + ' €.</p>');
   var hh = ''; for (var k = lignes.length - 1; k >= 0; k--) { var l = lignes[k], cl = l.res === 'gagné' ? 'g' : (l.res === 'zéro' ? 'zz' : 'p');
-    hh += '<div class="l"><div class="t"><span>#' + l.n + ' · n° <b>' + l.num + '</b> · ' + F(l.mise) + ' € (1–18: ' + F(l.m) + ' € · 1–12: ' + F(l.d) + ' € · R: ' + F(l.r) + ' €)</span><span class="' + cl + '">' + l.res + ' ' + E(l.gain) + '</span><span>' + E(l.bilan) + '</span></div><div class="r2">' + esc(l.etatAvant) + ' → ' + (typeof l.suivante === 'number' ? 'mise suivante ' + F(l.suivante) + ' €' : (l.suivante === 'OBJECTIF' ? 'STOP ✔' : 'fin (cave insuffisante)')) + '</div></div>'; }
+    hh += '<div class="l"><div class="t"><span>#' + l.n + ' · n° <b>' + l.num + '</b> · ' + F(l.mise) + ' € (1–18: ' + F(l.m) + ' € · 1–12: ' + F(l.d) + ' € · R: ' + F(l.r) + ' €)</span><span class="' + cl + '">' + l.res + ' ' + E(l.gain) + '</span><span>' + E(l.bilan) + '</span></div><div class="r2">' + esc(l.etatAvant) + ' → ' + (typeof l.suivante === 'number' ? 'mise suivante ' + F(l.suivante) + ' €' : (l.suivante === 'OBJECTIF' ? 'STOP ✔' : l.suivante === 'STOP_LOSS' ? 'STOP (stop-loss −' + F(op.trSl) + ' €)' : 'fin (cave insuffisante)')) + '</div></div>'; }
   $('hist').innerHTML = hh || '<div class="mini">Les coups s\'afficheront ici.</div>';
   var bs = document.querySelectorAll('.tapis button');
   for (var n = 0; n < bs.length; n++) { bs[n].disabled = !!s.fin; bs[n].classList.remove('cib'); }
+  ['tuiles', 'stats', 'hist', 'jauge'].forEach(function (id) { $(id).innerHTML = htmlTR($(id).innerHTML); });
+  marquerTR();
   $('annuler').disabled = pile.length < 2; reancrer(); convDom();
 }
 // ===== FIN INTERFACE TRIO PAROLI =====
@@ -7231,7 +7441,7 @@ function brouillonModifie() {
   if (String(b.obj) !== String(s.obj) || String(b.cave) !== String(s.cave)) return true;
   if (!estM(s) && !b.jeu && b.jt !== jetS()) return true;   // v20 : jeton
   if (estM(s)) return !b.jeu || cleJeu(b.jeu) !== cleJeu(s.jeu);
-  return !!b.jeu || b.chance !== s.chanceFixe || b.dep !== depDe(s.dep) || b.meth !== methDe(s.v) || b.cj !== cjDe(s.v === 'D' || s.v === 'X' || s.v === 'C' || estVG(s.v) ? s.cjG : s.cj) || (b.meth === 'D' && rpBrouillon() !== (s.rp ? 1 : 0)) || (b.meth === 'X' && xpBrouillon() !== (s.xp ? 1 : 0)) || (!b.jeu && roBrouillon() !== (s.ro ? 1 : 0)) || (b.meth === 'C' && !b.jeu && (pivotBrouillon() !== pile[0].pv || cyBrouillon() !== (s.cy ? 1 : 0) || plBrouillon() !== (s.cpl ? 1 : 0) || rcBrouillon() !== (s.rc_on ? 1 : 0))) || (b.meth === 'TR' && !b.jeu && (trCapBrouillon() !== trCapDe(s.trCap) || trPalBrouillon() !== trPalDe(s.trPal) || trCapObjBrouillon() !== trCapObjDe(s.trCapObj))) || (b.meth === 'TDA' && !b.jeu && (tdaCapBrouillon() !== tdaCapDe(s.tdaCap) || tdaCapObjBrouillon() !== tdaCapObjDe(s.tdaCapObj)));   // v29   // v28   // v27 : Couronne   // v26 : option Radar   // v25 : X   // v22 : Radar séries garde la Chance jouée choisie (cjG) ; v24 : Radar prudent
+  return !!b.jeu || b.chance !== s.chanceFixe || b.dep !== depDe(s.dep) || b.meth !== methDe(s.v) || b.cj !== cjDe(s.v === 'D' || s.v === 'X' || s.v === 'C' || estVG(s.v) ? s.cjG : s.cj) || (b.meth === 'D' && rpBrouillon() !== (s.rp ? 1 : 0)) || (b.meth === 'X' && xpBrouillon() !== (s.xp ? 1 : 0)) || (!b.jeu && roBrouillon() !== (s.ro ? 1 : 0)) || (b.meth === 'C' && !b.jeu && (pivotBrouillon() !== pile[0].pv || cyBrouillon() !== (s.cy ? 1 : 0) || plBrouillon() !== (s.cpl ? 1 : 0) || rcBrouillon() !== (s.rc_on ? 1 : 0))) || (b.meth === 'TR' && !b.jeu && (trCapBrouillon() !== trCapDe(s.trCap) || trPalBrouillon() !== trPalDe(s.trPal) || trCapObjBrouillon() !== trCapObjDe(s.trCapObj) || optsTRDiff(s))) || (b.meth === 'TDA' && !b.jeu && (tdaCapBrouillon() !== tdaCapDe(s.tdaCap) || tdaCapObjBrouillon() !== tdaCapObjDe(s.tdaCapObj)));   // v29   // v28   // v27 : Couronne   // v26 : option Radar   // v25 : X   // v22 : Radar séries garde la Chance jouée choisie (cjG) ; v24 : Radar prudent
 }
 // Remet le brouillon sur les réglages appliqués (au chargement, après « Valider », « Nouvelle session », « Annuler », 1er coup)
 function chargerBrouillon(s) {
@@ -7249,6 +7459,7 @@ function chargerBrouillon(s) {
   if ($('trCap')) $('trCap').value = String(!estM(s) && s.v === 'TR' ? trCapDe(s.trCap) : memoTRCap());   // v34
   if ($('trPal')) $('trPal').value = !estM(s) && s.v === 'TR' ? trPalDe(s.trPal) : memoTRPal();   // v35
   if ($('trCapObj')) $('trCapObj').checked = !estM(s) && s.v === 'TR' ? trCapObjDe(s.trCapObj) : memoTRCapObj();   // v36
+  chargerOptsTR(s);   // v38
   if ($('tdaCap')) $('tdaCap').value = String(!estM(s) && s.v === 'TDA' ? tdaCapDe(s.tdaCap) : memoTDACap());   // v37
   if ($('tdaCapObj')) $('tdaCapObj').checked = !estM(s) && s.v === 'TDA' ? tdaCapObjDe(s.tdaCapObj) : memoTDACapObj();   // v37   // v24 : Radar prudent (session Radar : son réglage ; sinon le dernier choix gardé)
   DEP_B = depDe(estM(s) ? s.jeu.dep : s.dep);
@@ -7335,7 +7546,7 @@ function validerReglages(idAncre) {
   var b = lireBrouillon(); if (!b.ok) { majEtatReglages(); return false; }
   ancrer(idAncre || 'reglages');
   if (!b.jeu) METH = b.meth;   // méthode choisie (chances simples) : v2.1, v2.2, v3 complète ou B
-  pile = [b.jeu ? nouvelleM(b.jeu, b.obj, b.cave) : avecTDA(avecTR(avecCC(avecRO(avecXP(avecRPD(avecJT(avecCJ(nouvelle(b.chance, b.obj, b.cave, b.dep), b.cj), b.jt), rpBrouillon()), xpBrouillon()), roBrouillon()), pivotBrouillon(), cyBrouillon(), plBrouillon(), rcBrouillon()), trCapBrouillon(), trPalBrouillon(), trCapObjBrouillon()), tdaCapBrouillon(), tdaCapObjBrouillon())];   // v36 : avecTR lignes = []; MSG_SEL = ''; sauver();   // v24 : avecRPD (Radar prudent)
+  pile = [b.jeu ? nouvelleM(b.jeu, b.obj, b.cave) : avecTDA(avecTR(avecCC(avecRO(avecXP(avecRPD(avecJT(avecCJ(nouvelle(b.chance, b.obj, b.cave, b.dep), b.cj), b.jt), rpBrouillon()), xpBrouillon()), roBrouillon()), pivotBrouillon(), cyBrouillon(), plBrouillon(), rcBrouillon()), trCapBrouillon(), trPalBrouillon(), trCapObjBrouillon(), optsTRBrouillon()), tdaCapBrouillon(), tdaCapObjBrouillon())];   // v36 : avecTR lignes = []; MSG_SEL = ''; sauver();   // v24 : avecRPD (Radar prudent)
   TOUCHE = { obj: false, cave: false, sel: false }; rendre(); majVerrou(); return true;
 }
 function initReglages() {
@@ -7352,6 +7563,7 @@ function initReglages() {
   if ($('trCap')) $('trCap').onchange = function () { try { localStorage.setItem(CLE_TR_CAP, String(trCapBrouillon())); } catch (e) {} majEtatReglages(); majDeparts(); };   // v34
   if ($('trPal')) $('trPal').onchange = function () { try { localStorage.setItem(CLE_TR_PAL, trPalBrouillon()); } catch (e) {} majEtatReglages(); majDeparts(); };   // v35
   if ($('trCapObj')) $('trCapObj').onchange = function () { try { localStorage.setItem(CLE_TR_CAPOBJ, trCapObjBrouillon() ? '1' : '0'); } catch (e) {} majEtatReglages(); majDeparts(); };   // v36
+  initOptsTR();   // v38
   if ($('tdaCap')) $('tdaCap').onchange = function () { try { localStorage.setItem(CLE_TDA_CAP, String(tdaCapBrouillon())); } catch (e) {} majEtatReglages(); majDeparts(); };   // v37
   if ($('tdaCapObj')) $('tdaCapObj').onchange = function () { try { localStorage.setItem(CLE_TDA_CAPOBJ, tdaCapObjBrouillon() ? '1' : '0'); } catch (e) {} majEtatReglages(); majDeparts(); };   // v37   // v25 : option prudent d'Ultimate × Radar (non gardée en mémoire : non cochée par défaut)
 }
@@ -7416,13 +7628,13 @@ function essaiCalc() {
   var sv = { pile: pile, lignes: lignes, METH: METH, JS: JS }, r = null;
   try {
     if (!b.jeu) METH = b.meth;
-    pile = [b.jeu ? nouvelleM(b.jeu, b.obj, b.cave) : avecTDA(avecTR(avecCC(avecRO(avecXP(avecRPD(avecJT(avecCJ(nouvelle(b.chance, b.obj, b.cave, b.dep), b.cj), b.jt), rpBrouillon()), xpBrouillon()), roBrouillon()), pivotBrouillon(), cyBrouillon(), plBrouillon(), rcBrouillon()), trCapBrouillon(), trPalBrouillon(), trCapObjBrouillon()), tdaCapBrouillon(), tdaCapObjBrouillon())]; lignes = []; TR_PAL_HIST = {}; TR_CAPOBJ_HIST = {};   // v36 : avecTR
+    pile = [b.jeu ? nouvelleM(b.jeu, b.obj, b.cave) : avecTDA(avecTR(avecCC(avecRO(avecXP(avecRPD(avecJT(avecCJ(nouvelle(b.chance, b.obj, b.cave, b.dep), b.cj), b.jt), rpBrouillon()), xpBrouillon()), roBrouillon()), pivotBrouillon(), cyBrouillon(), plBrouillon(), rcBrouillon()), trCapBrouillon(), trPalBrouillon(), trCapObjBrouillon(), optsTRBrouillon()), tdaCapBrouillon(), tdaCapObjBrouillon())]; lignes = []; TR_PAL_HIST = {}; TR_CAPOBJ_HIST = {};   // v36 : avecTR
     var s0 = etat(), M = estM(s0), k = M ? 1 : JS, joues = 0;
     var SN = essaiSerie().nums; for (var i = 0; i < SN.length; i++) { if (!pas(SN[i])) break; joues++; }   // v33 : série choisie
-    var sf = etat(), L = lignes.map(function (l) { return { n: l.n, num: l.num, mise: l.mise, chance: l.chance, res: l.res, gain: l.gain, bilan: l.bilan, conseil: l.etatAvant, action: l.action }; });
+    var sf = etat(), L = lignes.map(function (l) { return { n: l.n, num: l.num, mise: l.mise, chance: l.chance, res: l.res, gain: l.gain, bilan: l.bilan, conseil: l.etatAvant, action: l.action, trDetail: !M && s0.v === 'TR' ? '(1–18 : ' + fJ(l.m, k) + ' € · 1–12 : ' + fJ(l.d, k) + ' € · Rouge : ' + fJ(l.r, k) + ' €)' : undefined }; });
     var mise = 0, bas = 0; L.forEach(function (l) { mise += l.mise; if (l.bilan < bas) bas = l.bilan; });
     r = { M: M, k: k, jt: M ? 0 : Math.round(k * 100), meth: M ? '' : (s0.v || METH), obj: s0.obj, cave: s0.cave, chance: b.chance, cj: M ? 'fixe' : b.cj,
-      version: M ? essaiTexteOpt('genre') : essaiTexteOpt('meth') + (s0.v === 'TR' ? ' · Paroli ' + trCapDe(s0.trCap) + ' coups · ' + nomPalTR(s0.trPal) + (trCapObjDe(s0.trCapObj) ? ' · Cap obj' : '') : '') + (s0.v === 'TDA' ? ' · cap ' + tdaCapDe(s0.tdaCap) + (tdaCapObjDe(s0.tdaCapObj) ? ' · Cap obj' : '') : '') + (s0.v === 'D' && s0.rp ? ' · Radar prudent' : '') + (s0.v === 'X' && s0.xp ? ' · prudent' : '') + (s0.ro ? ' · option Radar' : '') + (s0.v === 'C' && s0.rc_on ? ' · option ' + nomRC : s0.v === 'C' ? ' · pivot ' + s0.pv + (s0.cy ? ' · variante cylindre' : '') + (s0.cpl ? ' · Couronne prolongée' : '') : ''), cjTxt: M ? '' : (SE.cj ? essaiCjNom(SE.cj) : essaiTexteOpt('cj')), fin: sf.fin || '', joues: joues, lignes: L,
+      version: M ? essaiTexteOpt('genre') : essaiTexteOpt('meth') + (s0.v === 'TR' ? ' · Paroli ' + trCapDe(s0.trCap) + ' coups · ' + nomPalTR(s0.trPal) + (trCapObjDe(s0.trCapObj) ? ' · Cap obj' : '') + ((trPalDe(s0.trPal) === 'greed' || trPalDe(s0.trPal) === 'greed2') ? ' (Greed ×2 sous −' + fJ(trGreedDe(s0.trGreedSeuil), k) + ' €)' : '') + ' · Stop-loss ' + libSlTR(s0.trSl, k) + ' · Cap table ' + libCapTabTR(s0.trCapTab, k) : '') + (s0.v === 'TDA' ? ' · cap ' + tdaCapDe(s0.tdaCap) + (tdaCapObjDe(s0.tdaCapObj) ? ' · Cap obj' : '') : '') + (s0.v === 'D' && s0.rp ? ' · Radar prudent' : '') + (s0.v === 'X' && s0.xp ? ' · prudent' : '') + (s0.ro ? ' · option Radar' : '') + (s0.v === 'C' && s0.rc_on ? ' · option ' + nomRC : s0.v === 'C' ? ' · pivot ' + s0.pv + (s0.cy ? ' · variante cylindre' : '') + (s0.cpl ? ' · Couronne prolongée' : '') : ''), cjTxt: M ? '' : (SE.cj ? essaiCjNom(SE.cj) : essaiTexteOpt('cj')), fin: sf.fin || '', joues: joues, lignes: L, trOpts: !M && s0.v === 'TR' ? optsTR(s0) : undefined,
       bilan: L.length ? L[L.length - 1].bilan : 0, mise: Math.round(mise * 100) / 100, bas: bas, aucunCoup: joues === 0 };
   } finally { pile = sv.pile; lignes = sv.lignes; METH = sv.METH; JS = sv.JS; }
   ESSAI_DERNIER = r; return r;
@@ -7432,7 +7644,7 @@ function essaiFinTxt(r) {
   if (r.aucunCoup) return ['RÉGLAGE INJOUABLE', 'Aucun coup possible avec ces réglages (aucune mise proposée).'];
   switch (r.fin) {
     case 'OBJECTIF': return ['STOP ✔ Objectif atteint' + ici, 'Objectif +' + essaiEf(r.obj, r.k, false) + ' atteint : l\'appli dit « encaisse et arrête », plus aucune mise.' + (n < NT ? ' Les ' + (NT - n) + ' numéros suivants ne sont pas joués.' : '')];
-    case 'STOP_LOSS': return ['STOP-LOSS' + ici, (estVG(r.meth) ? nomMeth(r.meth) + ' : stop-loss atteint, fin de session, pas de recharge.' : r.version.indexOf(nomRC) >= 0 ? nomRC + ' : stop-loss −' + essaiEf(RC_SL, r.k, false) + ' atteint, fin de session, pas de recharge aujourd\'hui.' : 'La Couronne : 2 cycles complets sans touche, fin de session.') + (n < NT ? ' Les ' + (NT - n) + ' numéros suivants ne sont pas joués.' : '')];   // v27
+    case 'STOP_LOSS': if (r.meth === 'TR' && r.trOpts && r.trOpts.trSl) return ['STOP-LOSS' + ici, nomTR + ' : stop-loss −' + fJ(r.trOpts.trSl, r.k) + ' € atteint (bilan −' + fJ(-r.bilan, r.k) + ' €), fin de session, pas de recharge.' + (n < NT ? ' Les ' + (NT - n) + ' numéros suivants ne sont pas joués.' : '')]; return ['STOP-LOSS' + ici, (estVG(r.meth) ? nomMeth(r.meth) + ' : stop-loss atteint, fin de session, pas de recharge.' : r.version.indexOf(nomRC) >= 0 ? nomRC + ' : stop-loss −' + essaiEf(RC_SL, r.k, false) + ' atteint, fin de session, pas de recharge aujourd\'hui.' : 'La Couronne : 2 cycles complets sans touche, fin de session.') + (n < NT ? ' Les ' + (NT - n) + ' numéros suivants ne sont pas joués.' : '')];   // v27
     case 'ZONE_B': return ['STOP zone B' + ici, 'Ultimate+ : 20 coups en zone B atteints, fin de session.' + (n < NT ? ' Les ' + (NT - n) + ' numéros suivants ne sont pas joués.' : '')];
     case 'CAVE_VIDE': case 'TAPIS': return ['FIN : cave vide (stop-loss)' + ici, 'Plus assez sur le tapis pour miser : fin de session, on ne recharge pas.' + (n < NT ? ' Les ' + (NT - n) + ' numéros suivants ne sont pas joués.' : '')];
     case 'HEURE': return ['FIN de l\'heure : 70 coups joués', (estVG(r.meth) ? nomMeth(r.meth) + ' : 70 coups joués (1 h), aucun stop touché.' : 'Méthode bot 1 h : 70 coups joués sans atteindre l\'objectif.')];
@@ -7453,7 +7665,7 @@ function essaiOuvrir() {
     h += '<div class="carte"><h2>Résultat de l\'essai</h2><div class="tuiles" id="essaiTuiles"><div><b id="essaiBilan">' + essaiEf(r.bilan, k) + '</b><span>Bilan final</span></div><div><b id="essaiMise">' + essaiEf(r.mise, k, false) + '</b><span>Total misé</span></div><div><b id="essaiCoups">' + r.joues + ' / ' + essaiSerie().nums.length + '</b><span>Coups joués</span></div><div><b>' + essaiEf(r.bas, k) + '</b><span>Plus bas</span></div>' + (r.meth === 'D' ? '<div><b id="essaiObs">' + r.lignes.filter(function (l) { return !l.mise; }).length + '</b><span>Coups observés (0 €)</span></div>' : '') + '</div></div>';
     if (r.lignes.length) {
       var t = '<table style="width:100%;border-collapse:collapse;font-size:13px"><tr><th>Coup</th><th>N°</th><th>Mise</th><th>Résultat</th><th>Bilan</th></tr>';
-      r.lignes.forEach(function (l) { t += '<tr style="border-top:1px solid rgba(255,255,255,.15)"><td>' + l.n + '</td><td>' + l.num + '</td><td>' + essaiEf(l.mise, k, false) + ' ' + esc(l.chance) + '</td><td>' + esc(l.res) + '</td><td>' + essaiEf(l.bilan, k) + '</td></tr>'; });
+      r.lignes.forEach(function (l) { t += '<tr style="border-top:1px solid rgba(255,255,255,.15)"><td>' + l.n + '</td><td>' + l.num + '</td><td>' + essaiEf(l.mise, k, false) + ' ' + esc(r.meth === 'TR' && l.trDetail ? l.trDetail : l.chance) + '</td><td>' + esc(l.res) + '</td><td>' + essaiEf(l.bilan, k) + '</td></tr>'; });
       h += '<div class="carte"><details id="essaiDetail"><summary style="font-weight:700;cursor:pointer">Voir le détail coup par coup</summary>' + t + '</table></details></div>';
     }
   }
