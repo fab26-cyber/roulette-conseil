@@ -99,6 +99,27 @@ html{overflow-anchor:none}
 .botrap{font-size:15px;margin-top:8px;padding:8px;border-radius:10px;background:#5a1f1f}
 .botneg{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:700;margin:4px 0}.botneg input{width:110px;height:44px;font-size:19px;border-radius:9px;border:0;padding:0 8px;text-align:right}.botnegexp{font-size:14px;margin:4px 0 6px;opacity:.9}.botrefaire{font-size:15px;margin:0 0 8px;padding:6px 8px;border-radius:8px;background:#6b4a12}
 .grise{opacity:.45}
+
+/* v40 : version et écran Trio Paroli compact sous 480 px (Trio Paroli seulement) */
+.tr-proba-det>summary{display:none}
+@media (max-width:479px){
+ body.meth-tr .tr-proba-det>summary{display:block;cursor:pointer;font-weight:700;font-size:13px}
+ body.meth-tr .tr-proba-det{margin-top:8px}
+ body.meth-tr #conseil .mise{font-size:30px;line-height:1.2}
+ body.meth-tr #conseil .lab{font-size:12px}
+ body.meth-tr #trPalLive{flex-wrap:wrap;justify-content:center;gap:4px;padding:4px 6px}
+ body.meth-tr #trPalLive .tr-pal-btn{padding:4px 7px;font-size:12px;white-space:nowrap}
+ body.meth-tr #trPalLive .tr-pal-lbl{white-space:nowrap;font-size:11px}
+ body.meth-tr .tr-meta{gap:4px 6px;font-size:12px}
+ body.meth-tr #tuiles{gap:4px}
+ body.meth-tr #tuiles div{padding:4px 1px;border-radius:8px}
+ body.meth-tr #tuiles b{font-size:15px}
+ body.meth-tr #tuiles span{font-size:10px}
+ body.meth-tr #conseil .note{font-size:12px}
+ body.meth-tr table{max-width:100%}
+ body.meth-tr td,body.meth-tr th{overflow-wrap:anywhere;word-break:break-word}
+ body.meth-tr .carte{overflow-x:auto}
+}
 </style>
 </head>
 <body>
@@ -205,7 +226,7 @@ html{overflow-anchor:none}
 </table>
 <p class="mini"><b>D'où vient la méthode (v2 p.1, gardé / changé)</b> : Paroli adapté dynamique (07/11) → mise sur le cumul des pertes et Paroli gardés, douzaine retirée, 3 paliers fixes, stop −300 €. Progression &amp; Paroli (10/11) → paliers + attaque Paroli gardés, douzaine et carré retirés. Assaut à 3 étapes (06/11) → 3 étapes gardées, passage en chance simple. Session longue (15/11) → d'Alembert doux +5, Paroli 3 coups gardés, +5 € plafonné. Optimisée rapide (15/11) → paliers fixes, 10/15/30 € au lieu de 50/120/130 €. Version 13/11 → chance simple, La Partage, plafond « ce qui manque » ; plus de montée de 10 en 10.</p>
 </details></div>
-<div class="pied">La roulette n'a pas de mémoire : l'appli règle ta mise, pas ta chance. Avantage casino 1,35 % sur chances simples avec La Partage, 2,70 % sur tiers du cylindre, douzaine, carré et plein.<br><span class="mini">Jamais de martingale : après une perte, un seul pas d'Alembert au maximum (+5 € avec les réglages de la fiche, 10 € / 300 €). Données enregistrées sur ce téléphone uniquement.</span></div>
+<div class="pied"><b id="verAppli">Version v40 (31/12)</b><br>La roulette n'a pas de mémoire : l'appli règle ta mise, pas ta chance. Avantage casino 1,35 % sur chances simples avec La Partage, 2,70 % sur tiers du cylindre, douzaine, carré et plein.<br><span class="mini">Jamais de martingale : après une perte, un seul pas d'Alembert au maximum (+5 € avec les réglages de la fiche, 10 € / 300 €). Données enregistrées sur ce téléphone uniquement.</span></div>
 <div id="essaiEcran" role="dialog" aria-label="Essai historique" style="display:none;position:fixed;inset:0;z-index:9999;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#0a3326"></div>
 <script>
 const ROUGES = [1, 3, 5, 7, 9, 12, 14, 16, 18, 19, 21, 23, 25, 27, 30, 32, 34, 36];
@@ -6708,7 +6729,7 @@ function noteTRTxt() {
   var capObjStr = capObj ? 'Cap obj ON (retour base ' + fJ(4, k) + ' € dès qu\'il manque ≤ ' + fJ(4, k) + ' €)' : 'Cap obj OFF';
   try { if (o >= 1 && o <= 200 && c >= 50 && c <= 2000 && o < c) { var m = mcTR(c, o, cap, pal, capObj, 20000, undefined, op), f = function (x) { return (100 * x).toFixed(1).replace('.', ','); }, e = function (v) { var q = Math.round(v * k * 100) / 100; return (q < 0 ? '−' : '+') + Math.abs(q).toFixed(2).replace('.', ','); }, evp = m.mis ? (100 * m.E / m.mis).toFixed(2).replace('.', ',').replace('-', '−') : '−1,69';
     tx = ' Simulation (+' + fJ(o, k) + ' € / ' + fJ(c, k) + ' €, Paroli ' + cap + 'c · ' + nomPalTR(pal) + ' · ' + (capObj ? 'Cap obj ON' : 'Cap obj OFF') + ', 20 000 sessions) : réussite ' + f(m.P) + ' %, cave insuffisante ' + f(m.Pcave) + ' %, ' + (op.trSl ? 'stop-loss ' + f(m.Psl) + ' %, ' : '') + m.coups.toFixed(1).replace('.', ',') + ' coups en moyenne, résultat moyen ' + e(m.E) + ' € par session (' + evp + ' % par euro misé)' + (m.nperd ? ', perte moyenne quand ça échoue ' + e(m.Eperd) + ' €' : '') + ', pointe max ' + pointeStr + '.'; } } catch (er) { tx = ''; }
-  return nomTR + ' v39 (27/12) — Couleur ' + coul + ' · Paroli ' + cap + ' coups (' + seq + ') · ' + descPalTREur(pal, k, op.trGreedSeuil) + ' · ' + capObjStr + ' · Stop-loss ' + libSlTR(op.trSl, k) + ' · Cap table ' + libCapTabTR(op.trCapTab, k) + ' : base ' + fJ(4, k) + ' € (' + fJ(2, k) + ' € sur 1–18, ' + fJ(1, k) + ' € sur 1–12, ' + fJ(1, k) + ' € sur ' + coul + '). Couleur, palier et Cap objectif modifiables en direct pendant la session.' + tx + ' ' + rappelTR(coul);
+  return nomTR + ' v40 (31/12) — Couleur ' + coul + ' · Paroli ' + cap + ' coups (' + seq + ') · ' + descPalTREur(pal, k, op.trGreedSeuil) + ' · ' + capObjStr + ' · Stop-loss ' + libSlTR(op.trSl, k) + ' · Cap table ' + libCapTabTR(op.trCapTab, k) + ' : base ' + fJ(4, k) + ' € (' + fJ(2, k) + ' € sur 1–18, ' + fJ(1, k) + ' € sur 1–12, ' + fJ(1, k) + ' € sur ' + coul + '). Couleur, palier et Cap objectif modifiables en direct pendant la session.' + tx + ' ' + rappelTR(coul);
 }
 function remplirTR() { var k = jetonBrouillon() / 100; $('pObj').value = fJ(TR_OBJ, k); $('pCave').value = fJ(TR_CAVE, k); }
 function statsTRHtml(st, s) {
@@ -6760,7 +6781,7 @@ function regleTRHtml(k, o) {
   var coul = o ? trCoulDe(o.trCoul) : (typeof document !== 'undefined' && $('trCoul') ? trCoulBrouillon() : 'Rouge');
   o = optsTR(o);
   var f = function (v) { return eTR(v, k); };
-  return '<p id="regleTR"><b>' + nomTR + '</b> (17e entrée, v39 (27/12)). Base ' + f(4) + ' : ' + f(2) + ' sur Manque (1–18, La Partage), ' + f(1) + ' sur 1re Douzaine (1–12, pas de La Partage), ' + f(1) + ' sur ' + coul + ' (La Partage). Progression Paroli ×2 indépendante sur chaque mise gagnante (plafond 2, 3 ou 4 coups). Paliers de bankroll au choix, <b>modifiables en direct pendant la session</b> : Fixe (×1), Greed (×2 sous −' + f(o.trGreedSeuil) + '), Greed fort (×2 sous −' + f(o.trGreedSeuil) + ', ×4 sous −' + f(150) + '), Tampon (÷2 sous −' + f(100) + '). Seuil Greed réglable : −' + f(30) + ', −' + f(50) + ' ou −' + f(80) + '. Option <b>Cap objectif</b> (activée par défaut, modifiable en direct) : revient à la base ' + f(4) + ' dès qu\'il manque ≤ ' + f(4) + ' pour atteindre l\'objectif. Repli propre si le tapis est insuffisant. <b>Stop-loss</b> optionnel : ' + (o.trSl ? '−' + f(o.trSl) : 'OFF') + ' (choix OFF, −' + f(100) + ', −' + f(150) + ', −' + f(200) + '). <b>Cap table</b> : ' + (o.trCapTab ? f(o.trCapTab) : 'OFF') + ' (choix OFF, ' + f(16) + ', ' + f(32) + ', ' + f(64) + ' par coup). Arrêt STOP à l\'objectif (+' + f(10) + ' par défaut). ' + esc(rappelTR(coul)) + '</p>';
+  return '<p id="regleTR"><b>' + nomTR + '</b> (17e entrée, v40 (31/12)). Base ' + f(4) + ' : ' + f(2) + ' sur Manque (1–18, La Partage), ' + f(1) + ' sur 1re Douzaine (1–12, pas de La Partage), ' + f(1) + ' sur ' + coul + ' (La Partage). Progression Paroli ×2 indépendante sur chaque mise gagnante (plafond 2, 3 ou 4 coups). Paliers de bankroll au choix, <b>modifiables en direct pendant la session</b> : Fixe (×1), Greed (×2 sous −' + f(o.trGreedSeuil) + '), Greed fort (×2 sous −' + f(o.trGreedSeuil) + ', ×4 sous −' + f(150) + '), Tampon (÷2 sous −' + f(100) + '). Seuil Greed réglable : −' + f(30) + ', −' + f(50) + ' ou −' + f(80) + '. Option <b>Cap objectif</b> (activée par défaut, modifiable en direct) : revient à la base ' + f(4) + ' dès qu\'il manque ≤ ' + f(4) + ' pour atteindre l\'objectif. Repli propre si le tapis est insuffisant. <b>Stop-loss</b> optionnel : ' + (o.trSl ? '−' + f(o.trSl) : 'OFF') + ' (choix OFF, −' + f(100) + ', −' + f(150) + ', −' + f(200) + '). <b>Cap table</b> : ' + (o.trCapTab ? f(o.trCapTab) : 'OFF') + ' (choix OFF, ' + f(16) + ', ' + f(32) + ', ' + f(64) + ' par coup). Arrêt STOP à l\'objectif (+' + f(10) + ' par défaut). ' + esc(rappelTR(coul)) + '</p>';
 }
 function probaCoupTRHtml(s) {
   var p = probaCoupTR(s); if (!p) return '';
@@ -6840,7 +6861,7 @@ function rendreAvecTR(s) {
   $('regleA').innerHTML = regleAHtml(s);
   $('regleDval').innerHTML = '';
   $('regleXval').innerHTML = '';
-  $('regleCval').innerHTML = htmlTR('<p><b>' + nomTR + ' v39 (27/12) — appliquée à cette session.</b> Couleur ' + coul + ' · base 4 € · objectif +' + F(s.obj) + ' € · stop-loss ' + (op.trSl ? '−' + F(op.trSl) + ' €' : 'OFF') + ' · Cap table ' + (op.trCapTab ? F(op.trCapTab) + ' €' : 'OFF') + ' · ' + esc(descPalTREur(pal, 1, op.trGreedSeuil)) + ' · cave ' + F(s.cave) + ' €.</p>');
+  $('regleCval').innerHTML = htmlTR('<p><b>' + nomTR + ' v40 (31/12) — appliquée à cette session.</b> Couleur ' + coul + ' · base 4 € · objectif +' + F(s.obj) + ' € · stop-loss ' + (op.trSl ? '−' + F(op.trSl) + ' €' : 'OFF') + ' · Cap table ' + (op.trCapTab ? F(op.trCapTab) + ' €' : 'OFF') + ' · ' + esc(descPalTREur(pal, 1, op.trGreedSeuil)) + ' · cave ' + F(s.cave) + ' €.</p>');
   var hh = ''; for (var k = lignes.length - 1; k >= 0; k--) { var l = lignes[k], cl = l.res === 'gagné' ? 'g' : (l.res === 'zéro' ? 'zz' : 'p');
     hh += '<div class="l"><div class="t"><span>#' + l.n + ' · n° <b>' + l.num + '</b> · ' + F(l.mise) + ' € (1–18: ' + F(l.m) + ' € · 1–12: ' + F(l.d) + ' € · ' + (l.trCoul === 'Noir' ? 'N' : 'R') + ': ' + F(l.r) + ' €)</span><span class="' + cl + '">' + l.res + ' ' + E(l.gain) + '</span><span>' + E(l.bilan) + '</span></div><div class="r2">' + esc(l.etatAvant) + ' → ' + (typeof l.suivante === 'number' ? 'mise suivante ' + F(l.suivante) + ' €' : (l.suivante === 'OBJECTIF' ? 'STOP ✔' : l.suivante === 'STOP_LOSS' ? 'STOP (stop-loss −' + F(op.trSl) + ' €)' : 'fin (cave insuffisante)')) + '</div></div>'; }
   $('hist').innerHTML = hh || '<div class="mini">Les coups s\'afficheront ici.</div>';
@@ -7608,7 +7629,7 @@ function validerReglages(idAncre) {
   var b = lireBrouillon(); if (!b.ok) { majEtatReglages(); return false; }
   ancrer(idAncre || 'reglages');
   if (!b.jeu) METH = b.meth;   // méthode choisie (chances simples) : v2.1, v2.2, v3 complète ou B
-  pile = [b.jeu ? nouvelleM(b.jeu, b.obj, b.cave) : avecTDA(avecTR(avecCC(avecRO(avecXP(avecRPD(avecJT(avecCJ(nouvelle(b.chance, b.obj, b.cave, b.dep), b.cj), b.jt), rpBrouillon()), xpBrouillon()), roBrouillon()), pivotBrouillon(), cyBrouillon(), plBrouillon(), rcBrouillon()), trCapBrouillon(), trPalBrouillon(), trCapObjBrouillon(), optsTRBrouillon()), tdaCapBrouillon(), tdaCapObjBrouillon())];   // v36 : avecTR lignes = []; MSG_SEL = ''; sauver();   // v24 : avecRPD (Radar prudent)
+  pile = [b.jeu ? nouvelleM(b.jeu, b.obj, b.cave) : avecTDA(avecTR(avecCC(avecRO(avecXP(avecRPD(avecJT(avecCJ(nouvelle(b.chance, b.obj, b.cave, b.dep), b.cj), b.jt), rpBrouillon()), xpBrouillon()), roBrouillon()), pivotBrouillon(), cyBrouillon(), plBrouillon(), rcBrouillon()), trCapBrouillon(), trPalBrouillon(), trCapObjBrouillon(), optsTRBrouillon()), tdaCapBrouillon(), tdaCapObjBrouillon())]; lignes = []; TR_PAL_HIST = {}; TR_CAPOBJ_HIST = {}; TR_COUL_HIST = {}; TDA_CAPOBJ_HIST = {}; MSG_SEL = ''; sauver();   // v40 : bug A corrigé, une session démarrée par « Valider » repart sans les anciens coups (comme « Nouvelle session ») ; v36 : avecTR ; v24 : avecRPD (Radar prudent)
   TR_COUL_HIST = {}; TOUCHE = { obj: false, cave: false, sel: false }; rendre(); majVerrou(); return true;
 }
 function initReglages() {
@@ -7751,6 +7772,189 @@ function essaiInitSeries() {   // v33 : menu des séries, affiché seulement s'i
   sel.onchange = function () { ESSAI_SERIE = Number(sel.value) || 0; var s = essaiSerie(), b = $('essaiBtn'); b.textContent = 'Essai historique : rejouer les ' + s.nums.length + ' coups du ' + s.date; var m = b.nextElementSibling; if (m) m.textContent = m.textContent.replace(/les \d+ numéros réels de la session du \d\d\/\d\d/, 'les ' + s.nums.length + ' numéros réels de la session du ' + s.date); };
 }
 initEssai();
+
+// ===== v40 (31/12) : AJOUTS — journal des vraies sessions, outil d'essai « 5 numéros pleins », écran Trio Paroli compact sur mobile =====
+// Aucun moteur de méthode n'est modifié : on enveloppe seulement la saisie, l'annulation et les départs de nouvelle session.
+var CLE_JOURNAL = 'roulette_journal_sessions', CLE_CHRONO = 'roulette_session_chrono';
+function jLire() { try { var a = JSON.parse(localStorage.getItem(CLE_JOURNAL) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
+function jEcrire(a) { try { localStorage.setItem(CLE_JOURNAL, JSON.stringify(a)); return true; } catch (e) { return false; } }
+function chronoLire() { try { var o = JSON.parse(localStorage.getItem(CLE_CHRONO) || 'null'); return o && typeof o === 'object' ? o : null; } catch (e) { return null; } }
+function chronoEcrire(o) { try { if (o) localStorage.setItem(CLE_CHRONO, JSON.stringify(o)); else localStorage.removeItem(CLE_CHRONO); } catch (e) {} }
+function parisTxt(t) { try { var p = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date(t)), o = {}; p.forEach(function (x) { o[x.type] = x.value; }); return o.day + '/' + o.month + '/' + o.year + ' ' + (o.hour === '24' ? '00' : o.hour) + ':' + o.minute; } catch (e) { var d = new Date(t); return d.toLocaleString('fr-FR'); } }
+function dureeTxt(ms) { if (!(ms > 0)) return '0 min'; var m = Math.round(ms / 60000); if (ms < 60000) return Math.round(ms / 1000) + ' s'; if (m < 60) return m + ' min'; return Math.floor(m / 60) + ' h ' + String(m % 60).padStart(2, '0'); }
+function jetonTxt(c) { var v = c / 100; return (Number.isInteger(v) ? String(v) : v.toFixed(2).replace('.', ',')) + ' €'; }
+function eurJ40(v) { var a = Math.abs(Math.round(v * 100) / 100), s = a.toFixed(2).replace('.', ',').replace(/,00$/, ''); return (v < 0 ? '−' : v > 0 ? '+' : '') + s + ' €'; }
+function nomSession(s) { if (estM(s)) return cibleNom(s.jeu) + (s.jeu.v === 'R' ? ' · Ultimate Roulette' : s.jeu.v === 'U' ? ' · Ultimate+' : ''); var n = nomMeth(s.v); if (s.v === 'TR') n += ' (' + trCoulDe(s.trCoul) + ', Paroli ' + trCapDe(s.trCap) + ')'; if (s.v === 'C' && s.rc_on) n += ' · ' + nomRC; return n; }
+function jetonSession(s) { return estM(s) ? (s.jeu.jeton || 100) : jetS(); }
+function finLib(f) { return f === 'OBJECTIF' ? 'objectif' : 'stop'; }
+function simMoyenne(s) {   // bilan moyen simulé de la méthode, si l'appli le calcule déjà (en €)
+  try {
+    var k = estM(s) ? 1 : jetS() / 100;
+    if (!estM(s) && s.v === 'TR') { var st = mcTR(s.cave, s.obj, trCapDe(s.trCap), trPalDe(s.trPal), trCapObjDe(s.trCapObj), 20000, undefined, optsTR(s)); return typeof st.E === 'number' ? Math.round(st.E * k * 100) / 100 : null; }
+  } catch (e) {}
+  return null;
+}
+function journalResume() {
+  var s = etat(), k = estM(s) ? 1 : jetS() / 100, mise = 0, max = 0;
+  lignes.forEach(function (l) { var m = Number(l.mise) || 0; mise += m; if (m > max) max = m; });
+  var c = chronoLire() || {}, debut = c.debut || Date.now(), dernier = c.dernier || debut;
+  return { id: c.id || String(debut), debut: debut, debutTxt: parisTxt(debut), dureeMs: Math.max(0, dernier - debut), methode: nomSession(s), jeton: jetonSession(s), coups: lignes.length,
+    totalMise: Math.round(mise * k * 100) / 100, miseMax: Math.round(max * k * 100) / 100, bilan: Math.round((Number(s.bilan) || 0) * k * 100) / 100, sim: simMoyenne(s) };
+}
+function journalEnregistrer(fin) {
+  if (!lignes.length) return false;
+  var c = chronoLire(); if (!c) { c = { debut: Date.now(), dernier: Date.now(), id: String(Date.now()) }; chronoEcrire(c); }
+  if (c.enregistre) return false;
+  var e = journalResume(); e.fin = fin; e.finCode = etat().fin || '';
+  var a = jLire(); a.push(e); if (!jEcrire(a)) return false;
+  c.enregistre = e.id; chronoEcrire(c); journalRendre(); return true;
+}
+function journalRetirerSiAnnule() {   // annulation du coup qui avait terminé la session : la ligne est retirée
+  var c = chronoLire(); if (!c || !c.enregistre) return;
+  if (etat().fin) return;
+  var a = jLire().filter(function (e) { return e.id !== c.enregistre; }); jEcrire(a); delete c.enregistre; chronoEcrire(c); journalRendre();
+}
+function journalAvantNouvelle() {   // nouvelle session : session non terminée avec au moins 1 coup = abandonnée ; terminée mais pas encore notée = notée
+  if (lignes.length) { var s = etat(); journalEnregistrer(s.fin ? finLib(s.fin) : 'abandonnée'); }
+  chronoEcrire(null);
+}
+function journalApresCoup() {
+  var c = chronoLire(); if (!c) c = { debut: Date.now(), id: String(Date.now()) + '-' + Math.floor(Math.random() * 1e6) };
+  c.dernier = Date.now(); chronoEcrire(c);
+  var s = etat(); if (s.fin && lignes.length) journalEnregistrer(finLib(s.fin));
+}
+(function () {
+  var _saisir = saisir; saisir = function (x) { var av = lignes.length; _saisir(x); if (lignes.length > av) journalApresCoup(); };
+  var _annuler = annuler; annuler = function () { var av = lignes.length; _annuler(); if (lignes.length < av) { var c = chronoLire(); if (c) { if (c.temps && c.temps.length) { c.temps.pop(); c.dernier = c.temps.length ? c.temps[c.temps.length - 1] : c.debut; } chronoEcrire(c); } journalRetirerSiAnnule(); } };
+  var _apres = journalApresCoup; journalApresCoup = function () { var c = chronoLire(); _apres(); c = chronoLire(); if (c) { c.temps = c.temps || []; c.temps.push(c.dernier); chronoEcrire(c); } };
+  var _ns = nouvelleSession; nouvelleSession = function () { journalAvantNouvelle(); return _ns(); };
+  var _eh = effacerHistorique; effacerHistorique = function () { var av = lignes.length, r = _eh(); if (r && av) { /* déjà notée par nouvelleSession */ } return r; };
+  var _vr = validerReglages; validerReglages = function (id) { if (enCours()) return false; var b = lireBrouillon(); var fini = lignes.length > 0; if (b && b.ok && fini) journalAvantNouvelle(); return _vr(id); };
+})();
+function journalCSV() {
+  var a = jLire().slice().sort(function (x, y) { return y.debut - x.debut; });
+  var n = function (v) { return String(Math.round(v * 100) / 100).replace('.', ','); };
+  var q = function (t) { t = String(t); return /[;"\n]/.test(t) ? '"' + t.replace(/"/g, '""') + '"' : t; };
+  var L = ['Début (Paris);Durée;Méthode;Jeton (€);Coups;Total misé (€);Mise max (€);Bilan final (€);Fin'];
+  a.forEach(function (e) { L.push([e.debutTxt, dureeTxt(e.dureeMs), q(e.methode), n(e.jeton / 100), e.coups, n(e.totalMise), n(e.miseMax), n(e.bilan), e.fin].join(';')); });
+  return '\ufeff' + L.join('\r\n') + '\r\n';
+}
+function journalNomFichier() { var p = new Intl.DateTimeFormat('fr-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); return 'journal-roulette-' + p + '.csv'; }
+function journalExporter() { var blob = new Blob([journalCSV()], { type: 'text/csv;charset=utf-8' }), u = URL.createObjectURL(blob), a = document.createElement('a'); a.href = u; a.download = journalNomFichier(); document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(u); a.remove(); }, 1000); }
+function journalEffacer() { if (!jLire().length) return; if (!confirm('Effacer tout le journal des sessions ? C\'est définitif.')) return; jEcrire([]); journalRendre(); }
+function journalRendre() {
+  var el = $('journalCorps'); if (!el) return;
+  var a = jLire().slice().sort(function (x, y) { return y.debut - x.debut; });
+  if (!a.length) { el.innerHTML = '<div class="mini">Aucune session enregistrée. Une session jouée en direct est notée à sa fin (objectif, stop) ou quand tu en démarres une nouvelle après au moins 1 coup.</div>'; return; }
+  var tot = 0, sims = [], ns = 0; a.forEach(function (e) { tot += e.bilan; if (typeof e.sim === 'number') { sims.push(e.sim); } });
+  tot = Math.round(tot * 100) / 100;
+  var moy = Math.round(tot / a.length * 100) / 100;
+  var cmp = sims.length ? 'bilan moyen simulé (Trio Paroli, ' + sims.length + ' session' + (sims.length > 1 ? 's' : '') + ') : ' + eurJ40(sims.reduce(function (x, y) { return x + y; }, 0) / sims.length) + ' par session' : 'bilan moyen simulé : non disponible pour ces méthodes';
+  var h = '<div class="tuiles" id="journalTotal"><div><b>' + a.length + '</b><span>Sessions</span></div><div><b>' + eurJ40(tot) + '</b><span>Bilan cumulé</span></div><div><b>' + eurJ40(moy) + '</b><span>Bilan moyen réel</span></div></div><div class="mini" id="journalCmp" style="margin-top:6px">Comparaison : ' + cmp + '.</div>';
+  h += '<div style="overflow-x:auto"><table class="tab" id="journalTab"><tr><th>Début (Paris)</th><th>Durée</th><th>Méthode</th><th>Jeton</th><th>Coups</th><th>Total misé</th><th>Mise max</th><th>Bilan</th><th>Fin</th></tr>';
+  a.forEach(function (e) { h += '<tr><td>' + esc(e.debutTxt) + '</td><td>' + dureeTxt(e.dureeMs) + '</td><td>' + esc(e.methode) + '</td><td>' + jetonTxt(e.jeton) + '</td><td>' + e.coups + '</td><td>' + eurJ40(e.totalMise).replace('+', '') + '</td><td>' + eurJ40(e.miseMax).replace('+', '') + '</td><td>' + eurJ40(e.bilan) + '</td><td>' + esc(e.fin) + '</td></tr>'; });
+  el.innerHTML = h + '</table></div>';
+}
+// ---- Outil d'essai « 5 numéros pleins » (séparé des méthodes) ----
+var P5_JETONS = [10, 20, 50, 100, 200, 500, 1000];
+function p5Calc(n, jetonC) {   // unités : 1 u = 1 jeton ; base 5 u (1 u par numéro). Renvoie les montants en € (jeton)
+  var k = jetonC / 100, p = 5 / 37, q = 1 - p, mise = 5, poche = 0, etapes = [], ev = 0, prob = 1, tm = 0;
+  for (var i = 0; i < n; i++) {
+    tm += prob * mise;
+    ev += prob * q * (poche - 5);
+    var brut = mise / 5 * 36, suiv = 0, reste = brut;
+    if (i < n - 1) { suiv = Math.floor(brut / 5) * 5; reste = brut - suiv; }
+    etapes.push({ coup: i + 1, mise: mise, brut: brut, rejoue: suiv, cote: reste });
+    poche += reste; mise = suiv; prob *= p;
+  }
+  ev += prob * (poche - 5);
+  return { n: n, etapes: etapes, net: poche - 5, P: Math.pow(p, n), ev: ev, miseEsp: tm, k: k };
+}
+function p5Nums() { var a = []; for (var i = 0; i < 5; i++) a.push(Number($('p5n' + i).value)); return a; }
+function p5Valide(a) { var vu = {}; for (var i = 0; i < 5; i++) { if (!(a[i] >= 0 && a[i] <= 36 && Math.floor(a[i] === 0 ? 0 : a[i]) === a[i])) return 'Choisis 5 numéros entiers de 0 à 36.'; if (vu[a[i]]) return 'Les 5 numéros doivent être distincts.'; vu[a[i]] = 1; } return ''; }
+function p5Fmt(v, k) { var x = Math.round(v * k * 100) / 100; return (Number.isInteger(x) ? String(x) : x.toFixed(2).replace('.', ',')) + ' €'; }
+function p5FmtS(v, k) { var x = Math.round(v * k * 10000) / 10000; var s = x.toFixed(4).replace(/0+$/, '').replace(/\.$/, ''); if (s.indexOf('.') >= 0 && s.split('.')[1].length < 2) s = x.toFixed(2); return (x < 0 ? '−' : x > 0 ? '+' : '') + s.replace('-', '').replace('.', ',') + ' €'; }
+function p5Pct(x, d) { return (100 * x).toFixed(d).replace('.', ',') + ' %'; }
+function p5Rejeu(nums, n) {   // séries successives : on joue jusqu'à n gains d'affilée ou une perte
+  var a = p5Nums(), i = 0, series = 0, reussies = 0, bilan = 0, detail = [];
+  while (i < nums.length) {
+    var mise = 5, poche = 0, g = 0, fini = false;
+    while (g < n && i < nums.length) {
+      var hit = a.indexOf(nums[i]) >= 0; i++;
+      if (!hit) { bilan += poche - 5; fini = true; break; }
+      var brut = mise / 5 * 36;
+      if (g < n - 1) { var suiv = Math.floor(brut / 5) * 5; poche += brut - suiv; mise = suiv; } else poche += brut;
+      g++;
+    }
+    if (!fini && g === n) { bilan += poche - 5; reussies++; fini = true; }
+    if (fini) series++; else { /* série inachevée en fin de liste : non comptée */ }
+  }
+  return { series: series, reussies: reussies, bilan: bilan };
+}
+function p5MC(n, N) {
+  var ok = 0, tot = 0;
+  for (var s = 0; s < N; s++) { var mise = 5, poche = 0, g = 0, perdu = false; while (g < n) { if (Math.random() < 5 / 37) { var brut = mise / 5 * 36; if (g < n - 1) { var suiv = Math.floor(brut / 5) * 5; poche += brut - suiv; mise = suiv; } else poche += brut; g++; } else { perdu = true; break; } } if (!perdu) { ok++; tot += poche - 5; } else tot += poche - 5; }
+  return { N: N, ok: ok, moy: tot / N };
+}
+function p5Rendre() {
+  var err = p5Valide(p5Nums()), e = $('p5Err'); if (e) e.textContent = err;
+  var n = Number($('p5Paroli').value) || 1, jt = Number($('p5Jeton').value) || 100, r = p5Calc(n, jt), k = jt / 100;
+  var h = '<div id="p5Res">';
+  h += '<div><b>Probabilité de gagner 1 coup</b> : 5/37 = ' + p5Pct(5 / 37, 2) + '</div>';
+  h += '<div id="p5Proba"><b>Probabilité de réussir le Paroli ' + n + ' coup' + (n > 1 ? 's' : '') + '</b> : ' + p5Pct(r.P, n === 1 ? 2 : n === 2 ? 2 : 2) + ' (' + (r.P * 100).toFixed(2).replace('.', ',') + ' %)</div>';
+  h += '<table class="tab" id="p5Tab"><tr><th>Coup</th><th>Mise totale</th><th>Retour si gagné</th><th>Rejoué ensuite</th><th>Mis de côté</th></tr>';
+  r.etapes.forEach(function (t) { h += '<tr><td>' + t.coup + '</td><td>' + p5Fmt(t.mise, k) + ' (' + t.mise / 5 + ' × ' + jetonTxt(jt) + ' par numéro)</td><td>' + p5Fmt(t.brut, k) + '</td><td>' + (t.coup < n ? p5Fmt(t.rejoue, k) : '—') + '</td><td>' + p5Fmt(t.cote, k) + '</td></tr>'; });
+  h += '</table>';
+  h += '<div id="p5Net"><b>Gain net si la série réussit</b> : ' + p5FmtS(r.net, k) + ' (pour ' + p5Fmt(5, k) + ' engagés au départ)</div>';
+  h += '<div><b>Perte si échec</b> : de −' + p5Fmt(5, k) + ' (échec au 1er coup) à ' + p5FmtS(r.etapes.length > 1 ? r.etapes.slice(0, -1).reduce(function (s, t) { return s + t.cote; }, 0) - 5 : -5, k) + ' (échec au dernier coup, restes gardés)</div>';
+  h += '<div id="p5EV"><b>Espérance (EV) par série</b> : ' + p5FmtS(r.ev, k) + ', soit −2,70 % de la mise totale moyenne (' + p5Fmt(r.miseEsp, k) + ')</div>';
+  var hr = '';
+  ESSAI_SERIES.forEach(function (S) { var x = p5Rejeu(S.nums, n); hr += '<div>Session du ' + S.date + ' (' + S.nums.length + ' numéros) : ' + x.series + ' séries jouées, ' + x.reussies + ' réussie' + (x.reussies > 1 ? 's' : '') + ', bilan ' + p5FmtS(x.bilan, k) + '</div>'; });
+  h += '<div id="p5Hist" style="margin-top:6px"><b>Rejeu sur les sessions réelles</b> (séries successives, numéros choisis ci-dessus)' + hr + '</div>';
+  h += '</div>';
+  $('p5Sortie').innerHTML = h;
+}
+function p5Init() {
+  var carte = document.createElement('div'); carte.className = 'carte'; carte.id = 'p5Carte';
+  var def = [4, 15, 19, 21, 32], opts = '';
+  for (var v = 0; v <= 36; v++) opts += '<option value="' + v + '">' + v + '</option>';
+  var h = '<h2>Essai : 5 numéros pleins (Paroli)</h2><div class="mini">Outil d\'essai séparé : il ne change aucune méthode et ne joue rien. 1 jeton par numéro, soit 5 jetons au départ. Après un gain, on rejoue tout le retour, arrondi au multiple de 5 jetons inférieur ; le reste est mis de côté.</div>';
+  h += '<div id="p5Avert" style="margin:8px 0;padding:8px;border:2px solid #ffd479;border-radius:8px;font-weight:700">Avantage casino 2,70 % sur les pleins, sans La Partage : c\'est plus défavorable que Rouge/Noir avec La Partage (1,35 %). Gains rares. Aucune méthode ne bat l\'avantage du casino.</div>';
+  h += '<div style="display:flex;gap:6px;flex-wrap:wrap">';
+  for (var i = 0; i < 5; i++) h += '<label class="lab" style="flex:1;min-width:56px">N° ' + (i + 1) + '<select id="p5n' + i + '" autocomplete="off">' + opts + '</select></label>';
+  h += '</div><div id="p5Err" class="mini" style="color:#ffb3b3"></div>';
+  h += '<label class="lab">Jeton<select id="p5Jeton" autocomplete="off">' + P5_JETONS.map(function (j) { return '<option value="' + j + '"' + (j === 100 ? ' selected' : '') + '>' + jetonTxt(j) + (j === 10 ? ' (pleins)' : '') + '</option>'; }).join('') + '</select></label>';
+  h += '<label class="lab">Paroli<select id="p5Paroli" autocomplete="off"><option value="1">1 coup</option><option value="2" selected>2 coups</option><option value="3">3 coups</option></select></label>';
+  h += '<div id="p5Sortie" style="margin-top:8px;font-size:14px;line-height:1.5"></div><button type="button" id="p5McBtn" style="margin-top:6px">Monte Carlo : 100 000 séries</button><div id="p5Mc" class="mini"></div>';
+  carte.innerHTML = h;
+  var ref = $('essaiCarte'); ref.parentNode.insertBefore(carte, ref.nextSibling);
+  def.forEach(function (v, i) { $('p5n' + i).value = String(v); });
+  for (var j = 0; j < 5; j++) $('p5n' + j).onchange = p5Rendre;
+  $('p5Jeton').onchange = p5Rendre; $('p5Paroli').onchange = p5Rendre;
+  $('p5McBtn').onclick = function () { var n = Number($('p5Paroli').value) || 1, k = (Number($('p5Jeton').value) || 100) / 100, m = p5MC(n, 100000); $('p5Mc').textContent = 'Monte Carlo ' + m.N + ' séries : ' + m.ok + ' réussies (' + p5Pct(m.ok / m.N, 2) + '), bilan moyen ' + p5FmtS(m.moy, k) + ' par série.'; };
+  p5Rendre();
+}
+function journalInit() {
+  var carte = document.createElement('div'); carte.className = 'carte'; carte.id = 'journalCarte';
+  carte.innerHTML = '<h2>Journal des sessions</h2><div class="mini">Sessions jouées en direct sur cet appareil (pas les essais ni les simulations). Gardé même après rechargement ou mise à jour.</div><div id="journalCorps" style="margin-top:6px"></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button type="button" id="journalExport">Exporter CSV</button><button type="button" id="journalEffacer">Effacer le journal</button></div>';
+  var pied = document.querySelector('.pied'); pied.parentNode.insertBefore(carte, pied);
+  $('journalExport').onclick = journalExporter; $('journalEffacer').onclick = journalEffacer;
+  journalRendre();
+}
+// Écran Trio Paroli : classe sur le body pour limiter le style compact à cette méthode
+(function () {
+  var _r = rendre; rendre = function () { var x = _r.apply(this, arguments); try { var s = pile[pile.length - 1]; document.body.classList.toggle('meth-tr', !estM(s) && methDe(s.v) === 'TR'); } catch (e) {} return x; };
+})();
+function compactTR() {
+  var el = $('trProbaCoup'); if (!el || el.parentNode.classList.contains('tr-proba-det')) return;
+  var d = document.createElement('details'); d.className = 'tr-proba-det'; d.open = true;
+  var sm = document.createElement('summary'); sm.textContent = 'Probabilités & EV du coup';
+  el.parentNode.insertBefore(d, el); d.appendChild(sm); d.appendChild(el);
+}
+(function () { var _r = rendre; rendre = function () { var x = _r.apply(this, arguments); try { compactTR(); } catch (e) {} return x; }; })();
+(function () { var a = $('regleV'); if (a) a.innerHTML = regleVHtml(); })();   // v40 : rappel réécrit après la définition de RAPPEL_TP, RAPPEL_TR et RAPPEL_TDA
+journalInit(); p5Init();
+try { rendre(); } catch (e) {}
 </script>
 <script>
 /* PWA : enregistrement du service worker (hors ligne). N'intervient pas dans les calculs. */
