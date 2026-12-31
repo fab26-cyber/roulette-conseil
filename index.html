@@ -120,6 +120,82 @@ html{overflow-anchor:none}
  body.meth-tr td,body.meth-tr th{overflow-wrap:anywhere;word-break:break-word}
  body.meth-tr .carte{overflow-x:auto}
 }
+
+/* ===== v41 (31/12) : écran de jeu simplifié, style sobre, tableaux lisibles à 390 px — présentation seulement ===== */
+.v41-bar{display:none}
+.v41-sym{display:none}
+/* --- Pendant le jeu et en fin de session : seulement l'essentiel --- */
+body.v41-jeu > h1, body.v41-fin > h1{display:none}
+body.v41-jeu .v41-fold, body.v41-fin .v41-fold{display:none}
+body.v41-jeu.v41-det .v41-fold, body.v41-fin.v41-det .v41-fold{display:block}
+body.v41-jeu .v41-bar, body.v41-fin .v41-bar{display:block;margin:4px 0 10px}
+.v41-detbtn{display:block;width:100%;min-height:46px;border:1px solid rgba(255,255,255,.35);border-radius:10px;background:transparent;color:#f3f3f3;font-size:16px;font-weight:600}
+.v41-casino{margin-top:8px;text-align:center;font-size:13px;opacity:.85}
+.v41-fold{margin-bottom:10px}
+.v41-fold > summary{background:#11523d;border-radius:10px;padding:10px 12px;font-weight:600;font-size:14px;color:#f3f3f3;list-style-position:inside}
+.v41-fold[open] > summary{border-radius:10px 10px 0 0;margin-bottom:6px}
+.v41-fold > .carte{margin-bottom:8px}
+/* conseil : masquer libellé long, notes, détails ; garder mise, placement, alertes, boutons en direct */
+body.v41-jeu #conseil > .lab, body.v41-jeu #conseil > .note, body.v41-jeu #conseil > .tr-meta,
+body.v41-jeu #conseil > #trLimites, body.v41-jeu #conseil > .tr-proba-det,
+body.v41-fin #conseil > .note{display:none}
+body.v41-jeu #conseil > .etat.v41-sec{display:none}
+body.v41-jeu #conseil{padding:10px 12px}
+body.v41-jeu #conseil .mise, body.v41-fin #conseil .mise{font-size:38px;line-height:1.15}
+body.v41-jeu.meth-tr #conseil .mise{font-size:30px}
+body.v41-jeu #conseil .etat{font-size:15px}
+body.v41-jeu #conseil .alerte{font-size:14px}
+body.v41-jeu #conseil ul.regles{font-size:15px}
+/* boutons en direct Trio Paroli / Trio d'Alembert : rangée compacte */
+body.v41-jeu #conseil .tr-pal-live{margin-top:8px;padding:4px;gap:4px}
+body.v41-jeu #conseil .tr-pal-live .tr-pal-btn{padding:5px 8px;font-size:13px;min-height:34px}
+body.v41-jeu #conseil .tr-pal-live .tr-pal-lbl{font-size:12px}
+/* bilan + palier */
+body.v41-jeu .v41-bilan > h2, body.v41-fin .v41-bilan > h2, body.v41-jeu #jauge, body.v41-fin #jauge{display:none}
+body.v41-jeu .v41-bilan, body.v41-fin .v41-bilan{padding:8px 10px}
+body.v41-jeu #tuiles, body.v41-fin #tuiles{display:flex;align-items:baseline;justify-content:center;gap:14px;flex-wrap:wrap}
+body.v41-jeu #tuiles > div, body.v41-fin #tuiles > div{display:none;background:transparent;padding:0}
+body.v41-jeu #tuiles > div:first-child, body.v41-fin #tuiles > div:first-child{display:flex;flex-direction:row-reverse;align-items:baseline;gap:8px}
+body.v41-jeu #tuiles > div.v41-pal, body.v41-fin #tuiles > div.v41-pal{display:flex;flex-direction:row;align-items:baseline;gap:6px}
+body.v41-jeu #tuiles > div:first-child b, body.v41-fin #tuiles > div:first-child b{font-size:34px;font-weight:800}
+body.v41-jeu #tuiles > div:first-child span, body.v41-fin #tuiles > div:first-child span{font-size:14px}
+body.v41-jeu #tuiles > div.v41-pal b, body.v41-fin #tuiles > div.v41-pal b{font-size:17px}
+body.v41-jeu #tuiles > div.v41-pal span, body.v41-fin #tuiles > div.v41-pal span{font-size:13px}
+/* saisie du numéro : 6 colonnes pendant le jeu */
+body.v41-jeu .v41-tapis, body.v41-fin .v41-tapis{padding:8px}
+body.v41-jeu .tapis, body.v41-fin .tapis{grid-template-columns:repeat(6,1fr);gap:4px}
+body.v41-jeu .tapis button, body.v41-fin .tapis button{height:44px;font-size:18px}
+body.v41-jeu .tapis .z, body.v41-fin .tapis .z{height:38px}
+body.v41-jeu .v41-tapis > div:first-child, body.v41-fin .v41-tapis > div:first-child{margin-bottom:4px!important}
+/* boutons d'action : secondaires, sauf « Nouvelle session » en fin de session */
+body.v41-jeu .actions, body.v41-fin .actions{margin:6px 0 8px}
+body.v41-jeu .actions .eff, body.v41-fin .actions .eff{display:none}
+body.v41-jeu .actions .annul, body.v41-jeu .actions .nouv, body.v41-fin .actions .annul{background:transparent;color:#f3f3f3;border:1px solid rgba(255,255,255,.35);height:46px;font-size:16px;font-weight:600}
+body.v41-fin .actions .nouv{background:#ffcc00;color:#1a1a1a;border:0;font-weight:700}
+body.v41-det .actions .eff{display:block}
+/* --- Écran des réglages (avant la session) : bouton principal = Valider --- */
+body.v41-regl .actions .nouv{background:transparent;color:#f3f3f3;border:1px solid rgba(255,255,255,.35);font-weight:600}
+body.v41-regl #valider{font-weight:800}
+/* --- Tableaux à 390 px : lignes empilées libellé / valeur, pas de colonne étroite --- */
+@media (max-width:600px){
+ table.v41-t{display:block;width:100%;max-width:100%;border-collapse:collapse}
+ table.v41-t > tbody, table.v41-t > thead, table.v41-t > tfoot{display:block;width:100%}
+ table.v41-t tr{display:block;width:100%;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+ table.v41-t td, table.v41-t th{display:block;width:auto!important;max-width:100%;min-width:0;text-align:left!important;white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important;border-bottom:0!important;padding:1px 2px!important;box-sizing:border-box}
+ table.v41-t tr.v41-th{display:none}
+ table.v41-t td.v41-lab, table.v41-t th.v41-lab{font-weight:700;opacity:.9}
+ table.v41-t td[data-v41lab]::before{content:attr(data-v41lab) " : ";font-weight:700;opacity:.85}
+ table.v41-t td[data-v41lab]:empty{display:none}
+ body.meth-tr table.v41-t td, body.meth-tr table.v41-t th{word-break:normal!important;overflow-wrap:break-word!important}
+ .carte, .proba, #proba, #fiche{overflow-x:visible}
+ #journalTab{min-width:0}
+}
+
+/* réglages : gardés sur l'écran d'avant-session, rangés dans Détails pendant le jeu et en fin de session */
+body.v41-jeu #reglages, body.v41-fin #reglages{display:none}
+body.v41-jeu.v41-det #reglages, body.v41-fin.v41-det #reglages{display:block}
+details.v41-notes>summary{cursor:pointer;font-weight:600;font-size:14px;margin:4px 0}
+body.v41-fin #conseil > .etat.v41-sec{display:none}
 </style>
 </head>
 <body>
@@ -226,7 +302,7 @@ html{overflow-anchor:none}
 </table>
 <p class="mini"><b>D'où vient la méthode (v2 p.1, gardé / changé)</b> : Paroli adapté dynamique (07/11) → mise sur le cumul des pertes et Paroli gardés, douzaine retirée, 3 paliers fixes, stop −300 €. Progression &amp; Paroli (10/11) → paliers + attaque Paroli gardés, douzaine et carré retirés. Assaut à 3 étapes (06/11) → 3 étapes gardées, passage en chance simple. Session longue (15/11) → d'Alembert doux +5, Paroli 3 coups gardés, +5 € plafonné. Optimisée rapide (15/11) → paliers fixes, 10/15/30 € au lieu de 50/120/130 €. Version 13/11 → chance simple, La Partage, plafond « ce qui manque » ; plus de montée de 10 en 10.</p>
 </details></div>
-<div class="pied"><b id="verAppli">Version v40 (31/12)</b><br>La roulette n'a pas de mémoire : l'appli règle ta mise, pas ta chance. Avantage casino 1,35 % sur chances simples avec La Partage, 2,70 % sur tiers du cylindre, douzaine, carré et plein.<br><span class="mini">Jamais de martingale : après une perte, un seul pas d'Alembert au maximum (+5 € avec les réglages de la fiche, 10 € / 300 €). Données enregistrées sur ce téléphone uniquement.</span></div>
+<div class="pied"><b id="verAppli">Version v41 (31/12)</b><br>La roulette n'a pas de mémoire : l'appli règle ta mise, pas ta chance. Avantage casino 1,35 % sur chances simples avec La Partage, 2,70 % sur tiers du cylindre, douzaine, carré et plein.<br><span class="mini">Jamais de martingale : après une perte, un seul pas d'Alembert au maximum (+5 € avec les réglages de la fiche, 10 € / 300 €). Données enregistrées sur ce téléphone uniquement.</span></div>
 <div id="essaiEcran" role="dialog" aria-label="Essai historique" style="display:none;position:fixed;inset:0;z-index:9999;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#0a3326"></div>
 <script>
 const ROUGES = [1, 3, 5, 7, 9, 12, 14, 16, 18, 19, 21, 23, 25, 27, 30, 32, 34, 36];
@@ -7963,6 +8039,135 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   navigator.serviceWorker.addEventListener('controllerchange', function () { if (avaitSW && !recharge) { recharge = true; location.reload(); } });   /* nouvelle version : rechargée une fois */
   window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
 }
+</script>
+<script>
+// ===== v41 (31/12) : écran de jeu simplifié + tableaux lisibles. Présentation seulement : aucun calcul, aucune règle, aucun chiffre modifié. =====
+(function () {
+  var CLE_DET = 'roulette_v41_details';
+  var SYM = /[\u2190-\u21FF\u231A-\u231B\u23E9-\u23FA\u25A0\u25A1\u25C9\u25CB\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D]|[\uD800-\uDBFF][\uDC00-\uDFFF]/g;
+  function detOuvert() { try { return localStorage.getItem(CLE_DET) === '1'; } catch (e) { return false; } }
+  function detEcrire(v) { try { localStorage.setItem(CLE_DET, v ? '1' : '0'); } catch (e) {} }
+  function titreDe(el) {
+    var h = el.querySelector('h2'); if (h && h.textContent.trim()) return h.textContent.trim();
+    var f = el.firstElementChild; if (f && f.tagName === 'DETAILS') { var s0 = f.querySelector('summary'); if (s0 && s0.textContent.trim()) return s0.textContent.trim(); }
+    var s = el.querySelector('summary'); if (s && s.textContent.trim()) return s.textContent.trim();
+    return 'Détails';
+  }
+  function plier(el, titre) {
+    if (!el || (el.parentNode && el.parentNode.classList && el.parentNode.classList.contains('v41-fold'))) return;
+    var d = document.createElement('details'); d.className = 'v41-fold';
+    var sm = document.createElement('summary'); sm.textContent = titre || titreDe(el);
+    el.parentNode.insertBefore(d, el); d.appendChild(sm); d.appendChild(el);
+  }
+  function init() {
+    var bilan = $('tuiles') && $('tuiles').parentNode; if (bilan) bilan.classList.add('v41-bilan');
+    var tapis = $('tapis') && $('tapis').parentNode; if (tapis) tapis.classList.add('v41-tapis');
+    // blocs longs repliés (fermés par défaut), toujours présents dans le DOM
+    plier($('bot'), 'Conseil du bot');
+    plier($('explic'), 'Explication du coup');
+    plier($('proba'), 'Probabilités, calculs et simulation');
+    plier($('nsess'), 'Sur plusieurs sessions');
+    var stats = $('stats') && $('stats').parentNode; plier(stats, 'Statistiques de la session');
+    $('reglages').classList.add('v41-reglages');   // visible sur l'écran des réglages, rangé dans Détails pendant le jeu
+    plier($('essaiCarte'), 'Essai historique');
+    plier($('p5Carte'), 'Essai : 5 numéros pleins (Paroli)');
+    plier($('fiche'), 'Fiche conseil');
+    var hist = document.querySelector('.carte.hist'); plier(hist, 'Historique des coups');
+    var regles = $('regle22') && $('regle22').closest('.carte'); plier(regles);
+    plier($('journalCarte'), 'Journal des sessions');
+    var pied = document.querySelector('.pied'); plier(pied, 'Version et avertissement');
+    // réglages : notes longues repliées
+    var notes = ['noteMeth', 'noteA', 'noteD', 'noteX', 'noteC', 'noteV', 'noteGenre', 'noteSimple'].map(function (id) { return $(id); }).filter(Boolean);
+    if (notes.length && !document.getElementById('v41Notes')) {
+      var d = document.createElement('details'); d.className = 'v41-notes'; d.id = 'v41Notes';
+      var sm = document.createElement('summary'); sm.textContent = 'Description des méthodes'; d.appendChild(sm);
+      notes[0].parentNode.insertBefore(d, notes[0]); notes.forEach(function (n) { d.appendChild(n); });
+    }
+    // barre Détails + rappel court, placée après les boutons d'action
+    var bar = document.createElement('div'); bar.className = 'v41-bar'; bar.id = 'v41Bar';
+    bar.innerHTML = '<button type="button" id="v41DetBtn" class="v41-detbtn" aria-expanded="false" aria-controls="bot">Détails</button><div class="v41-casino" id="v41Casino">L\'avantage reste au casino.</div>';
+    var act = document.querySelector('.actions'); act.parentNode.insertBefore(bar, act.nextSibling);
+    $('v41DetBtn').onclick = function () { var v = !document.body.classList.contains('v41-det'); detEcrire(v); appliquer(); };
+    // bouton « Effacer l'historique » : déplacé dans le bloc Historique (toujours accessible)
+    var eff = $('effacer'); if (hist && eff) { var box = document.createElement('div'); box.className = 'v41-effbox'; box.style.marginTop = '8px'; box.appendChild(eff); hist.appendChild(box); }
+  }
+  function etatEcran() {
+    var s = etat();
+    if (s.fin && lignes.length) return 'fin';
+    if (lignes.length > 0) return 'jeu';
+    return 'regl';
+  }
+  function marquerConseil(mode) {
+    var el = $('conseil'); if (!el) return;
+    var kids = [].slice.call(el.children), vuEtat = false;
+    kids.forEach(function (c) {
+      c.classList.remove('v41-sec');
+      if (c.classList.contains('etat')) {
+        var t = (c.textContent || '').trim();
+        var rappel = /avantage|espérance négative/i.test(t) && t.length > 60;
+        if (rappel || (vuEtat && mode !== 'fin')) c.classList.add('v41-sec');
+        vuEtat = true;
+      }
+    });
+  }
+  function marquerPalier() {
+    var t = $('tuiles'); if (!t) return;
+    var kids = [].slice.call(t.children);
+    kids.forEach(function (c) { c.classList.remove('v41-pal'); });
+    if (kids.length > 2) kids[2].classList.add('v41-pal');
+  }
+  function symboles(racine) {
+    if (!racine) return;
+    var w = document.createTreeWalker(racine, NodeFilter.SHOW_TEXT, null), n, liste = [];
+    while ((n = w.nextNode())) { if (n.parentNode && n.parentNode.classList && n.parentNode.classList.contains('v41-sym')) continue; if (n.parentNode && /^(SCRIPT|STYLE)$/.test(n.parentNode.tagName)) continue; SYM.lastIndex = 0; if (SYM.test(n.nodeValue)) liste.push(n); }
+    liste.forEach(function (txt) {
+      var v = txt.nodeValue, frag = document.createDocumentFragment(), last = 0, m; SYM.lastIndex = 0;
+      while ((m = SYM.exec(v))) {
+        if (m.index > last) frag.appendChild(document.createTextNode(v.slice(last, m.index)));
+        var sp = document.createElement('span'); sp.className = 'v41-sym'; sp.textContent = m[0]; frag.appendChild(sp);
+        last = m.index + m[0].length;
+      }
+      if (last < v.length) frag.appendChild(document.createTextNode(v.slice(last)));
+      txt.parentNode.replaceChild(frag, txt);
+    });
+  }
+  function tableaux() {
+    var petit = window.matchMedia && window.matchMedia('(max-width:600px)').matches;
+    [].forEach.call(document.querySelectorAll('table'), function (t) {
+      if (!petit) { t.classList.remove('v41-t'); return; }
+      t.classList.add('v41-t');
+      var rows = [].slice.call(t.rows); if (!rows.length) return;
+      var head = null;
+      var r0 = rows[0];
+      if (r0.cells.length && [].every.call(r0.cells, function (c) { return c.tagName === 'TH'; })) { head = [].map.call(r0.cells, function (c) { return c.textContent.trim(); }); r0.classList.add('v41-th'); }
+      rows.forEach(function (r, i) {
+        if (head && i === 0) return;
+        var cells = [].slice.call(r.cells);
+        cells.forEach(function (c) { c.classList.remove('v41-lab'); c.removeAttribute('data-v41lab'); });
+        if (!head && cells.length === 2) { cells[0].classList.add('v41-lab'); }
+        else if (head) { cells.forEach(function (c, j) { if (head[j] && cells.length > 1) c.setAttribute('data-v41lab', head[j]); }); }
+        else if (cells.length > 2) { cells.forEach(function (c, j) { if (j > 0) c.setAttribute('data-v41lab', 'Colonne ' + (j + 1)); }); }
+      });
+    });
+  }
+  function appliquer() {
+    try {
+      var mode = etatEcran(), b = document.body;
+      b.classList.toggle('v41-jeu', mode === 'jeu'); b.classList.toggle('v41-fin', mode === 'fin'); b.classList.toggle('v41-regl', mode === 'regl');
+      var ouvert = detOuvert();
+      b.classList.toggle('v41-det', ouvert && mode !== 'regl');
+      var btn = $('v41DetBtn'); if (btn) { btn.setAttribute('aria-expanded', ouvert ? 'true' : 'false'); btn.textContent = ouvert ? 'Masquer les détails' : 'Détails'; }
+      marquerConseil(mode); marquerPalier();
+      if (mode !== 'regl') { symboles($('conseil')); symboles(b.querySelector('.actions')); symboles($('tuiles')); symboles($('tapis')); symboles(b.querySelector('.v41-tapis')); symboles($('v41Bar')); }
+      tableaux();
+    } catch (e) {}
+  }
+  window.v41Details = function (v) { detEcrire(!!v); appliquer(); };
+  init();
+  var _r = rendre; rendre = function () { var x = _r.apply(this, arguments); appliquer(); return x; };
+  window.addEventListener('resize', function () { tableaux(); });
+  appliquer();
+})();
 </script>
 </body>
 </html>
