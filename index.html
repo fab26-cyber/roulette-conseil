@@ -196,7 +196,7 @@ body.v41-jeu #reglages, body.v41-fin #reglages{display:none}
 body.v41-jeu.v41-det #reglages, body.v41-fin.v41-det #reglages{display:block}
 details.v41-notes>summary{cursor:pointer;font-weight:600;font-size:14px;margin:4px 0}
 body.v41-fin #conseil > .etat.v41-sec{display:none}
-/* ===== v42 (01/01) : bilan lisible, palier court, écran compact dès le premier coup ===== */
+/* ===== v43 (02/01) : bilan lisible, palier court, écran compact dès le premier coup ===== */
 body.v41-jeu #tuiles > div:first-child b *, body.v41-fin #tuiles > div:first-child b *,
 body.v41-jeu #tuiles > div.v41-pal b *, body.v41-fin #tuiles > div.v41-pal b *{font-size:inherit;font-weight:inherit;line-height:inherit;opacity:1}
 body.v41-jeu #tuiles > div:first-child b, body.v41-fin #tuiles > div:first-child b{font-size:34px;font-weight:800;line-height:1.1;white-space:nowrap}
@@ -206,6 +206,15 @@ body.v41-jeu.v42-couronne #conseil .etat{font-size:13px;line-height:1.3}
 body.v41-jeu.v42-couronne #conseil{padding:8px 10px}
 body.v41-jeu.v42-couronne .v41-tapis .tapis button{height:40px}
 body.v41-jeu.v42-couronne .v41-tapis .tapis button.z{height:34px}
+/* ===== v43 (02/01) : option pleins 0·22·24·26·32 du Trio Paroli ===== */
+.v43-pl{margin-top:6px;font-size:15px;text-align:center}
+.v43-tot{margin-top:2px;font-size:16px;font-weight:700;text-align:center}
+.v43-det{margin-top:8px;font-size:14px;line-height:1.45}
+body.v43-pleins.v41-jeu #tuiles > div.v43-bp, body.v43-pleins.v41-fin #tuiles > div.v43-bp{display:flex;flex-direction:row;align-items:baseline;gap:6px}
+body.v43-pleins.v41-jeu #tuiles > div.v43-bp b, body.v43-pleins.v41-fin #tuiles > div.v43-bp b{font-size:17px}
+body.v43-pleins.v41-jeu #tuiles > div.v43-bp span, body.v43-pleins.v41-fin #tuiles > div.v43-bp span{font-size:13px}
+body.v43-pleins.v41-jeu #tuiles > div.v43-bp b *, body.v43-pleins.v41-fin #tuiles > div.v43-bp b *{font-size:inherit;font-weight:inherit;line-height:inherit;opacity:1}
+body.v43-pleins #tuiles{row-gap:4px}
 </style>
 </head>
 <body>
@@ -312,7 +321,7 @@ body.v41-jeu.v42-couronne .v41-tapis .tapis button.z{height:34px}
 </table>
 <p class="mini"><b>D'où vient la méthode (v2 p.1, gardé / changé)</b> : Paroli adapté dynamique (07/11) → mise sur le cumul des pertes et Paroli gardés, douzaine retirée, 3 paliers fixes, stop −300 €. Progression &amp; Paroli (10/11) → paliers + attaque Paroli gardés, douzaine et carré retirés. Assaut à 3 étapes (06/11) → 3 étapes gardées, passage en chance simple. Session longue (15/11) → d'Alembert doux +5, Paroli 3 coups gardés, +5 € plafonné. Optimisée rapide (15/11) → paliers fixes, 10/15/30 € au lieu de 50/120/130 €. Version 13/11 → chance simple, La Partage, plafond « ce qui manque » ; plus de montée de 10 en 10.</p>
 </details></div>
-<div class="pied"><b id="verAppli">Version v42 (01/01)</b><br>La roulette n'a pas de mémoire : l'appli règle ta mise, pas ta chance. Avantage casino 1,35 % sur chances simples avec La Partage, 2,70 % sur tiers du cylindre, douzaine, carré et plein.<br><span class="mini">Jamais de martingale : après une perte, un seul pas d'Alembert au maximum (+5 € avec les réglages de la fiche, 10 € / 300 €). Données enregistrées sur ce téléphone uniquement.</span></div>
+<div class="pied"><b id="verAppli">Version v43 (02/01)</b><br>La roulette n'a pas de mémoire : l'appli règle ta mise, pas ta chance. Avantage casino 1,35 % sur chances simples avec La Partage, 2,70 % sur tiers du cylindre, douzaine, carré et plein.<br><span class="mini">Jamais de martingale : après une perte, un seul pas d'Alembert au maximum (+5 € avec les réglages de la fiche, 10 € / 300 €). Données enregistrées sur ce téléphone uniquement.</span></div>
 <div id="essaiEcran" role="dialog" aria-label="Essai historique" style="display:none;position:fixed;inset:0;z-index:9999;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#0a3326"></div>
 <script>
 const ROUGES = [1, 3, 5, 7, 9, 12, 14, 16, 18, 19, 21, 23, 25, 27, 30, 32, 34, 36];
@@ -6815,7 +6824,7 @@ function noteTRTxt() {
   var capObjStr = capObj ? 'Cap obj ON (retour base ' + fJ(4, k) + ' € dès qu\'il manque ≤ ' + fJ(4, k) + ' €)' : 'Cap obj OFF';
   try { if (o >= 1 && o <= 200 && c >= 50 && c <= 2000 && o < c) { var m = mcTR(c, o, cap, pal, capObj, 20000, undefined, op), f = function (x) { return (100 * x).toFixed(1).replace('.', ','); }, e = function (v) { var q = Math.round(v * k * 100) / 100; return (q < 0 ? '−' : '+') + Math.abs(q).toFixed(2).replace('.', ','); }, evp = m.mis ? (100 * m.E / m.mis).toFixed(2).replace('.', ',').replace('-', '−') : '−1,69';
     tx = ' Simulation (+' + fJ(o, k) + ' € / ' + fJ(c, k) + ' €, Paroli ' + cap + 'c · ' + nomPalTR(pal) + ' · ' + (capObj ? 'Cap obj ON' : 'Cap obj OFF') + ', 20 000 sessions) : réussite ' + f(m.P) + ' %, cave insuffisante ' + f(m.Pcave) + ' %, ' + (op.trSl ? 'stop-loss ' + f(m.Psl) + ' %, ' : '') + m.coups.toFixed(1).replace('.', ',') + ' coups en moyenne, résultat moyen ' + e(m.E) + ' € par session (' + evp + ' % par euro misé)' + (m.nperd ? ', perte moyenne quand ça échoue ' + e(m.Eperd) + ' €' : '') + ', pointe max ' + pointeStr + '.'; } } catch (er) { tx = ''; }
-  return nomTR + ' v42 (01/01) — Couleur ' + coul + ' · Paroli ' + cap + ' coups (' + seq + ') · ' + descPalTREur(pal, k, op.trGreedSeuil) + ' · ' + capObjStr + ' · Stop-loss ' + libSlTR(op.trSl, k) + ' · Cap table ' + libCapTabTR(op.trCapTab, k) + ' : base ' + fJ(4, k) + ' € (' + fJ(2, k) + ' € sur 1–18, ' + fJ(1, k) + ' € sur 1–12, ' + fJ(1, k) + ' € sur ' + coul + '). Couleur, palier et Cap objectif modifiables en direct pendant la session.' + tx + ' ' + rappelTR(coul);
+  return nomTR + ' v43 (02/01) — Couleur ' + coul + ' · Paroli ' + cap + ' coups (' + seq + ') · ' + descPalTREur(pal, k, op.trGreedSeuil) + ' · ' + capObjStr + ' · Stop-loss ' + libSlTR(op.trSl, k) + ' · Cap table ' + libCapTabTR(op.trCapTab, k) + ' : base ' + fJ(4, k) + ' € (' + fJ(2, k) + ' € sur 1–18, ' + fJ(1, k) + ' € sur 1–12, ' + fJ(1, k) + ' € sur ' + coul + '). Couleur, palier et Cap objectif modifiables en direct pendant la session.' + tx + ' ' + rappelTR(coul);
 }
 function remplirTR() { var k = jetonBrouillon() / 100; $('pObj').value = fJ(TR_OBJ, k); $('pCave').value = fJ(TR_CAVE, k); }
 function statsTRHtml(st, s) {
@@ -6867,7 +6876,7 @@ function regleTRHtml(k, o) {
   var coul = o ? trCoulDe(o.trCoul) : (typeof document !== 'undefined' && $('trCoul') ? trCoulBrouillon() : 'Rouge');
   o = optsTR(o);
   var f = function (v) { return eTR(v, k); };
-  return '<p id="regleTR"><b>' + nomTR + '</b> (17e entrée, v42 (01/01)). Base ' + f(4) + ' : ' + f(2) + ' sur Manque (1–18, La Partage), ' + f(1) + ' sur 1re Douzaine (1–12, pas de La Partage), ' + f(1) + ' sur ' + coul + ' (La Partage). Progression Paroli ×2 indépendante sur chaque mise gagnante (plafond 2, 3 ou 4 coups). Paliers de bankroll au choix, <b>modifiables en direct pendant la session</b> : Fixe (×1), Greed (×2 sous −' + f(o.trGreedSeuil) + '), Greed fort (×2 sous −' + f(o.trGreedSeuil) + ', ×4 sous −' + f(150) + '), Tampon (÷2 sous −' + f(100) + '). Seuil Greed réglable : −' + f(30) + ', −' + f(50) + ' ou −' + f(80) + '. Option <b>Cap objectif</b> (activée par défaut, modifiable en direct) : revient à la base ' + f(4) + ' dès qu\'il manque ≤ ' + f(4) + ' pour atteindre l\'objectif. Repli propre si le tapis est insuffisant. <b>Stop-loss</b> optionnel : ' + (o.trSl ? '−' + f(o.trSl) : 'OFF') + ' (choix OFF, −' + f(100) + ', −' + f(150) + ', −' + f(200) + '). <b>Cap table</b> : ' + (o.trCapTab ? f(o.trCapTab) : 'OFF') + ' (choix OFF, ' + f(16) + ', ' + f(32) + ', ' + f(64) + ' par coup). Arrêt STOP à l\'objectif (+' + f(10) + ' par défaut). ' + esc(rappelTR(coul)) + '</p>';
+  return '<p id="regleTR"><b>' + nomTR + '</b> (17e entrée, v43 (02/01)). Base ' + f(4) + ' : ' + f(2) + ' sur Manque (1–18, La Partage), ' + f(1) + ' sur 1re Douzaine (1–12, pas de La Partage), ' + f(1) + ' sur ' + coul + ' (La Partage). Progression Paroli ×2 indépendante sur chaque mise gagnante (plafond 2, 3 ou 4 coups). Paliers de bankroll au choix, <b>modifiables en direct pendant la session</b> : Fixe (×1), Greed (×2 sous −' + f(o.trGreedSeuil) + '), Greed fort (×2 sous −' + f(o.trGreedSeuil) + ', ×4 sous −' + f(150) + '), Tampon (÷2 sous −' + f(100) + '). Seuil Greed réglable : −' + f(30) + ', −' + f(50) + ' ou −' + f(80) + '. Option <b>Cap objectif</b> (activée par défaut, modifiable en direct) : revient à la base ' + f(4) + ' dès qu\'il manque ≤ ' + f(4) + ' pour atteindre l\'objectif. Repli propre si le tapis est insuffisant. <b>Stop-loss</b> optionnel : ' + (o.trSl ? '−' + f(o.trSl) : 'OFF') + ' (choix OFF, −' + f(100) + ', −' + f(150) + ', −' + f(200) + '). <b>Cap table</b> : ' + (o.trCapTab ? f(o.trCapTab) : 'OFF') + ' (choix OFF, ' + f(16) + ', ' + f(32) + ', ' + f(64) + ' par coup). Arrêt STOP à l\'objectif (+' + f(10) + ' par défaut). ' + esc(rappelTR(coul)) + '</p>';
 }
 function probaCoupTRHtml(s) {
   var p = probaCoupTR(s); if (!p) return '';
@@ -6947,7 +6956,7 @@ function rendreAvecTR(s) {
   $('regleA').innerHTML = regleAHtml(s);
   $('regleDval').innerHTML = '';
   $('regleXval').innerHTML = '';
-  $('regleCval').innerHTML = htmlTR('<p><b>' + nomTR + ' v42 (01/01) — appliquée à cette session.</b> Couleur ' + coul + ' · base 4 € · objectif +' + F(s.obj) + ' € · stop-loss ' + (op.trSl ? '−' + F(op.trSl) + ' €' : 'OFF') + ' · Cap table ' + (op.trCapTab ? F(op.trCapTab) + ' €' : 'OFF') + ' · ' + esc(descPalTREur(pal, 1, op.trGreedSeuil)) + ' · cave ' + F(s.cave) + ' €.</p>');
+  $('regleCval').innerHTML = htmlTR('<p><b>' + nomTR + ' v43 (02/01) — appliquée à cette session.</b> Couleur ' + coul + ' · base 4 € · objectif +' + F(s.obj) + ' € · stop-loss ' + (op.trSl ? '−' + F(op.trSl) + ' €' : 'OFF') + ' · Cap table ' + (op.trCapTab ? F(op.trCapTab) + ' €' : 'OFF') + ' · ' + esc(descPalTREur(pal, 1, op.trGreedSeuil)) + ' · cave ' + F(s.cave) + ' €.</p>');
   var hh = ''; for (var k = lignes.length - 1; k >= 0; k--) { var l = lignes[k], cl = l.res === 'gagné' ? 'g' : (l.res === 'zéro' ? 'zz' : 'p');
     hh += '<div class="l"><div class="t"><span>#' + l.n + ' · n° <b>' + l.num + '</b> · ' + F(l.mise) + ' € (1–18: ' + F(l.m) + ' € · 1–12: ' + F(l.d) + ' € · ' + (l.trCoul === 'Noir' ? 'N' : 'R') + ': ' + F(l.r) + ' €)</span><span class="' + cl + '">' + l.res + ' ' + E(l.gain) + '</span><span>' + E(l.bilan) + '</span></div><div class="r2">' + esc(l.etatAvant) + ' → ' + (typeof l.suivante === 'number' ? 'mise suivante ' + F(l.suivante) + ' €' : (l.suivante === 'OBJECTIF' ? 'STOP ✔' : l.suivante === 'STOP_LOSS' ? 'STOP (stop-loss −' + F(op.trSl) + ' €)' : 'fin (cave insuffisante)')) + '</div></div>'; }
   $('hist').innerHTML = hh || '<div class="mini">Les coups s\'afficheront ici.</div>';
@@ -8192,7 +8201,7 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
 })();
 </script>
 <script>
-// ===== v42 (01/01) : conversion automatique de l'objectif et de la cave, premier coup compact, journal =====
+// ===== v43 (02/01) : conversion automatique de l'objectif et de la cave, premier coup compact, journal =====
 (function () {
   var CLE_DEP = 'roulette_v42_depart';
   try { window.v42Depart = localStorage.getItem(CLE_DEP) === '1'; } catch (e) { window.v42Depart = false; }
@@ -8304,6 +8313,244 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   majNoteLim();
   precedent = jetonBrouillon();
   rendre();
+})();
+</script>
+<script>
+// ===== v43 (02/01) : option « + pleins 0·22·24·26·32 » sur Trio Paroli =====
+// Les pleins sont suivis à part (stockage séparé) : le moteur du Trio Paroli, ses mises, paliers, Greed, Cap, STOP et sa sauvegarde ne sont pas modifiés.
+(function () {
+  var CLE = 'roulette_v43_pleins';
+  var NUMS = [0, 22, 24, 26, 32];
+  var P = lire();
+  function lire() {
+    try { var o = JSON.parse(localStorage.getItem(CLE) || 'null'); if (o && typeof o === 'object') return { on: !!o.on, f: Array.isArray(o.f) ? o.f.map(function (x) { return x ? 1 : 0; }) : [], pref: !!o.pref }; } catch (e) {}
+    return { on: false, f: [], pref: false };
+  }
+  function ecrire() {
+    try {
+      if (!P.on && !P.pref && !P.f.some(function (x) { return x; })) localStorage.removeItem(CLE);
+      else localStorage.setItem(CLE, JSON.stringify(P));
+    } catch (e) {}
+  }
+  function estTR() { var s = pile[pile.length - 1]; return !!s && !estM(s) && s.v === 'TR'; }
+  function actif() { return estTR() && P.on; }
+  function gainPlein(n) { return NUMS.indexOf(n) >= 0 ? 31 : -5; }
+  function ajuste() { while (P.f.length > lignes.length) P.f.pop(); while (P.f.length < lignes.length) P.f.push(0); }
+  function bilanPleins() { ajuste(); var b = 0; for (var i = 0; i < lignes.length; i++) if (P.f[i]) b += gainPlein(lignes[i].num); return b; }
+  function nbPleins() { ajuste(); return P.f.filter(function (x) { return x; }).length; }
+  function touches() { ajuste(); var t = 0; for (var i = 0; i < lignes.length; i++) if (P.f[i] && NUMS.indexOf(lignes[i].num) >= 0) t++; return t; }
+  function eurP(v, signe) { var a = Math.abs(Math.round(v * 100) / 100), s = Number.isInteger(a) ? String(a) : a.toFixed(2).replace('.', ','); return (v < 0 ? '−' : (v > 0 && signe !== false ? '+' : '')) + s + ' €'; }
+  function prot(t) { return '<span data-trconv="1">' + t + '</span>'; }
+  function bilanTrioEur() { var s = etat(); return Math.round((Number(s.bilan) || 0) * JS * 100) / 100; }
+
+  // ---- Réglages : case à cocher ----
+  var lt = $('lTrio');
+  if (lt && !$('trPleins')) {
+    var lab = document.createElement('label');
+    lab.className = 'lab'; lab.id = 'lTrPleins'; lab.setAttribute('for', 'trPleins');
+    lab.style.cssText = 'margin-top:6px;display:flex;align-items:center;gap:8px;cursor:pointer';
+    lab.innerHTML = '<input type="checkbox" id="trPleins" autocomplete="off" style="width:auto;margin:0"><span>+ pleins 0·22·24·26·32 : 1 € chacun par coup (5 €), bilan séparé du Trio</span>';
+    var note = $('noteTrio'); lt.insertBefore(lab, note || null);
+    $('trPleins').checked = P.on;
+    $('trPleins').addEventListener('change', function () {
+      var v = !!$('trPleins').checked;
+      if (lignes.length === 0) { P.on = v; P.pref = v; }
+      else regler(v);
+      ecrire();
+      rendre();
+    });
+  }
+  function regler(v) {
+    v = !!v;
+    if (P.on === v) return;
+    P.on = v; P.pref = v;
+    ecrire();
+  }
+
+  // ---- Saisie : noter si les pleins étaient joués sur ce coup ----
+  var _saisir = saisir;
+  saisir = function (x) {
+    var av = lignes.length, on = actif() && !etat().fin;
+    var r = _saisir.apply(this, arguments);
+    if (lignes.length > av) { ajuste(); P.f[lignes.length - 1] = on ? 1 : 0; ecrire(); if (P.f[lignes.length - 1] || $('v43PleinsLigne')) rendre(); }
+    return r;
+  };
+  var _annuler = annuler;
+  annuler = function () { var r = _annuler.apply(this, arguments); ajuste(); ecrire(); rendre(); return r; };
+  var _ns = nouvelleSession;
+  nouvelleSession = function () {
+    var tr = estTR();
+    var r = _ns.apply(this, arguments);
+    P.f = []; if (tr) P.on = P.pref; ecrire();
+    if ($('trPleins')) $('trPleins').checked = P.on;
+    rendre();
+    return r;
+  };
+  var _eff = typeof effacerHistorique === 'function' ? effacerHistorique : null;
+  if (_eff) effacerHistorique = function () { var r = _eff.apply(this, arguments); if (r) { P.f = []; ecrire(); rendre(); } return r; };
+
+  // ---- Affichage ----
+  function ligneJeu(s, c) {
+    var trio = Math.round(c.mise * JS * 100) / 100;
+    return '<div id="v43PleinsLigne" class="v43-pl">Pleins 0·22·24·26·32 : ' + prot('1 €') + ' chacun (' + prot('5 €') + ')</div>' +
+      '<div id="v43TotalCoup" class="v43-tot">Total du coup : ' + prot(eurP(trio, false) + ' + ' + eurP(5, false) + ' = ' + eurP(trio + 5, false)) + '</div>';
+  }
+  function boutonLive() {
+    return '<button type="button" id="trPleinsLive" class="tr-pal-btn' + (P.on ? ' actif' : '') + '" aria-pressed="' + (P.on ? 'true' : 'false') + '">Pleins : ' + (P.on ? 'ON' : 'OFF') + '</button>';
+  }
+  function tuile(id, val, lib) { return '<div class="v43-bp" id="' + id + '"><b>' + prot(val) + '</b><span>' + lib + '</span></div>'; }
+  function detailHtml() {
+    var bp = bilanPleins(), n = nbPleins(), t = touches();
+    return '<div id="v43PleinsDet" class="v43-det"><b>Pleins 0·22·24·26·32</b> (option Trio Paroli, bilan séparé)<br>' +
+      'Mise : ' + prot('1 €') + ' fixe sur chacun des 5 numéros, soit ' + prot('5 €') + ' par coup, quel que soit le jeton du Trio. Aucune progression.<br>' +
+      'Probabilité qu\'un des 5 numéros sorte : 5/37 = 13,51 %. Sinon 32/37 = 86,49 %.<br>' +
+      'Un numéro sorti : ' + prot('+35 €') + ' sur ce plein, ' + prot('−4 €') + ' sur les 4 autres, soit ' + prot('+31 €') + ' net. Sinon ' + prot('−5 €') + '.<br>' +
+      'Espérance des pleins : ' + prot('−5/37 €') + ' par coup, soit −2,70 % de la mise de ' + prot('5 €') + '. Pas de La Partage sur les pleins. Le 0 fait gagner le plein 0 ; le Trio applique sa La Partage habituelle.<br>' +
+      'Le bilan Trio, les paliers, Greed, le Cap objectif et les STOP du Trio ne dépendent que du bilan Trio. Un gain de plein ne fait pas avancer le Trio.<br>' +
+      'Session : ' + n + ' coup' + (n > 1 ? 's' : '') + ' avec pleins, ' + t + ' touché' + (t > 1 ? 's' : '') + ', bilan pleins ' + prot(eurP(bp)) + '.</div>';
+  }
+  function majAffichage() {
+    var s = etat(), tr = estTR();
+    var dejaLa = !!($('v43PleinsLigne') || $('v43Bilans') || $('v43PleinsDet') || $('trPleinsLive') || document.body.classList.contains('v43-pleins'));
+    if (!tr) { document.body.classList.remove('v43-pleins'); return; }
+
+    ajuste();
+    var montrer = P.on || nbPleins() > 0;
+    document.body.classList.toggle('v43-pleins', montrer);
+    // bouton en direct
+    var bar = $('trPalLive');
+    if (bar && !s.fin && !$('trPleinsLive')) {
+      bar.insertAdjacentHTML('beforeend', boutonLive());
+      $('trPleinsLive').onclick = function () { regler(!P.on); if ($('trPleins')) $('trPleins').checked = P.on; rendre(); };
+    }
+    var c = conseilTR(s);
+    var el = $('conseil');
+    if (P.on && !s.fin && c.mise > 0 && !$('v43PleinsLigne')) {
+      var mise = el.querySelector('.mise');
+      if (mise) mise.insertAdjacentHTML('afterend', ligneJeu(s, c));
+    }
+    var bp = bilanPleins(), bt = bilanTrioEur();
+    var t = $('tuiles');
+    if (montrer && t && !$('v43Bilans')) {
+      var first = t.children[0];
+      if (first) { var sp = first.querySelector(':scope > span'); if (sp) { sp.textContent = 'Bilan Trio'; } }
+      t.insertAdjacentHTML('beforeend', tuile('v43BilanPleins', eurP(bp), 'Bilan pleins') + tuile('v43Total', eurP(bt + bp), 'Total'));
+    }
+    if (s.fin && montrer && el && !$('v43FinBilans')) {
+      el.insertAdjacentHTML('beforeend', '<div id="v43FinBilans" class="v43-tot">Bilan pleins ' + prot(eurP(bp)) + ' · Total ' + prot(eurP(bt + bp)) + '</div>');
+    }
+    var pr = $('proba');
+    if (montrer && pr && !$('v43PleinsDet')) pr.insertAdjacentHTML('beforeend', detailHtml());
+    if ($('trPleins')) $('trPleins').checked = P.on;
+    marquerTR();
+  }
+  var _r = rendre;
+  rendre = function () {
+    var x = _r.apply(this, arguments);
+    try { majAffichage(); if (window.v42Appliquer) window.v42Appliquer(); } catch (e) { console.error(e); }
+    return x;
+  };
+
+  // ---- Journal ----
+  function infosPleins() { var n = nbPleins(); return { pleins: n > 0, bilanPleins: bilanPleins() }; }
+  var _je = journalEnregistrer;
+  journalEnregistrer = function (fin) {
+    var avant = jLire().length;
+    var r = _je.apply(this, arguments);
+    try {
+      var a = jLire();
+      if (a.length > avant && estTR()) {
+        var e = a[a.length - 1], ip = infosPleins();
+        if (ip.pleins) { e.pleins = true; e.bilanPleins = ip.bilanPleins; e.total = Math.round((e.bilan + ip.bilanPleins) * 100) / 100; jEcrire(a); journalRendre(); }
+      }
+    } catch (er) {}
+    return r;
+  };
+  var _jc = journalCSV;
+  journalCSV = function () {
+    var csv = _jc.apply(this, arguments);
+    var a = jLire().slice().sort(function (x, y) { return y.debut - x.debut; });
+    if (!a.some(function (e) { return e.pleins; })) return csv;
+    var n = function (v) { return String(Math.round(v * 100) / 100).replace('.', ','); };
+    var bom = csv.charAt(0) === '\ufeff' ? '\ufeff' : '';
+    var L = csv.slice(bom.length).replace(/\r\n$/, '').split('\r\n');
+    L[0] += ';Pleins;Bilan pleins (€);Total (€)';
+    for (var i = 1; i < L.length; i++) {
+      var e = a[i - 1] || {};
+      L[i] += ';' + (e.pleins ? 'oui' : 'non') + ';' + n(e.pleins ? e.bilanPleins : 0) + ';' + n(e.pleins ? e.total : e.bilan);
+    }
+    return bom + L.join('\r\n') + '\r\n';
+  };
+  var _jr = journalRendre;
+  journalRendre = function () {
+    var r = _jr.apply(this, arguments);
+    try {
+      var tab = $('journalTab'); if (!tab) return r;
+      var a = jLire().slice().sort(function (x, y) { return y.debut - x.debut; });
+      if (!a.some(function (e) { return e.pleins; })) return r;
+      var rows = tab.rows;
+      rows[0].insertAdjacentHTML('beforeend', '<th>Pleins</th><th>Bilan pleins</th><th>Total</th>');
+      for (var i = 1; i < rows.length; i++) {
+        var e = a[i - 1] || {};
+        rows[i].insertAdjacentHTML('beforeend', '<td>' + (e.pleins ? 'oui' : 'non') + '</td><td>' + eurJ40(e.pleins ? e.bilanPleins : 0) + '</td><td>' + eurJ40(e.pleins ? e.total : e.bilan) + '</td>');
+      }
+    } catch (er) {}
+    return r;
+  };
+
+  // ---- Essai historique ----
+  var _eo = essaiOuvrir;
+  essaiOuvrir = function () {
+    var r = _eo.apply(this, arguments);
+    try {
+      var ov = $('essaiEcran'), e = ESSAI_DERNIER;
+      if (ov && P.on && e && !e.err && e.meth === 'TR') {
+        var bp = 0, t = 0;
+        // rejoue les numéros de l'essai : les pleins sont posés sur chaque coup joué par le Trio
+        var L = e.lignes || [], joues = L.length;
+        for (var i = 0; i < L.length; i++) { bp += gainPlein(L[i].num); if (NUMS.indexOf(L[i].num) >= 0) t++; }
+        var bt = Math.round((Number(e.bilan) || 0) * (e.k || 1) * 100) / 100;
+        var d = document.createElement('div'); d.className = 'carte'; d.id = 'v43EssaiPleins';
+        d.innerHTML = '<b>Pleins 0·22·24·26·32</b> (séparés du Trio) : ' + joues + ' coups, ' + t + ' touché' + (t > 1 ? 's' : '') + '<br>Bilan Trio ' + prot(eurP(bt)) + ' · Bilan pleins ' + prot(eurP(bp)) + ' · Total ' + prot(eurP(bt + bp));
+        var q = $('essaiQuitter'); if (q) q.parentNode.insertBefore(d, q); else ov.appendChild(d);
+        marquerTR();
+      }
+    } catch (er) {}
+    return r;
+  };
+
+  // ---- Monte Carlo : ligne séparée ----
+  function mcLigne() {
+    try {
+      if (!P.on) return;
+      var s = etat(); if (estM(s) || s.v !== 'TR') return;
+      var st = mcTR(s.cave, s.obj, trCapDe(s.trCap), trPalDe(s.trPal), trCapObjDe(s.trCapObj), 20000, undefined, optsTR(s));
+      var moy = Number(st.coups) || 0;
+      var h = '<div id="v43McPleins" class="v43-det"><b>Pleins 0·22·24·26·32</b> (séparés de la simulation du Trio) : ' + prot('−0,135 €') + ' en moyenne par coup (' + prot('−5/37 €') + '). Sur ' + (Math.round(moy * 10) / 10).toString().replace('.', ',') + ' coups en moyenne par session simulée du Trio : ' + prot(eurP(-5 / 37 * moy)) + '.</div>';
+      ['proba', 'nsess'].forEach(function (id) {
+        var z = $(id); if (!z || $(id + 'V43')) return;
+        if (!/monte carlo|simul/i.test(z.textContent)) return;
+        var d = document.createElement('div'); d.innerHTML = h; var n = d.firstChild; n.id = id + 'V43'; z.appendChild(n);
+      });
+      marquerTR();
+    } catch (e) {}
+  }
+  var _r2 = rendre;
+  rendre = function () { var x = _r2.apply(this, arguments); mcLigne(); return x; };
+  // Les calculs différés réécrivent proba / nsess : remettre la ligne si elle a disparu.
+  if (typeof MutationObserver !== 'undefined') {
+    var att = null;
+    new MutationObserver(function () {
+      if (att || !P.on) return;
+      att = setTimeout(function () { att = null; if (P.on && estTR() && (!$('probaV43') || !$('nsessV43'))) mcLigne(); }, 60);
+    }).observe(document.body, { childList: true, subtree: true });
+  }
+
+  window.v43Pleins = { etat: function () { ajuste(); return { on: P.on, f: P.f.slice(), bilanPleins: bilanPleins(), coups: nbPleins() }; } };
+  ajuste();
+  if ($('trPleins')) $('trPleins').checked = P.on;
+  rendre();
+  journalRendre();
 })();
 </script>
 </body>
